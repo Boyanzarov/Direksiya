@@ -1,0 +1,35 @@
+DIREKSIYA SAYTI — YANGI LOTIN ALIFBOSIDAGI TUZATILGAN NUSXA
+==========================================================
+
+1. MUHIM: "icons" papkasi bu yerda YÖQ
+   Siz yuborgan fayllarda icons papkasi yöq edi. Netlify'ga papkani
+   sudrab taşlaganda eski fayllarning hammasi almaşadi, şuning uçun
+   icons papkasini albatta qöşing, aks holda logotip va banner yöqoladi.
+   Kerakli fayllar: icons/icon-96.png, icon-192.png, icon-512.png,
+   icon-maskable-512.png, banner.png, banner.webp, login_side.webp
+   Agar saytda .well-known/assetlinks.json yoki portal papkasi bölsa,
+   ularni ham qöşing.
+
+2. Netlify'ga yuklaş
+   1) Kompyuteringizdagi sayt papkasini oçing (icons papkasi turgan joy).
+   2) Şu zip içidagi hamma fayllarni şu papkaga köçirib, eskilarini almaştiring.
+   3) app.netlify.com ga kiring → saytingizni tanlang → "Deploys".
+   4) Papkani sahifadagi "Drag and drop your site output folder here" joyiga sudrab taşlang.
+   5) Yuklangaç direksiya.netlify.app ni oçib tekşiring: logotip, banner,
+      yangiliklar, "Bog‘laniş" formasi va /tizim kiriş sahifasi.
+
+3. Aloqa maʼlumotlari (ixtiyoriy)
+   index.html içida "var CONTACT=" qatorini toping va manzil, email,
+   iş vaqti, Telegram kanalini yozing. Böş qolsa, saytda körinmaydi.
+
+4. Özgarmagan fayllar
+   version.json — teğilmagan. tizim.html — faqat yangi lotin qatlamida
+   tutuq belgisi (ʼ) tuzatildi, maʼlumot va kiriş qismi özgarmagan.
+
+
+5. KV TEJASH (12.12.2026, build 2026-12-12.182)
+   Bu nusxa direksiya-tuzatilgan.zip ustiga qurilgan. Faqat tizim.html va version.json o'zgardi:
+   - «Yozildi» natijalarini tekshirish 5 daqiqa o'rniga 15 daqiqada bir va faqat oyna ko'rinib turganda.
+   - Wialon'dan majburiy yangilash ma'lumot 10 daqiqadan eski bo'lsagina so'raladi (avval 3 daqiqa).
+   - Build raqami yangilandi, shuning uchun ochiq turgan oynalar yangi versiyani o'zi yuklaydi.
+   Bu sayt Cloudflare'dagi yangi Worker (v10.47) bilan birga ishlaydi.

@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /tizim
+Disallow: /tizim.html
+Disallow: /kirish
+
+Sitemap: https://direksiya.netlify.app/sitemap.xml

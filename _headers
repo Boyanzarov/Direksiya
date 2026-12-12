@@ -1,0 +1,26 @@
+/*
+  Cache-Control: no-cache
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+/version.json
+  Cache-Control: no-store
+/sw.js
+  Cache-Control: no-cache
+  Service-Worker-Allowed: /
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: no-cache
+/icons/*
+  Cache-Control: public, max-age=604800
+/.well-known/assetlinks.json
+  Content-Type: application/json
+  Cache-Control: no-cache
+
+/portal/*
+  Cache-Control: no-cache
+
+/tizim
+  X-Robots-Tag: noindex, nofollow
+/tizim.html
+  X-Robots-Tag: noindex, nofollow

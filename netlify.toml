@@ -1,0 +1,4 @@
+# Netlify sozlamasi: sayt tayyor HTML fayllardan iborat, yig'ish (build) kerak emas.
+[build]
+  publish = "."
+  command = ""
