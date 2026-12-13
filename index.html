@@ -133,7 +133,7 @@ body{background:#fff}
 .nav{position:fixed;top:12px;left:0;right:0;z-index:50;display:flex;justify-content:center;pointer-events:none}
 .nav-in{pointer-events:auto;width:min(1240px,96vw);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;position:relative}
 .brand{justify-self:start;display:flex;align-items:center;gap:10px;padding:5px 18px 5px 5px;border-radius:999px;color:#fff;font-weight:800;font-size:15px;white-space:nowrap}
-.blogo{width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;overflow:hidden;flex:none;position:relative}.blogo::before{content:"D";position:absolute;font-weight:800;font-size:19px;color:var(--blue)}.blogo img{position:relative;z-index:1;width:38px;height:38px;border-radius:50%;background:#fff;padding:2px}
+.blogo{width:40px;height:40px;display:grid;place-items:center;flex:none;position:relative}.blogo::before{content:"D";display:none;position:absolute;width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:800;font-size:19px;color:var(--blue);line-height:34px;text-align:center}.blogo.nl::before{display:grid}.blogo picture,.blogo img{position:relative;z-index:1;display:block;width:36px;height:36px;object-fit:contain;background:transparent;padding:0;border-radius:0;filter:drop-shadow(0 3px 6px rgba(0,10,50,.4))}
 .links{display:flex;gap:2px;padding:5px;border-radius:999px}
 .links a{padding:9px 16px;border-radius:999px;font-size:13.5px;font-weight:600;color:#e8eefc;white-space:nowrap;transition:.2s}
 .links a:hover{background:rgba(255,255,255,.16)}
@@ -228,8 +228,8 @@ html{-webkit-text-size-adjust:100%}body{overflow-x:hidden}img,video{max-width:10
 .wrap{width:min(1180px,calc(100% - 28px - env(safe-area-inset-left) - env(safe-area-inset-right)))}
 footer .in{padding-bottom:calc(26px + env(safe-area-inset-bottom))}
 .hv{justify-self:center;display:grid;place-items:center;position:relative}
-.hv::before{content:'';position:absolute;width:150%;aspect-ratio:1;max-width:520px;border-radius:50%;background:radial-gradient(circle,rgba(150,215,255,.6) 0%,rgba(110,190,255,.28) 38%,transparent 68%);filter:blur(6px);pointer-events:none}
-.hv img{position:relative;width:clamp(220px,19vw,260px);height:auto;aspect-ratio:1;object-fit:contain;border:0;border-radius:22%;box-shadow:0 0 0 1px rgba(255,255,255,.18);filter:drop-shadow(0 22px 34px rgba(0,12,60,.5));animation:flt 6s ease-in-out infinite}
+.hv::before{content:'';position:absolute;width:170%;aspect-ratio:1;max-width:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.5) 0%,rgba(170,225,255,.32) 32%,transparent 66%);filter:blur(6px);pointer-events:none}
+.hv img{position:relative;width:clamp(220px,19vw,260px);height:auto;aspect-ratio:1;object-fit:contain;border:0;border-radius:0;box-shadow:none;filter:drop-shadow(0 26px 26px rgba(0,14,70,.45)) drop-shadow(0 0 22px rgba(190,230,255,.35));animation:flt 6s ease-in-out infinite}
 @keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 @media(prefers-reduced-motion:reduce){.hv img{animation:none}.card,.card:hover{transition:none}.card:hover{transform:none}}
 .mm{display:none}
@@ -254,8 +254,12 @@ footer .in{padding-bottom:calc(26px + env(safe-area-inset-bottom))}
 }
 body.mo{overflow:hidden}
 @media(max-width:640px){
-  .modal{padding:0;align-items:stretch}.mb,.mb.has{width:100%;min-height:100%;border-radius:0;box-shadow:none}
-  .x{position:fixed;right:max(12px,env(safe-area-inset-right));top:calc(12px + env(safe-area-inset-top));z-index:120}
+  .modal,.modal.on{padding:0;overflow:hidden}.modal.on{display:block}
+  .mb,.mb.has{display:block;width:100%;height:100vh;height:100dvh;max-height:100dvh;border-radius:0;box-shadow:none;overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;animation:none}
+  .mb>.x{position:sticky;top:calc(10px + env(safe-area-inset-top));display:block;width:46px;height:46px;margin:calc(10px + env(safe-area-inset-top)) 12px -56px auto;float:none;z-index:130;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+  .mb .meta{padding-right:56px}.mb .gal+.in .meta,.mb .gcol+.in .meta{padding-right:0}
+  .mb .gal,.mb .gcol{touch-action:pan-y}.gal .main{touch-action:pan-y}
+  .mb .in{overflow:visible;height:auto}
   .mb .in{padding-bottom:calc(26px + env(safe-area-inset-bottom))}
   .gal .main{height:min(44vh,360px)}
   .lb .lx{top:calc(16px + env(safe-area-inset-top))}
@@ -269,7 +273,7 @@ body.mo{overflow:hidden}
 .cm input,.cm textarea,.hs input{font-size:16px}
 </style></head><body>
 <header class="nav"><div class="nav-in" id="ni">
-  <a class="brand glass" href="#top"><span class="blogo" id="blg"><img src="/icons/icon-96.png" width="38" height="38" alt="" onerror="this.remove()"></span><span class="bn">Direksiya</span></a>
+  <a class="brand glass" href="#top"><span class="blogo" id="blg"><picture><source srcset="/icons/logo-shield.webp" type="image/webp"><img src="/icons/logo-shield.png" width="38" height="38" alt="" onerror="this.closest('.blogo').classList.add('nl');this.parentNode.remove()"></picture></span><span class="bn">Direksiya</span></a>
   <nav class="links glass" id="lk"></nav>
   <div class="navr"><div class="lg glass" id="lg"></div><a class="cta" href="/tizim">🔐 <span class="t" id="loginT"></span></a><button class="burger glass" id="bg" aria-label="Menu" type="button">☰</button></div>
 </div>
@@ -278,11 +282,10 @@ body.mo{overflow:hidden}
 <div class="view on" id="v-home">
   <section class="hero" id="top"><div class="wrap hw">
     <div class="hl">
-      <span class="kick" id="hKick"></span>
       <h1 id="hTitle"></h1>
       <p class="hsub" id="orgline"></p>
     </div>
-    <div class="hv" id="hv"><img src="/icons/icon-512.png" width="512" height="512" alt="" decoding="async" fetchpriority="high" onerror="this.parentNode.style.display='none'"></div>
+    <div class="hv" id="hv"><picture><source srcset="/icons/logo-shield.webp" type="image/webp"><img src="/icons/logo-shield.png" width="512" height="512" alt="" decoding="async" fetchpriority="high" onerror="this.closest('.hv').style.display='none'"></picture></div>
   </div></section>
   <section class="s" id="news"><div class="wrap">
     <div class="sech"><h2 id="latT"></h2><button type="button" class="allk" id="latA"></button></div>
@@ -425,7 +428,7 @@ function renderStatic(){
   $('lk').innerHTML=nv.map(function(x){return '<a href="#'+(x[0]==='home'?'top':x[0])+'" data-v="'+x[0]+'">'+t(x[1])+'</a>'}).join('');
   $('loginT').textContent=t('login');$('mloginT').textContent=t('login');
   $('mk').innerHTML=$('lk').innerHTML;$('lg').innerHTML=[['uz','UZ'],['uzc','ЎЗ'],['ru','RU'],['en','EN']].map(function(x){return '<button data-l="'+x[0]+'" class="'+(L===x[0]?'on':'')+'">'+x[1]+'</button>'}).join('');$('mlg').innerHTML=$('lg').innerHTML;
-  $('hKick').textContent=t('hero_kick');$('hTitle').textContent=t('org_name');$('orgline').textContent=t('hero_sub');$('fq').placeholder=t('f_ph');
+  $('hTitle').textContent=t('org_name');$('orgline').textContent=t('hero_sub');$('fq').placeholder=t('f_ph');
   $('latT').textContent=t('lat_h');$('latA').textContent=t('all_a')+' ›';$('allT').textContent=t('all_h');
   /* vazifalar */
   $('hT').textContent=t('h_tasks');$('sT').textContent=t('s_tasks');$('nT').textContent=t('tasks_note');
@@ -505,7 +508,7 @@ function openNews(id,keep){var n=NEWS.filter(function(x){return x.id===id})[0];i
   $('mb').innerHTML='<button class="x" id="mx">✕</button>'+(c?'<div class="gcol">'+g+'</div>':'')+'<div class="in"><div class="meta"><span class="chip">'+(CAT_ICO[n.cat]||'')+' '+cat(n.cat)+'</span><span>🗓 '+fd(n.d)+'</span>'+(CFG.view?'<span id="vwn">👁 '+(s.w||0)+'</span>':'')+'</div><h3>'+E(p.t)+'</h3>'+(c?'':v)+'<div class="txt" id="pbody">'+E(body)+'</div>'+(n.src?'<a class="srcl" href="'+E(n.src)+'" target="_blank" rel="noopener noreferrer">'+t('det')+'</a>':'')+(c?'<div style="margin-top:20px">'+v+'</div>':'')
   +'<div class="acts">'+(CFG.like?'<button class="lk'+(lk?' on':'')+'" id="lkb">'+(lk?'❤':'🤍')+' <span id="lkn">'+(s.l||0)+'</span></button>':'')+'<button id="shb">'+t('share')+'</button><a href="https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(p.t)+'" target="_blank" rel="noopener">'+t('tg')+'</a><button id="cpb">'+t('copy')+'</button></div>'
   +(CFG.cmt?'<div class="cm"><h4>'+t('cm_h')+' <span id="cmn">'+(s.c?'('+s.c+')':'')+'</span></h4><form id="cmf"><input id="cmN" maxlength="40" placeholder="'+E(t('cm_name'))+'" value="'+E(nm())+'"><input class="hp" id="cmW" tabindex="-1" autocomplete="off"><textarea id="cmT" maxlength="600" placeholder="'+E(t('cm_text'))+'"></textarea><div class="row"><button class="btn gold" id="cmS" type="submit" style="padding:10px 22px">'+t('cm_send')+'</button><small id="cmM"></small></div></form><div id="cml"></div></div>':'')+'</div>';
-  $('md').classList.add('on');document.body.style.overflow='hidden';if(!keep){try{history.replaceState(null,'','#n='+id)}catch(e){}}
+  $('md').classList.add('on');if(!ML){ML=1;lockB()}$('mb').scrollTop=0;if(!keep){try{history.replaceState(null,'','#n='+id)}catch(e){}}
   $('mx').onclick=closeN;
   var cur=0;
   function show(k){cur=(k+c)%c;$('gm').src=img(n,cur);$('gc').textContent=(cur+1)+' / '+c;document.querySelectorAll('#gt img').forEach(function(x,i){x.classList.toggle('on',i===cur)})}
@@ -539,7 +542,9 @@ function queueAll(){NEWS.slice(0,24).forEach(function(n){needTr(n,false)})}
 function bodyOf(n,f){if((L==='ru'||L==='en')&&f.tr&&f.tr[L]&&f.tr[L].body)return f.tr[L].body;return L==='uzc'?tc(f.body||''):(f.body||'')}
 function ago(ts){var d=new Date(ts);return d.getDate()+'.'+('0'+(d.getMonth()+1)).slice(-2)+'.'+d.getFullYear()+' '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}
 function renderCm(c){var el=$('cml');if(!el)return;if($('cmn'))$('cmn').textContent=c.length?'('+c.length+')':'';el.innerHTML=c.length?c.map(function(x){var nm0=x.n==='Mehmon'?t('cm_guest'):x.n;return '<div class="ci2"><i>'+E((nm0||'?').charAt(0).toUpperCase())+'</i><div><b>'+E(nm0)+'</b><time>'+ago(x.d)+'</time><p>'+E(x.t)+'</p></div></div>'}).join(''):'<div style="color:#8a96b2;font-size:14px">'+t('cm_none')+'</div>'}
-function closeN(){var v=$('mb').querySelector('video');if(v)v.pause();var f=$('mb').querySelector('iframe');if(f)f.src='';$('md').classList.remove('on');document.body.style.overflow='';CURID='';try{history.replaceState(null,'',location.pathname)}catch(e){}}
+var LK=0,LY=0,ML=0,TL=0;function lockB(){if(LK++)return;LY=window.pageYOffset||0;var b=document.body.style;b.position='fixed';b.top=(-LY)+'px';b.left='0';b.right='0';b.width='100%';b.overflow='hidden'}
+function unlockB(){if(!LK||--LK)return;var b=document.body.style;b.position='';b.top='';b.left='';b.right='';b.width='';b.overflow='';window.scrollTo({top:LY,left:0,behavior:'instant'})}
+function closeN(){var v=$('mb').querySelector('video');if(v)v.pause();var f=$('mb').querySelector('iframe');if(f)f.src='';$('md').classList.remove('on');if(ML){ML=0;unlockB()}CURID='';try{history.replaceState(null,'',location.pathname)}catch(e){}}
 $('md').addEventListener('click',function(e){if(e.target===$('md'))closeN()});
 /* lightbox */
 var LB={n:null,i:0,c:0,cb:null};
@@ -553,8 +558,8 @@ $('lb').addEventListener('click',function(e){if(e.target===$('lb'))lbClose()});
 /* vazifa oynasi */
 function openTask(i){var k=TASKS[i];if(!k)return;
   $('tmb').innerHTML='<button class="x" id="tx">✕</button><div class="in"><div class="meta"><span class="chip" style="background:#e8efff;color:#1f4fd1">'+t('task_of',{i:i+1,n:TASKS.length})+'</span></div><h3>'+E(X(k.t))+'</h3><div class="txt">'+E(X(k.x))+'</div><div class="src"><h4>'+t('src_h')+'</h4>'+k.src.map(function(d){var o=DOCS[d];return '<div class="it"><b>'+E(X(o.n))+'</b><span class="dt">🗓 '+o.d+' ('+t(o.pub?'d_pub':'d_appr')+')</span><small>'+E(X(o.t))+'</small><a href="'+o.u+'" target="_blank" rel="noopener">'+o.u.replace('https://','')+' ↗</a></div>'}).join('')+'</div></div>';
-  $('tm').classList.add('on');document.body.style.overflow='hidden';$('tx').onclick=closeT}
-function closeT(){$('tm').classList.remove('on');if(!$('md').classList.contains('on'))document.body.style.overflow=''}
+  $('tm').classList.add('on');if(!TL){TL=1;lockB()}$('tx').onclick=closeT}
+function closeT(){$('tm').classList.remove('on');if(TL){TL=0;unlockB()}}
 $('tm').addEventListener('click',function(e){if(e.target===$('tm'))closeT()});
 document.addEventListener('keydown',function(e){if($('lb').classList.contains('on')){if(e.key==='Escape')lbClose();else if(e.key==='ArrowLeft')lbShow(LB.i-1);else if(e.key==='ArrowRight')lbShow(LB.i+1);return}if(e.key==='Escape'){closeN();closeT()}});
 /* ---- sahifalar ---- */
