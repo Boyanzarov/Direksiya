@@ -208,14 +208,12 @@ body{background:#fff}
 /* moslashuvchanlik */
 @media(max-width:1020px){
   .nav-in{grid-template-columns:auto 1fr}.links{display:none}.burger{display:grid}.cta .t{display:none}.cta{padding:11px 14px}
-  .nav-in.open .links{display:flex;position:absolute;top:60px;left:0;right:0;flex-direction:column;border-radius:26px;padding:10px;background:rgba(9,22,56,.94)}
-  .nav-in.open .links a{padding:13px 16px;font-size:15px}
-  .hw{grid-template-columns:1fr;gap:26px}.hero{padding:104px 0 48px}
+  .hw{grid-template-columns:1fr;gap:20px}
   .latest{grid-template-columns:1fr}.latest .side{grid-auto-rows:auto;grid-template-columns:1fr 1fr}
   .grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:640px){
-  .hero{padding:92px 0 40px;border-radius:0 0 34px 34px}.hv img{border-radius:14px}.brand .bn{display:none}.brand{padding:5px}
+  .hero{border-radius:0 0 34px 34px}.brand .bn{display:none}.brand{padding:5px}
   .lg button{padding:6px 7px;font-size:11.5px}
   .latest .side{grid-template-columns:1fr}.card.sm{flex-direction:column}.card.sm .ph{width:100%;aspect-ratio:16/10}
   .card.big{min-height:380px}.card.big .bd{padding:90px 20px 22px}
@@ -223,12 +221,59 @@ body{background:#fff}
   #news,#all{padding-top:40px}
 }
 @media(max-width:380px){.lg{display:none}}
+
+/* ===== v3: qalqon logo, to'liq ekranli menyu, barcha qurilmalar ===== */
+html{-webkit-text-size-adjust:100%}body{overflow-x:hidden}img,video{max-width:100%}
+.nav{top:calc(12px + env(safe-area-inset-top))}
+.wrap{width:min(1180px,calc(100% - 28px - env(safe-area-inset-left) - env(safe-area-inset-right)))}
+footer .in{padding-bottom:calc(26px + env(safe-area-inset-bottom))}
+.hv{justify-self:center;display:grid;place-items:center;position:relative}
+.hv::before{content:'';position:absolute;width:150%;aspect-ratio:1;max-width:520px;border-radius:50%;background:radial-gradient(circle,rgba(150,215,255,.6) 0%,rgba(110,190,255,.28) 38%,transparent 68%);filter:blur(6px);pointer-events:none}
+.hv img{position:relative;width:clamp(220px,19vw,260px);height:auto;aspect-ratio:1;object-fit:contain;border:0;border-radius:22%;box-shadow:0 0 0 1px rgba(255,255,255,.18);filter:drop-shadow(0 22px 34px rgba(0,12,60,.5));animation:flt 6s ease-in-out infinite}
+@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@media(prefers-reduced-motion:reduce){.hv img{animation:none}.card,.card:hover{transition:none}.card:hover{transform:none}}
+.mm{display:none}
+.btn,.chips button,.allk,.more-btn,.acts button,.acts a,.lg button,.cta,.burger,.x,.gal .ar{min-height:44px}
+.lg button{min-width:44px}.x{width:44px;height:44px}
+@media(max-width:1020px){
+  .nav-in{grid-template-columns:1fr auto}.navr{display:contents}.navr .lg,.navr .cta{display:none}.burger{display:grid;width:48px;height:48px;justify-self:end}
+  .nav-in.open .links{display:none}
+  .mm{display:flex;position:fixed;inset:0;z-index:-1;padding:calc(84px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom));background:linear-gradient(165deg,#081f5c 0%,#1648d8 60%,#2a8bff 100%);overflow-y:auto;overscroll-behavior:contain;flex-direction:column;gap:22px;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .25s,transform .25s,visibility .25s;pointer-events:auto}
+  .nav-in.open~.mm{opacity:1;visibility:visible;transform:none}
+  .mm nav{display:flex;flex-direction:column;gap:8px}
+  .mm nav a{display:flex;align-items:center;min-height:56px;padding:0 20px;border-radius:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#fff;font-weight:700;font-size:18px}
+  .mm nav a.on{background:#fff;color:var(--blue)}
+  .mlg{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  .mlg button{min-height:52px;border-radius:16px;border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font:700 16px inherit;font-family:inherit;cursor:pointer}
+  .mlg button.on{background:#fff;color:var(--navy)}
+  .mcta{display:flex;align-items:center;justify-content:center;gap:8px;min-height:58px;border-radius:18px;background:#fff;color:var(--blue);font-weight:800;font-size:17px;box-shadow:0 12px 28px rgba(0,10,50,.3)}
+  .hw{justify-items:center;text-align:center}.hw .hl{display:flex;flex-direction:column;align-items:center}.hv{order:-1}.hv img{width:140px}
+  .hv::before{width:260px}
+  .hero{padding:calc(96px + env(safe-area-inset-top)) 0 44px}
+  .brand{position:relative;z-index:2}.burger{position:relative;z-index:2}
+}
+body.mo{overflow:hidden}
+@media(max-width:640px){
+  .modal{padding:0;align-items:stretch}.mb,.mb.has{width:100%;min-height:100%;border-radius:0;box-shadow:none}
+  .x{position:fixed;right:max(12px,env(safe-area-inset-right));top:calc(12px + env(safe-area-inset-top));z-index:120}
+  .mb .in{padding-bottom:calc(26px + env(safe-area-inset-bottom))}
+  .gal .main{height:min(44vh,360px)}
+  .lb .lx{top:calc(16px + env(safe-area-inset-top))}
+  .tools{gap:10px}.fs input{min-height:44px;font-size:16px}
+  .chips button{padding:10px 15px}
+  .hero h1{font-size:clamp(26px,8vw,34px)}
+}
+@media(max-width:360px){.hero h1{font-size:25px}.brand .bn{display:none}.card .bd{padding:14px 15px 16px}}
+.facts,.contact,.flow,.tk{min-width:0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.cm input,.cm textarea,.hs input{font-size:16px}
 </style></head><body>
 <header class="nav"><div class="nav-in" id="ni">
   <a class="brand glass" href="#top"><span class="blogo" id="blg"><img src="/icons/icon-96.png" width="38" height="38" alt="" onerror="this.remove()"></span><span class="bn">Direksiya</span></a>
   <nav class="links glass" id="lk"></nav>
   <div class="navr"><div class="lg glass" id="lg"></div><a class="cta" href="/tizim">🔐 <span class="t" id="loginT"></span></a><button class="burger glass" id="bg" aria-label="Menu" type="button">☰</button></div>
-</div></header>
+</div>
+<div class="mm" id="mm"><nav id="mk"></nav><div class="mlg" id="mlg"></div><a class="mcta" href="/tizim">🔐 <span id="mloginT"></span></a></div></header>
 <main>
 <div class="view on" id="v-home">
   <section class="hero" id="top"><div class="wrap hw">
@@ -237,7 +282,7 @@ body{background:#fff}
       <h1 id="hTitle"></h1>
       <p class="hsub" id="orgline"></p>
     </div>
-    <div class="hv"><picture><source srcset="/icons/banner.webp" type="image/webp"><img src="/icons/banner.png" width="1920" height="560" alt="" fetchpriority="high" onerror="this.closest('.hv').style.display='none'"></picture></div>
+    <div class="hv" id="hv"><img src="/icons/icon-512.png" width="512" height="512" alt="" decoding="async" fetchpriority="high" onerror="this.parentNode.style.display='none'"></div>
   </div></section>
   <section class="s" id="news"><div class="wrap">
     <div class="sech"><h2 id="latT"></h2><button type="button" class="allk" id="latA"></button></div>
@@ -378,8 +423,8 @@ function renderStatic(){
   document.documentElement.lang=L==='ru'?'ru':L==='en'?'en':'uz';
   var nv=[['home','nav_home'],['news','nav_news'],['vazifa','nav_tasks'],['about','nav_about'],['contact','nav_contact']];
   $('lk').innerHTML=nv.map(function(x){return '<a href="#'+(x[0]==='home'?'top':x[0])+'" data-v="'+x[0]+'">'+t(x[1])+'</a>'}).join('');
-  $('loginT').textContent=t('login');
-  $('lg').innerHTML=[['uz','UZ'],['uzc','ЎЗ'],['ru','RU'],['en','EN']].map(function(x){return '<button data-l="'+x[0]+'" class="'+(L===x[0]?'on':'')+'">'+x[1]+'</button>'}).join('');
+  $('loginT').textContent=t('login');$('mloginT').textContent=t('login');
+  $('mk').innerHTML=$('lk').innerHTML;$('lg').innerHTML=[['uz','UZ'],['uzc','ЎЗ'],['ru','RU'],['en','EN']].map(function(x){return '<button data-l="'+x[0]+'" class="'+(L===x[0]?'on':'')+'">'+x[1]+'</button>'}).join('');$('mlg').innerHTML=$('lg').innerHTML;
   $('hKick').textContent=t('hero_kick');$('hTitle').textContent=t('org_name');$('orgline').textContent=t('hero_sub');$('fq').placeholder=t('f_ph');
   $('latT').textContent=t('lat_h');$('latA').textContent=t('all_a')+' ›';$('allT').textContent=t('all_h');
   /* vazifalar */
@@ -515,7 +560,7 @@ document.addEventListener('keydown',function(e){if($('lb').classList.contains('o
 /* ---- sahifalar ---- */
 var VIEWS={home:'v-home',news:'v-home',vazifa:'v-vazifa',about:'v-about',contact:'v-contact'};
 function show(v,noScroll){var id=VIEWS[v]||'v-home';document.querySelectorAll('.view').forEach(function(x){x.classList.toggle('on',x.id===id)});
-  document.querySelectorAll('#lk a').forEach(function(a){a.classList.toggle('on',a.getAttribute('data-v')===v)});$('ni').classList.remove('open');
+  document.querySelectorAll('#lk a,#mk a').forEach(function(a){a.classList.toggle('on',a.getAttribute('data-v')===v)});$('ni').classList.remove('open');document.body.classList.remove('mo');$('bg').textContent='☰';
   if(v==='news')setTimeout(function(){$('news').scrollIntoView({behavior:'smooth'})},60);else if(!noScroll)window.scrollTo({top:0,behavior:'auto'})}
 
 /* bosilganda: rasm yaqinlashib, keyin yangilik oynasi ochiladi */
@@ -527,13 +572,13 @@ function route(){var h=location.hash||'',m=h.match(/^#n=([\w-]+)/);if(m){show('h
 window.addEventListener('hashchange',route);
 function setLang(l){L=l;try{localStorage.setItem('pnLang',l)}catch(e){}renderStatic();latest();chips();grid();queueAll();var on=document.querySelector('.view.on');if($('md').classList.contains('on')&&CURID)openNews(CURID,true);show((location.hash||'').replace('#','')||'home',true)}
 document.addEventListener('click',function(e){
-  var lg=e.target.closest('#lg button');if(lg){setLang(lg.getAttribute('data-l'));return}
+  var lg=e.target.closest('#lg button,#mlg button');if(lg){setLang(lg.getAttribute('data-l'));return}
   var o=e.target.closest('[data-open]');if(o){openNews(o.getAttribute('data-open'));return}
   var c=e.target.closest('#chips button');if(c){CAT=c.getAttribute('data-c');SHOWN=9;chips();grid();return}
   var tk=e.target.closest('.tkc');if(tk){openTask(+tk.getAttribute('data-t'));return}
-  var a=e.target.closest('#lk a,.brand');if(a){e.preventDefault();var h=a.getAttribute('href');if(h==='#top'){history.replaceState(null,'',location.pathname);route()}else if(location.hash===h)route();else location.hash=h}
+  var a=e.target.closest('#lk a,#mk a,.brand');if(a){e.preventDefault();var h=a.getAttribute('href');if(h==='#top'){history.replaceState(null,'',location.pathname);route()}else if(location.hash===h)route();else location.hash=h}
 });
-$('moreBtn').onclick=function(){SHOWN+=9;grid()};$('bg').onclick=function(){$('ni').classList.toggle('open')};
+$('moreBtn').onclick=function(){SHOWN+=9;grid()};$('bg').onclick=function(){var o=$('ni').classList.toggle('open');document.body.classList.toggle('mo',o);this.textContent=o?'✕':'☰';this.setAttribute('aria-expanded',o)};
 /* qidiruv va tezkor tugmalar */
 function toAll(){var a=$('all');if(a)window.scrollTo({top:a.getBoundingClientRect().top+window.pageYOffset-84,behavior:'smooth'})}
 function resetF(c,q){CAT=c;Q=q;SHOWN=9;$('fq').value=q;chips();grid()}
