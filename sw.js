@@ -24,7 +24,7 @@ self.addEventListener('fetch', (e) => {
         return fr;
       } catch (err) {
         const c = await caches.open(V);
-        return (await c.match('/tizim')) || (await c.match(r)) || new Response('<meta charset="utf-8"><body style="font-family:sans-serif;background:#071226;color:#e9f1ff;padding:30px"><h2>Internet yöq</h2><p>Aloqa tiklangaç sahifani yangilang.</p>', { headers: { 'Content-Type': 'text/html;charset=utf-8' } });
+        return (await c.match('/tizim')) || (await c.match(r)) || new Response('<meta charset="utf-8"><body style="font-family:sans-serif;background:#071226;color:#e9f1ff;padding:30px"><h2>Internet yo\'q</h2><p>Aloqa tiklangach sahifani yangilang.</p>', { headers: { 'Content-Type': 'text/html;charset=utf-8' } });
       }
     })());
     return;

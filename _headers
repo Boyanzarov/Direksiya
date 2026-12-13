@@ -1,8 +1,6 @@
 /*
   Cache-Control: no-cache
   X-Content-Type-Options: nosniff
-  Referrer-Policy: strict-origin-when-cross-origin
-  X-Frame-Options: SAMEORIGIN
 /version.json
   Cache-Control: no-store
 /sw.js
@@ -19,8 +17,3 @@
 
 /portal/*
   Cache-Control: no-cache
-
-/tizim
-  X-Robots-Tag: noindex, nofollow
-/tizim.html
-  X-Robots-Tag: noindex, nofollow
