@@ -1,35 +1,47 @@
-DIREKSIYA SAYTI — YANGI LOTIN ALIFBOSIDAGI TUZATILGAN NUSXA
-==========================================================
+DIREKSIYA SAYTI — YANGI DIZAYN (build 2026-12-15.190)
+====================================================
 
-1. MUHIM: "icons" papkasi bu yerda YÖQ
-   Siz yuborgan fayllarda icons papkasi yöq edi. Netlify'ga papkani
-   sudrab taşlaganda eski fayllarning hammasi almaşadi, şuning uçun
-   icons papkasini albatta qöşing, aks holda logotip va banner yöqoladi.
-   Kerakli fayllar: icons/icon-96.png, icon-192.png, icon-512.png,
-   icon-maskable-512.png, banner.png, banner.webp, login_side.webp
-   Agar saytda .well-known/assetlinks.json yoki portal papkasi bölsa,
-   ularni ham qöşing.
+NIMA ÖZGARDI
+- index.html — yangi dizayn (binafşa-oq dashboard, yon menyu, qidiriş,
+  kunduzgi/tungi rejim, 4 til: UZ, ЎЗ, RU, EN).
+- eski.html — oldingi dizayn (saqlab qolindi).
+- "Eski dizayn" / "Yangi dizayn" tugmasi: telefon va kompyuterda işlaydi,
+  tanlov eslab qolinadi (keyingi safar şu dizayn oçiladi).
+- Lavozimlar bölimi (9 ta lavozim: vazifalari, talablar, masʼuliyati).
+- Asosiy vazifalar: direksiya nima, nima qiladi, kim bilan işlaydi,
+  poligonda bir kun; 9 ta vazifa.
+- site-data.js — vazifalar, lavozimlar, hujjatlar matni. Ikkala dizayn
+  şu fayldan oladi. Yangi lavozim qöşiş uçun LAV röyxatiga qöşiladi.
+- tizim.html — yengillaştirildi (2,0 MB → 0,86 MB siqilgan holda).
+  Excel, PDF, rasm kutubxonalari endi "lib" papkasida, kerak bölganda
+  yuklanadi va bir marta keşlanadi.
+- Telegram eslatmasi (Solişhtiriş > Telegram):
+  "Xabar yozuvi": yangi lotin yoki kirill.
+  "Xabar turi": Qisqa ogohlantiriş (standart) / Batafsil / Oldingi.
+  Muddat standart: "Bugunning özida". Rasmdagi qizil quti ham
+  xabarga mos (muddat + bildirgi).
 
-2. Netlify'ga yuklaş
-   1) Kompyuteringizdagi sayt papkasini oçing (icons papkasi turgan joy).
-   2) Şu zip içidagi hamma fayllarni şu papkaga köçirib, eskilarini almaştiring.
-   3) app.netlify.com ga kiring → saytingizni tanlang → "Deploys".
-   4) Papkani sahifadagi "Drag and drop your site output folder here" joyiga sudrab taşlang.
-   5) Yuklangaç direksiya.netlify.app ni oçib tekşiring: logotip, banner,
-      yangiliklar, "Bog‘laniş" formasi va /tizim kiriş sahifasi.
+MUHIM: "icons" papkasi bu yerda YÖQ
+   Netlify'ga papkani sudrab taşlaganda eski fayllar almaşadi.
+   icons papkasini albatta qöşing (icon-96.png, icon-192.png,
+   icon-512.png, banner.webp, login_side.webp va boşqalar).
+   Saytda .well-known yoki portal papkasi bölsa, ularni ham qöşing.
 
-3. Aloqa maʼlumotlari (ixtiyoriy)
-   index.html içida "var CONTACT=" qatorini toping va manzil, email,
-   iş vaqti, Telegram kanalini yozing. Böş qolsa, saytda körinmaydi.
+YUKLAŞ (Netlify)
+   1) Kompyuterdagi sayt papkasini oçing (icons turgan joy).
+   2) Şu zip içidagi hamma fayl va "lib" papkasini köçirib, eskilarini
+      almaştiring.
+   3) app.netlify.com → saytingiz → "Deploys".
+   4) Papkani "Drag and drop your site output folder here" joyiga
+      sudrab taşlang.
+   5) Tekşiring: direksiya.netlify.app (yangi dizayn), "Eski dizayn"
+      tugmasi, /tizim kiriş, Telegram böyiça bitta sinov xabari.
 
-4. Özgarmagan fayllar
-   version.json — teğilmagan. tizim.html — faqat yangi lotin qatlamida
-   tutuq belgisi (ʼ) tuzatildi, maʼlumot va kiriş qismi özgarmagan.
-
-
-5. KV TEJASH (12.12.2026, build 2026-12-12.182)
-   Bu nusxa direksiya-tuzatilgan.zip ustiga qurilgan. Faqat tizim.html va version.json o'zgardi:
-   - «Yozildi» natijalarini tekshirish 5 daqiqa o'rniga 15 daqiqada bir va faqat oyna ko'rinib turganda.
-   - Wialon'dan majburiy yangilash ma'lumot 10 daqiqadan eski bo'lsagina so'raladi (avval 3 daqiqa).
-   - Build raqami yangilandi, shuning uchun ochiq turgan oynalar yangi versiyani o'zi yuklaydi.
-   Bu sayt Cloudflare'dagi yangi Worker (v10.47) bilan birga ishlaydi.
+ESLATMA
+   - version.json yangilandi (2026-12-15.190): tizim bir marta özi
+     yangilanadi.
+   - Lavozim matnlari umumiy. Direksiyaning öz lavozim yöriqnomalari
+     bilan soliştirib çiqing.
+   - Maʼlumot sekin kelişining yana bir sababi — Cloudflare Worker'ning
+     bepul KV limiti. Avval berilgan worker v10.47 (KV tejash) örnatilmagan
+     bölsa, uni ham örnatish kerak.

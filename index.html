@@ -1,408 +1,374 @@
 <!DOCTYPE html>
 <html lang="uz"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<script>/* dizayn tanlovi: "eski" tanlangan bo'lsa — eski ko'rinishga o'tamiz */try{if(localStorage.getItem('pnDesign')==='old')location.replace('/eski.html'+location.hash)}catch(e){}
+(function(){var t='light';try{t=localStorage.getItem('pnTheme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}document.documentElement.setAttribute('data-theme',t)})();</script>
 <title>Çiqindi poligonlarini boşqariş direksiyasi — rasmiy axborot sayti</title>
-<meta name="description" content="Andijon viloyat hududiy boşqarmasi — çiqindi poligonlarini boşqariş direksiyasi: yangiliklar, e'lonlar va iş jarayoni.">
+<meta name="description" id="mdesc" content="Andijon viloyat hududiy boşqarmasi — çiqindi poligonlarini boşqariş direksiyasi: yangiliklar, eʼlonlar va iş jarayoni.">
 <meta property="og:title" content="Çiqindi poligonlarini boşqariş direksiyasi"><meta property="og:image" content="https://direksiya.netlify.app/icons/banner.png">
-<link rel="icon" href="/icons/icon-96.png"><meta name="theme-color" content="#0b1a3a">
+<meta property="og:description" content="Andijon viloyat hududiy boşqarmasi — çiqindi poligonlarini boşqariş direksiyasi: yangiliklar, eʼlonlar va iş jarayoni."><meta property="og:type" content="website"><meta property="og:url" content="https://direksiya.netlify.app/"><meta property="og:locale" content="uz_UZ">
+<meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://direksiya.netlify.app/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"GovernmentOrganization","name":"Çiqindi poligonlarini boşqariş direksiyasi","alternateName":"Дирекция по управлению полигонами отходов","url":"https://direksiya.netlify.app/","logo":"https://direksiya.netlify.app/icons/icon-512.png","telephone":"+998916074141","areaServed":"Andijon viloyati"}</script>
+<link rel="icon" href="/icons/icon-96.png"><link rel="apple-touch-icon" href="/icons/icon-192.png"><link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#6d28d9">
 <link rel="preconnect" href="https://direksiyapoligonbot.rumaysoyim.workers.dev" crossorigin>
-<script>var W0='https://direksiyapoligonbot.rumaysoyim.workers.dev';window.__nw=fetch(W0+'/pub/news').then(function(r){return r.json()}).catch(function(){return null});window.__ns=fetch(W0+'/pub/site').then(function(r){return r.json()}).catch(function(){return null});</script>
+<script>var W0='https://direksiyapoligonbot.rumaysoyim.workers.dev';
+/* ma'lumotni sahifa ochilishi bilan so'raymiz; 12 soniyadan oshsa kutmaymiz (keshdagi ko'rinadi) */
+function __get(u){return Promise.race([fetch(u).then(function(r){return r.json()}),new Promise(function(r){setTimeout(function(){r(null)},12000)})]).catch(function(){return null})}
+window.__nw=__get(W0+'/pub/news');window.__ns=__get(W0+'/pub/site');</script>
 <style>
-
-:root{--navy:#0a1733;--navy2:#10244d;--gold:#d4af37;--gold2:#f0d77a;--blue:#2f6bff;--green:#47b34a;--ink:#14213d;--mut:#5b6784;--bg:#f3f6fd;--card:#fff;--r:22px}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:96px}
-body{font-family:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
-.wrap{width:min(1180px,92vw);margin:0 auto}.sr{position:absolute;left:-9999px}
-/* views */
-.view{display:none}.view.on{display:block;animation:vin .45s}@keyframes vin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
-section.s.vtop{padding-top:130px}
-section.s{padding:40px 0 20px}
-.sh{text-align:center;margin-bottom:30px}.sh h2{font-size:clamp(26px,3.4vw,40px);color:var(--navy);letter-spacing:-.3px}.sh p{color:var(--mut);margin-top:8px}
-.sh .bar{width:70px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--gold),var(--blue));margin:14px auto 0}
-.chip{display:inline-block;padding:5px 13px;border-radius:999px;font-size:12px;font-weight:700;background:rgba(240,215,122,.18);color:var(--gold2);width:fit-content}
-/* news */
-.srcl{display:inline-block;margin-top:14px;font-weight:800;font-size:16px;color:#2f6bff;text-decoration:none}.srcl:hover{text-decoration:underline}
-
-/* ---- zamonaviy rasm ko'rinishi: postdagi hamma rasm birin-ketin almashib, sekin yaqinlashib turadi ---- */
-.rot{position:absolute;inset:0;overflow:hidden;background:#0a1733;transition:transform .55s ease-in,opacity .5s ease-in}
-.ly{position:absolute;inset:0;opacity:0;transition:opacity 1.1s ease;overflow:hidden}
-.ly.on{opacity:1;z-index:1}
-.ly::before{content:'';position:absolute;inset:-24px;background:var(--b,none) center/cover;filter:blur(24px) brightness(.8) saturate(1.15);opacity:0}
-.ly.tall::before{opacity:1}
-.ly img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 50%;will-change:transform;display:block}
-.ly.tall img{object-fit:contain}
-.ly.on img{animation:kbA 6s ease-out both}
-.ly:nth-child(even).on img{animation-name:kbB;transform-origin:30% 40%}
-.ly:nth-child(3n).on img{transform-origin:70% 60%}
-.card:hover .ly.on img,.slide .im:hover .ly.on img{animation:none;transform:scale(1.12);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
-.card.zin .ly.on img{animation:none;transform:scale(1.5);transition:transform .35s ease-in}
-.card.zin{transition:opacity .35s;opacity:0}
-@keyframes kbA{from{transform:scale(1)}to{transform:scale(1.1)}}
-@keyframes kbB{from{transform:scale(1.1)}to{transform:scale(1)}}
-@media(prefers-reduced-motion:reduce){.ly.on img{animation:none}.ly{transition:none}}
-.empty{text-align:center;padding:50px 20px;color:var(--mut);background:#fff;border-radius:var(--r);border:1px dashed #c9d6f4}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:15px;border:0;cursor:pointer;transition:.2s;font-family:inherit}
-.btn.gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#2b2100;box-shadow:0 10px 28px rgba(212,175,55,.35)}.btn:hover{transform:translateY(-2px)}
-.more-btn{display:block;margin:28px auto 0}
-/* modal */
-.modal{position:fixed;inset:0;background:rgba(6,14,34,.74);backdrop-filter:blur(6px);z-index:100;display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:4vh 14px}
-.modal.on{display:flex}.mb{background:#fff;border-radius:26px;width:min(860px,100%);overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.4);animation:up .3s;position:relative}
-@keyframes up{from{transform:translateY(24px);opacity:0}to{transform:none;opacity:1}}
-.mb .in{padding:26px 30px 32px}.mb h3{font-family:Georgia,serif;font-size:clamp(22px,3vw,32px);line-height:1.2;color:var(--navy);margin:8px 0 12px}
-.mb .txt{font-size:16.5px;color:#26324f;white-space:pre-wrap;word-wrap:break-word}.mb .meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;color:var(--mut);font-size:13.5px;font-weight:600}
-.mb .meta .chip{background:#fff4cf;color:#8a6b00}
-.x{position:absolute;right:12px;top:12px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(10,23,51,.82);color:#fff;font-size:20px;cursor:pointer;z-index:5}
-.gal{position:relative;background:#0a1733}.gal .main{width:100%;height:min(56vh,480px);object-fit:contain;background:#0a1733;display:block;cursor:zoom-in}.gal .zm{position:absolute;right:14px;bottom:12px;background:rgba(10,23,51,.78);color:#fff;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px;pointer-events:none}
-.gal .ar{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.88);font-size:22px;cursor:pointer;display:grid;place-items:center}
-.gal .ar.l{left:12px}.gal .ar.r{right:12px}.gal .cnt{position:absolute;left:14px;bottom:12px;background:rgba(10,23,51,.78);color:#fff;font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:999px}
-.thumbs{display:flex;flex-wrap:wrap;gap:8px;padding:10px 12px;background:#0f1f44}.thumbs img{width:78px;height:56px;object-fit:cover;border-radius:10px;cursor:pointer;opacity:.6;border:2px solid transparent;flex:none}.thumbs img.on{opacity:1;border-color:var(--gold)}
-.vid{margin-top:20px;border-radius:18px;overflow:hidden;background:#000}.vid video,.vid iframe{width:100%;aspect-ratio:16/9;display:block;border:0}
-.lb{position:fixed;inset:0;z-index:200;background:rgba(3,8,20,.96);display:none;align-items:center;justify-content:center;touch-action:pan-y}.lb.on{display:flex}.lb img{max-width:96vw;max-height:92vh;object-fit:contain;border-radius:6px;user-select:none}
-.lb button{position:absolute;border:0;border-radius:50%;width:50px;height:50px;background:rgba(255,255,255,.15);color:#fff;font-size:26px;cursor:pointer}.lb button:hover{background:rgba(255,255,255,.3)}.lb .lx{right:16px;top:16px}.lb .ll{left:14px;top:50%;transform:translateY(-50%)}.lb .lr{right:14px;top:50%;transform:translateY(-50%)}.lb .lc{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);color:#fff;font-weight:700;background:rgba(255,255,255,.14);padding:6px 14px;border-radius:999px}
-.play{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}.play b{width:64px;height:64px;border-radius:50%;background:rgba(255,0,0,.88);color:#fff;display:grid;place-items:center;font-size:26px;padding-left:5px;box-shadow:0 8px 26px rgba(0,0,0,.5)}
-.vid{margin:0 0 20px}.vlink{display:inline-block;margin-top:8px;font-weight:700;color:var(--blue);font-size:14px}
-.share{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
-/* vazifalar */
-.tk{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.tkc{position:relative;background:#fff;border-radius:24px;padding:26px 26px 22px;border:1px solid #e3eafb;box-shadow:0 10px 30px rgba(16,36,77,.07);transition:.3s;overflow:hidden;display:flex;flex-direction:column;gap:10px;cursor:pointer}
-.tkc::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,var(--c1,#2f6bff),var(--c2,#d4af37))}
-.tkc:hover{transform:translateY(-6px);box-shadow:0 22px 50px rgba(47,107,255,.18)}
-.tkc .no{position:absolute;right:18px;top:8px;font:900 64px/1 Georgia,serif;color:rgba(20,33,61,.06)}
-.tkc .ic{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;background:#fff;border:2px solid var(--c1,#2f6bff);box-shadow:0 10px 22px rgba(47,107,255,.2)}.tkc .ic img{width:44px;height:44px;border-radius:12px}
-.tkc h3{font-size:19px;line-height:1.3;color:var(--navy)}.tkc p{color:#4b5878;font-size:14.5px}
-.tkc .bt{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:10px}
-.tkc .bt span{font-size:12px;font-weight:700;color:var(--mut);background:#f1f5ff;padding:5px 11px;border-radius:999px}
-.tkc .bt b{color:var(--blue);font-size:14px}
-.tknote{margin-top:18px;text-align:center;color:#6b7794;font-size:12.5px}
-.src{margin-top:18px;border-radius:18px;background:#f4f7ff;border:1px solid #dfe8ff;padding:16px 18px}
-.src h4{font-size:14px;color:var(--navy);margin-bottom:10px;display:flex;gap:8px;align-items:center}
-.src .it{padding:10px 0;border-top:1px dashed #cfdcfb;font-size:14px;color:#2c3a5c}.src .it:first-of-type{border-top:0}
-.src .it b{display:block;color:var(--navy)}.src .it small{display:block;color:#5b6784;margin:2px 0}.src a{color:var(--blue);font-weight:700;word-break:break-all}
-.dt{display:inline-flex;gap:6px;align-items:center;background:#fff4cf;color:#7a5d00;font-weight:800;font-size:12.5px;padding:5px 12px;border-radius:999px;margin:2px 6px 2px 0}
-/* about */
-.lead{max-width:880px;margin:0 auto 30px;text-align:center;font-size:clamp(17px,2.1vw,21px);color:#2c3a5c;font-family:Georgia,serif;line-height:1.6}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:34px}
-.fc{background:#fff;border-radius:20px;padding:22px 20px;border:1px solid #e3eafb;box-shadow:0 8px 24px rgba(16,36,77,.06)}
-.fc i{font-style:normal;font-size:26px}.fc h4{font-size:12px;letter-spacing:.8px;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}.fc p{font-weight:700;color:var(--navy);font-size:15.5px;line-height:1.4}.fc small{display:block;color:#6b7794;margin-top:8px;font-size:12px}
-.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:10px 0 40px;border-radius:22px;overflow:hidden;box-shadow:0 14px 36px rgba(10,23,51,.25)}
-.st{position:relative;padding:22px 18px;text-align:center;background:linear-gradient(160deg,#0a1733,#16356f);color:#fff}
-
-.st::after{content:"›";position:absolute;right:-12px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--gold);color:#2b2100;font-weight:900;display:grid;place-items:center;z-index:2}.st:last-child::after{display:none}
-.st i{font-style:normal;font-size:30px}.st b{display:block;margin:8px 0 4px}.st p{font-size:13px;color:#cbd8f3}
-.tl{position:relative;max-width:860px;margin:0 auto;padding-left:30px}.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:3px;background:linear-gradient(var(--gold),var(--blue));border-radius:3px}
-.ti{position:relative;background:#fff;border:1px solid #e3eafb;border-radius:18px;padding:16px 20px;margin-bottom:14px;box-shadow:0 6px 18px rgba(16,36,77,.05)}
-.ti::before{content:"";position:absolute;left:-28px;top:20px;width:15px;height:15px;border-radius:50%;background:#fff;border:4px solid var(--gold)}
-.ti time{font-weight:800;color:var(--blue);font-size:13px}.ti b{display:block;color:var(--navy);margin:2px 0}.ti p{color:#4b5878;font-size:14px}.ti a{color:var(--blue);font-weight:700;font-size:13px}
-.sub{font-size:22px;color:var(--navy);text-align:center;margin:10px 0 20px}
-/* contact */
-.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:26px}
-.panel{background:#fff;border-radius:var(--r);padding:30px;box-shadow:0 8px 28px rgba(16,36,77,.08);border:1px solid #e8eefb}
-.ci{display:flex;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid #edf1fb}.ci:last-child{border:0}
-.ci i,.ci img{font-style:normal;width:48px;height:48px;border-radius:14px;background:#eaf0ff;display:grid;place-items:center;font-size:22px;object-fit:cover;flex:none}
-.ci b{display:block;font-size:12.5px;color:var(--mut);font-weight:700;text-transform:uppercase;letter-spacing:.5px}.ci a,.ci span{font-weight:800;font-size:17px;color:var(--navy)}
-form label{display:block;font-weight:700;font-size:13.5px;margin:0 0 6px;color:#2c3a5c}
-form input,form textarea{width:100%;border:1.5px solid #d6e0f7;border-radius:14px;padding:13px 15px;font:inherit;font-size:15px;background:#fbfcff;margin-bottom:14px;outline:none;transition:.2s}
-form input:focus,form textarea:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(47,107,255,.12)}
-form textarea{min-height:130px;resize:vertical}.hp{position:absolute;left:-9999px;opacity:0}
-.panel.cl{background:linear-gradient(160deg,#0a1733,#16356f);color:#fff;border:0;display:flex;flex-direction:column;justify-content:center}
-.panel.cl .bigl{width:96px;height:96px;border-radius:24px;margin:0 auto 14px;box-shadow:0 12px 30px rgba(0,0,0,.4),0 0 0 3px rgba(240,215,122,.5)}
-.panel.cl .ci{border-bottom:1px solid rgba(255,255,255,.12)}.panel.cl .ci b{color:#9fb3df}.panel.cl .ci a,.panel.cl .ci span{color:#fff}.panel.cl .ci i,.panel.cl .ci img{background:rgba(255,255,255,.12)}
-.msg{margin-top:12px;padding:12px 16px;border-radius:12px;font-weight:700;display:none}.msg.ok{display:block;background:#e5f8e8;color:#1c6b2c}.msg.er{display:block;background:#fde8e8;color:#a32020}
-footer{margin-top:80px;background:var(--navy);color:#b9c8ea}footer .in{padding:26px 0;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:14px}footer b{color:#fff}
-.skel{height:300px;border-radius:22px;background:linear-gradient(90deg,#e8eefb,#f6f9ff,#e8eefb);background-size:200% 100%;animation:sk 1.2s infinite}@keyframes sk{to{background-position:-200% 0}}
-@media(min-width:900px){.mb.has{width:min(1180px,96vw);display:grid;grid-template-columns:1.35fr 1fr;height:min(90vh,820px)}.mb.has>.x{grid-column:auto}.mb.has .gcol{display:flex;flex-direction:column;background:#0a1733;min-height:0}.mb.has .gcol .gal{flex:1;min-height:0;display:flex}.mb.has .gcol .gal .main{height:100%;flex:1;min-height:0}.mb.has .thumbs{max-height:132px;overflow:auto}.mb.has .in{overflow:auto;height:100%}}
-@media(max-width:980px){.contact{grid-template-columns:1fr}.facts{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:700px){.flow{border-radius:22px}.tk{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.st::after{content:"⌄";right:auto;left:50%;top:auto;bottom:-13px;transform:translateX(-50%)}.facts{grid-template-columns:1fr}.mb .in{padding:20px 18px 26px}}
-.card .st{display:flex;gap:12px;color:#6b7794;font-size:13px;font-weight:700;margin-top:6px}
-.acts{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}.acts button,.acts a{border:1.5px solid #d6e0f7;background:#fff;border-radius:999px;padding:9px 16px;font:700 14px inherit;font-family:inherit;cursor:pointer;color:#26324f;display:inline-flex;gap:6px;align-items:center;text-decoration:none}
-.acts button:hover,.acts a:hover{border-color:var(--blue);color:var(--blue)}.acts .lk.on{background:#ffe9ee;border-color:#ff8aa0;color:#d6224a}
-.cm{margin-top:18px;border-top:1px solid #e8eefb;padding-top:16px}.cm h4{font-size:17px;color:var(--navy);margin-bottom:12px}
-.cm form{display:grid;gap:8px;margin-bottom:14px}.cm input,.cm textarea{width:100%;border:1.5px solid #d6e0f7;border-radius:12px;padding:10px 13px;font:inherit;font-size:14.5px;background:#fbfcff;outline:none}.cm textarea{min-height:70px;resize:vertical}.cm input:focus,.cm textarea:focus{border-color:var(--blue)}
-.cm .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.cm .row small{color:#6b7794;font-weight:700}
-.ci2{display:flex;gap:10px;padding:10px 0;border-top:1px solid #f0f3fb}.ci2 i{flex:none;width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#2f6bff,#7aa2ff);color:#fff;display:grid;place-items:center;font:800 15px inherit;font-style:normal}
-.ci2 b{font-size:14px;color:var(--navy)}.ci2 time{color:#8a96b2;font-size:12px;margin-left:8px;font-weight:600}.ci2 p{font-size:14.5px;color:#34415e;white-space:pre-wrap;word-wrap:break-word;margin-top:2px}
-.lb .lk2{right:76px;top:16px;width:auto;border-radius:999px;font-size:14px;padding:0 16px}
-
-
-
-/* ================= YANGI DIZAYN (v2): hero + «Eng so'nggi» + «Barcha yangiliklar» ================= */
-:root{--c-t:linear-gradient(135deg,#8b5cf6,#ec4899);--c-e:linear-gradient(135deg,#f59e0b,#ef4444);--c-y:linear-gradient(135deg,#2f6bff,#22b8ff);--c-i:linear-gradient(135deg,#10b981,#06b6d4)}
-body{background:#fff}
-.glass{background:rgba(9,22,56,.5);-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);border:1px solid rgba(255,255,255,.2);box-shadow:0 10px 34px rgba(5,15,40,.22)}
-.nav{position:fixed;top:12px;left:0;right:0;z-index:50;display:flex;justify-content:center;pointer-events:none}
-.nav-in{pointer-events:auto;width:min(1240px,96vw);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;position:relative}
-.brand{justify-self:start;display:flex;align-items:center;gap:10px;padding:5px 18px 5px 5px;border-radius:999px;color:#fff;font-weight:800;font-size:15px;white-space:nowrap}
-.blogo{width:40px;height:40px;display:grid;place-items:center;flex:none;position:relative}.blogo::before{content:"D";display:none;position:absolute;width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;font-weight:800;font-size:19px;color:var(--blue);line-height:34px;text-align:center}.blogo.nl::before{display:grid}.blogo picture,.blogo img{position:relative;z-index:1;display:block;width:36px;height:36px;object-fit:contain;background:transparent;padding:0;border-radius:0;filter:drop-shadow(0 3px 6px rgba(0,10,50,.4))}
-.links{display:flex;gap:2px;padding:5px;border-radius:999px}
-.links a{padding:9px 16px;border-radius:999px;font-size:13.5px;font-weight:600;color:#e8eefc;white-space:nowrap;transition:.2s}
-.links a:hover{background:rgba(255,255,255,.16)}
-.links a.on{background:#fff;color:var(--blue);box-shadow:0 4px 14px rgba(0,0,0,.15)}
-.navr{justify-self:end;display:flex;align-items:center;gap:8px}
-.lg{display:flex;gap:2px;padding:4px;border-radius:999px}
-.lg button{border:0;background:transparent;color:#e8eefc;font-weight:700;font-size:12px;padding:7px 10px;border-radius:999px;cursor:pointer;font-family:inherit}
-.lg button:hover{background:rgba(255,255,255,.14)}.lg button.on{background:#fff;color:var(--navy)}
-.cta{background:#fff;color:var(--blue);font-weight:800;font-size:13px;padding:10px 18px;border-radius:999px;display:flex;gap:6px;align-items:center;box-shadow:0 8px 22px rgba(5,15,40,.22);transition:.2s;white-space:nowrap}
-.cta:hover{transform:translateY(-2px);background:#eef3ff}
-.burger{display:none;width:44px;height:44px;border-radius:50%;font-size:20px;color:#fff;cursor:pointer;place-items:center}
-/* hero */
-.hero{position:relative;padding:118px 0 64px;color:#fff;border-radius:0 0 56px 56px;overflow:hidden;background:radial-gradient(900px 480px at 88% -10%,rgba(94,168,255,.55),transparent 60%),radial-gradient(700px 420px at -5% 115%,rgba(38,198,218,.38),transparent 60%),linear-gradient(160deg,#0a2a78 0%,#1648d8 55%,#2a8bff 100%)}
-.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.1) 0 1.5px,transparent 2.5px) 0 0/30px 30px;opacity:.55;pointer-events:none}
-.hero::after{content:'';position:absolute;right:-120px;bottom:-160px;width:520px;height:520px;border-radius:50%;border:2px solid rgba(255,255,255,.14);box-shadow:0 0 0 60px rgba(255,255,255,.04),0 0 0 130px rgba(255,255,255,.03);pointer-events:none}
-.hw{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
-.kick{display:inline-flex;gap:8px;align-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);padding:7px 15px;border-radius:999px;font-weight:700;font-size:13px;margin-bottom:18px}
-.kick::before{content:'';width:8px;height:8px;border-radius:50%;background:#7dffb2;box-shadow:0 0 0 4px rgba(125,255,178,.25)}
-.hero h1{font-size:clamp(30px,4.6vw,56px);line-height:1.08;letter-spacing:-.8px;font-weight:800;text-wrap:balance}
-.hsub{margin-top:16px;font-size:clamp(14px,1.6vw,18px);color:#d8e6ff;max-width:660px}
-.hv{position:relative}
-.hv{justify-self:stretch}.hv img{position:relative;display:block;width:100%;height:auto;border-radius:22px;border:1px solid rgba(255,255,255,.28);box-shadow:0 24px 50px rgba(0,10,50,.45)}
-@keyframes flt{50%{transform:translateY(-12px)}}
-/* bo'lim sarlavhalari */
-#news,#all{padding:54px 0 6px}
-.sech{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:24px;flex-wrap:wrap}
-.sech h2{font-size:clamp(24px,3vw,34px);color:var(--navy);letter-spacing:-.4px;display:flex;align-items:center;gap:12px}
-.sech h2::before{content:'';width:8px;height:32px;border-radius:6px;background:linear-gradient(180deg,#2f6bff,#22b8ff)}
-.allk{border:0;font:inherit;font-weight:700;font-size:14px;color:var(--blue);padding:10px 18px;border-radius:999px;background:#eef3ff;cursor:pointer;white-space:nowrap;transition:.2s}
-.allk:hover{background:var(--blue);color:#fff}
-.tot{display:inline-flex;align-items:center;background:#eef3ff;color:var(--blue);font-weight:800;font-size:14px;padding:9px 18px;border-radius:999px}
-.tools{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:26px}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0;justify-content:flex-start}
-.chips button{border:1.5px solid #dbe5fb;background:#fff;padding:9px 16px;border-radius:999px;font:inherit;font-weight:700;font-size:14px;color:#34425f;cursor:pointer;transition:.2s;display:inline-flex;gap:8px;align-items:center}
-.chips button b{font-size:12px;background:#eef3ff;color:var(--blue);padding:2px 9px;border-radius:999px}
-.chips button.on,.chips button:hover{background:var(--blue);color:#fff;border-color:var(--blue)}
-.chips button.on b,.chips button:hover b{background:rgba(255,255,255,.24);color:#fff}
-.fs{display:flex;align-items:center;gap:8px;background:#f1f5ff;border:1.5px solid #dbe5fb;border-radius:999px;padding:0 18px;flex:0 1 340px;min-width:min(260px,100%);transition:.2s}
-.fs span{opacity:.55}.fs input{flex:1;border:0;background:transparent;outline:0;font:inherit;padding:11px 0;color:var(--ink);min-width:0}
-.fs:focus-within{border-color:var(--blue);box-shadow:0 0 0 4px rgba(47,107,255,.12);background:#fff}
-/* kartochkalar */
-.latest{display:grid;grid-template-columns:1.55fr 1fr;gap:24px}.latest.one{grid-template-columns:1fr}
-.latest .side{display:grid;grid-auto-rows:1fr;gap:24px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.card{position:relative;background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 30px rgba(16,36,77,.09);border:1px solid #edf1fb;cursor:pointer;display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
-.card:hover{transform:translateY(-6px);box-shadow:0 22px 50px rgba(47,107,255,.2)}
-.card .ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:linear-gradient(135deg,#10244d,#24429a);display:grid;place-items:center;flex:none}
-.card .ph em{font-style:normal;font-size:44px;opacity:.55}
-.card .ph img.cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.card .c{position:absolute;left:14px;top:14px;z-index:3;color:#fff;font-size:12px;font-weight:800;padding:6px 13px;border-radius:999px;box-shadow:0 6px 16px rgba(0,0,0,.25);display:inline-flex;gap:6px;align-items:center;background:var(--c-y)}
-.card[data-k=t] .c{background:var(--c-t)}.card[data-k=e] .c{background:var(--c-e)}.card[data-k=i] .c{background:var(--c-i)}
-.card .pin,.card .play{z-index:3}.card .pin{position:absolute;right:12px;top:12px;font-size:18px}
-.card .bd{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
-.card time{font-size:12.5px;color:var(--mut);font-weight:600}
-.card h3{font-size:18px;line-height:1.3;color:var(--navy);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.card p{color:#4b5878;font-size:14.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.card .more{margin-top:auto;color:var(--blue);font-weight:700;font-size:14px;padding-top:6px}
-.card .st{display:flex;gap:12px;color:#6b7794;font-size:13px;font-weight:700}
-.card.big{min-height:460px;border:0;box-shadow:0 24px 60px rgba(10,23,51,.26)}
-.card.big .ph{position:absolute;inset:0;aspect-ratio:auto}
-.card.big .bd{position:relative;z-index:2;margin-top:auto;padding:110px 30px 30px;background:linear-gradient(180deg,rgba(5,14,40,0),rgba(5,14,40,.92) 58%);flex:none}
-.card.big h3{color:#fff;font-size:clamp(22px,2.6vw,32px);font-family:Georgia,serif}
-.card.big p{color:#d5e0f7;-webkit-line-clamp:2}.card.big time{color:#b7c6e6}.card.big .more{color:var(--gold2)}.card.big .st{color:#c9d6f3}
-.card.sm{flex-direction:row}
-.card.sm .ph{aspect-ratio:auto;width:42%;min-height:150px}
-.card.sm .bd{padding:14px 16px 16px;justify-content:center}
-.card.sm h3{font-size:16px}
-.mrow{display:flex;flex-direction:column;align-items:center;gap:12px;margin-top:34px}
-.mrow small{color:var(--mut);font-weight:700}
-.more-btn{display:block;margin:0}
-.skel{min-height:300px}
-/* moslashuvchanlik */
-@media(max-width:1020px){
-  .nav-in{grid-template-columns:auto 1fr}.links{display:none}.burger{display:grid}.cta .t{display:none}.cta{padding:11px 14px}
-  .hw{grid-template-columns:1fr;gap:20px}
-  .latest{grid-template-columns:1fr}.latest .side{grid-auto-rows:auto;grid-template-columns:1fr 1fr}
-  .grid{grid-template-columns:repeat(2,1fr)}
+:root{--bg:#f6f4fe;--bg2:#efebfd;--card:#fff;--tx:#1d1838;--mut:#6c6890;--line:#ebe6fa;--p:#7c3aed;--p2:#a855f7;--p3:#c4b5fd;--pl:#f1eafe;--ok:#16a34a;--er:#dc2626;--sh:0 1px 2px rgba(40,20,90,.05),0 8px 24px -12px rgba(60,30,140,.18);--shh:0 2px 4px rgba(40,20,90,.06),0 18px 40px -14px rgba(110,50,220,.38);--r:20px;--sbw:268px}
+[data-theme=dark]{--bg:#0e0b1c;--bg2:#151129;--card:#181431;--tx:#efeaff;--mut:#a7a2c9;--line:#2a2448;--p:#8b5cf6;--p2:#c084fc;--p3:#6d4fc7;--pl:#241c45;--sh:0 1px 2px rgba(0,0,0,.3),0 10px 26px -14px rgba(0,0,0,.6);--shh:0 2px 6px rgba(0,0,0,.35),0 18px 44px -14px rgba(139,92,246,.45)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--tx);min-height:100vh;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}
+img{max-width:100%;display:block}
+svg.i{width:20px;height:20px;flex:none;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+/* ---------- yon panel ---------- */
+.sb{position:fixed;inset:0 auto 0 0;width:var(--sbw);background:var(--card);border-right:1px solid var(--line);display:flex;flex-direction:column;padding:22px 16px 18px;z-index:40;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.brand{display:flex;gap:12px;align-items:center;padding:4px 8px 22px}
+.brand img{width:42px;height:42px;border-radius:12px;box-shadow:0 6px 18px -6px var(--p)}
+.brand b{display:block;font-size:17px;letter-spacing:-.2px}.brand small{display:block;color:var(--mut);font-size:12px;line-height:1.3}
+.nav{display:flex;flex-direction:column;gap:4px;flex:1;overflow:auto}
+.nav a{display:flex;align-items:center;gap:12px;padding:11px 14px;border-radius:14px;color:var(--mut);font-weight:550;transition:background .2s,color .2s,transform .2s}
+.nav a:hover{background:var(--pl);color:var(--p);transform:translateX(2px)}
+.nav a.on{background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;box-shadow:0 10px 22px -10px var(--p)}
+.sbx{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+.seg{display:flex;background:var(--bg2);border-radius:12px;padding:4px;gap:2px}
+.seg button{flex:1;padding:7px 4px;border-radius:9px;font-size:12.5px;font-weight:650;color:var(--mut);transition:background .2s,color .2s}
+.seg button.on{background:var(--card);color:var(--p);box-shadow:var(--sh)}
+.seglbl{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--mut);padding:0 4px;margin-bottom:-6px}
+.login{position:relative;overflow:hidden;border-radius:18px;padding:16px;color:#fff;background:linear-gradient(140deg,#5b21b6,#7c3aed 55%,#a855f7)}
+.login:after{content:"";position:absolute;width:140px;height:140px;border-radius:50%;right:-50px;top:-60px;background:radial-gradient(circle,rgba(255,255,255,.35),transparent 70%)}
+.login b{display:block;font-size:15px}.login small{display:block;opacity:.85;font-size:12px;margin:2px 0 10px}
+.login span{display:inline-flex;align-items:center;gap:6px;background:#fff;color:#5b21b6;padding:7px 12px;border-radius:10px;font-weight:700;font-size:13px;transition:transform .2s}
+.login:hover span{transform:translateY(-1px)}
+.clock{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;color:var(--mut);padding:0 4px}.clock b{color:var(--tx);font-variant-numeric:tabular-nums}
+.ovl{display:none}
+/* ---------- asosiy qism ---------- */
+.main{margin-left:var(--sbw);min-height:100vh;display:flex;flex-direction:column}
+.tb{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:14px;padding:16px 30px;background:var(--bg);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
+.tb.sc{border-bottom-color:var(--line);box-shadow:0 6px 18px -16px rgba(60,30,140,.4)}
+.hi{flex:1;min-width:0}.hi h1{font-size:22px;letter-spacing:-.4px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hi p{color:var(--mut);font-size:13px}
+.sx{position:relative;width:min(360px,34vw)}
+.sx input{width:100%;height:44px;border-radius:14px;border:1px solid var(--line);background:var(--card);padding:0 14px 0 42px;outline:none;transition:border-color .2s,box-shadow .2s}
+.sx input:focus{border-color:var(--p3);box-shadow:0 0 0 4px color-mix(in srgb,var(--p) 18%,transparent)}
+.sx svg{position:absolute;left:13px;top:12px;color:var(--mut)}
+.sr2{position:absolute;top:50px;left:0;right:0;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shh);padding:8px;max-height:60vh;overflow:auto;display:none}
+.sr2.on{display:block}.sr2 h6{font-size:11px;color:var(--mut);text-transform:uppercase;letter-spacing:.6px;padding:8px 10px 4px}
+.sr2 button{display:flex;gap:10px;width:100%;text-align:left;padding:9px 10px;border-radius:10px;font-size:14px;line-height:1.35}.sr2 button:hover,.sr2 button.f{background:var(--pl)}
+.sr2 .no{padding:14px;color:var(--mut);font-size:14px}
+.ib{width:44px;height:44px;border-radius:14px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;color:var(--tx);transition:transform .2s,border-color .2s,color .2s}
+.ib:hover{transform:translateY(-2px);border-color:var(--p3);color:var(--p)}
+.dz{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-weight:650;font-size:13.5px;transition:transform .2s,border-color .2s,color .2s}
+.dz:hover{transform:translateY(-2px);border-color:var(--p3);color:var(--p)}
+.bgr{display:none}
+.cnt{padding:6px 30px 40px;flex:1}
+.view{display:none}.view.on{display:block;animation:fi .35s ease}
+@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.hv{transition:transform .25s cubic-bezier(.2,.8,.2,1),box-shadow .25s,border-color .25s}.hv:hover{transform:translateY(-4px);box-shadow:var(--shh);border-color:var(--p3)}
+h2.t{font-size:24px;letter-spacing:-.5px;margin:6px 0 4px}p.st{color:var(--mut);margin-bottom:20px;max-width:780px}
+h3.t2{font-size:18px;letter-spacing:-.3px;margin:28px 0 14px;display:flex;align-items:center;gap:10px}
+h3.t2:before{content:"";width:6px;height:20px;border-radius:4px;background:linear-gradient(var(--p),var(--p2))}
+/* bosh sahifa */
+.hero{position:relative;overflow:hidden;border-radius:26px;padding:30px 32px;color:#fff;background:linear-gradient(125deg,#4c1d95 0%,#6d28d9 45%,#9333ea 80%,#c026d3 120%);box-shadow:0 24px 50px -26px #6d28d9;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.hero:before{width:420px;height:420px;right:-120px;top:-210px;background:radial-gradient(circle,rgba(255,255,255,.28),transparent 65%)}
+.hero:after{width:300px;height:300px;left:30%;bottom:-200px;background:radial-gradient(circle,rgba(244,114,182,.45),transparent 65%)}
+.hero .tag{display:inline-flex;gap:6px;align-items:center;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);padding:5px 12px;border-radius:99px;font-size:12.5px;font-weight:600}
+.hero h2{font-size:clamp(22px,2.6vw,32px);line-height:1.2;letter-spacing:-.6px;margin:12px 0 8px;max-width:720px}
+.hero p{opacity:.9;max-width:680px;font-size:14.5px}
+.hero .bt{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 18px;border-radius:13px;font-weight:700;font-size:14px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.w{background:#fff;color:#5b21b6;box-shadow:0 10px 24px -12px rgba(0,0,0,.5)}.btn.w:hover{transform:translateY(-2px)}
+.btn.g{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff}.btn.g:hover{background:rgba(255,255,255,.24)}
+.btn.p{background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;box-shadow:0 12px 24px -12px var(--p)}.btn.p:hover{transform:translateY(-2px);box-shadow:0 16px 30px -12px var(--p)}
+.btn.o{border:1px solid var(--line);background:var(--card)}.btn.o:hover{border-color:var(--p3);color:var(--p)}
+.hlogo{position:relative;z-index:1;width:132px;height:132px;border-radius:30px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);display:grid;place-items:center;animation:fl 6s ease-in-out infinite}
+.hlogo img{width:92px;height:92px;border-radius:20px}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.hero>*{position:relative;z-index:1}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:20px}
+.sc1{padding:18px;display:flex;flex-direction:column;gap:10px;cursor:pointer}
+.sc1 .top{display:flex;justify-content:space-between;align-items:center}
+.ic{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;color:#fff;background:linear-gradient(135deg,var(--a,#7c3aed),var(--b,#a855f7));box-shadow:0 10px 20px -10px var(--a,#7c3aed)}
+.sc1 .n{font-size:30px;font-weight:800;letter-spacing:-1px;font-variant-numeric:tabular-nums;line-height:1}
+.sc1 .l{font-weight:650}.sc1 small{color:var(--mut);font-size:12.5px}
+.sc1 .ar{color:var(--mut);transition:transform .2s,color .2s}.sc1:hover .ar{transform:translateX(3px);color:var(--p)}
+.g2{display:grid;grid-template-columns:1.7fr 1fr;gap:16px;margin-top:16px}
+.pn{padding:20px}.pn h4{font-size:16px;letter-spacing:-.2px}.pn .hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:14px}.pn .hd small{color:var(--mut);font-size:12.5px;display:block}
+.pill{font-size:12px;font-weight:700;color:var(--p);background:var(--pl);padding:5px 10px;border-radius:99px;white-space:nowrap}
+.chart{height:210px;display:flex;align-items:flex-end;gap:14px;padding:10px 4px 0;border-bottom:1px dashed var(--line);position:relative}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;position:relative}
+.bar i{display:block;width:min(46px,70%);border-radius:12px 12px 6px 6px;background:linear-gradient(180deg,var(--p2),var(--p));height:0;transition:height .9s cubic-bezier(.2,.8,.2,1);box-shadow:0 10px 22px -12px var(--p);min-height:4px}
+.bar.z i{background:var(--bg2);box-shadow:none}
+.bar:hover i{filter:brightness(1.12)}
+.bar em{position:absolute;bottom:calc(var(--h,0%) + 8px);font-style:normal;font-size:12px;font-weight:700;background:var(--tx);color:var(--bg);padding:3px 8px;border-radius:8px;opacity:0;transform:translateY(4px);transition:opacity .2s,transform .2s;white-space:nowrap}
+.bar:hover em{opacity:1;transform:none}
+.xl{display:flex;gap:14px;padding:8px 4px 0}.xl span{flex:1;text-align:center;font-size:12px;color:var(--mut)}
+.gauge{display:flex;flex-direction:column;align-items:center;text-align:center}
+.gauge svg{width:min(250px,100%);height:auto}
+.gauge .v{font-size:34px;font-weight:800;letter-spacing:-1px;margin-top:-58px}.gauge .v small{display:block;font-size:12px;color:var(--mut);font-weight:600;letter-spacing:0}
+.gauge p{color:var(--mut);font-size:13px;margin-top:16px}
+.gauge path.a{transition:stroke-dashoffset 1.4s cubic-bezier(.2,.8,.2,1)}
+.g3{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-top:16px}
+.ln a,.ln button{display:flex;gap:12px;align-items:center;padding:10px;border-radius:14px;text-align:left;width:100%;transition:background .2s}
+.ln a:hover,.ln button:hover{background:var(--pl)}
+.ln img,.ln .ph0{width:58px;height:58px;border-radius:12px;object-fit:cover;flex:none;background:var(--bg2);display:grid;place-items:center;font-size:22px}
+.ln b{display:block;font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.ln small{color:var(--mut);font-size:12px}
+.steps{display:grid;gap:10px}
+.stp{display:flex;gap:12px;align-items:flex-start;padding:10px;border-radius:14px;transition:background .2s}.stp:hover{background:var(--pl)}
+.stp .k{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--pl);font-size:19px;flex:none}
+.stp b{display:block;font-size:14px}.stp p{color:var(--mut);font-size:13px;line-height:1.4}
+.emp{color:var(--mut);padding:20px;text-align:center;font-size:14px}
+/* yangiliklar */
+.ng{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.nc{overflow:hidden;display:flex;flex-direction:column;cursor:pointer;text-align:left}
+.nc .ph{position:relative;aspect-ratio:16/10;background:var(--bg2);overflow:hidden}
+.nc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.nc:hover .ph img{transform:scale(1.05)}
+.nc .ph em{position:absolute;inset:0;display:grid;place-items:center;font-size:40px;font-style:normal}
+.nc .ct{position:absolute;left:12px;top:12px;background:rgba(20,10,50,.72);color:#fff;font-size:12px;font-weight:650;padding:5px 10px;border-radius:99px}
+.nc .mc{position:absolute;right:12px;bottom:12px;background:rgba(20,10,50,.72);color:#fff;font-size:12px;padding:4px 9px;border-radius:99px}
+.nc .bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.nc time{font-size:12.5px;color:var(--mut)}
+.nc h3{font-size:16px;line-height:1.35;letter-spacing:-.2px}
+.nc p{color:var(--mut);font-size:13.5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.nc .ss{display:flex;gap:12px;color:var(--mut);font-size:12.5px;margin-top:auto;padding-top:6px}
+.skel{height:300px;border-radius:var(--r);background:linear-gradient(90deg,var(--card),var(--bg2),var(--card));background-size:200% 100%;animation:sk 1.3s linear infinite}
+@keyframes sk{to{background-position:-200% 0}}
+.mr{display:flex;justify-content:center;margin-top:20px}
+/* vazifalar va lavozimlar */
+.org{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+.org .pn p{color:var(--mut);margin-top:8px}.org .pn p b{color:var(--tx)}
+.dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.dg .pn h4{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.dg .pn h4 span{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--pl);font-size:20px}
+ul.ck{list-style:none;display:grid;gap:7px}ul.ck li{position:relative;padding-left:24px;font-size:14px;color:var(--mut)}
+ul.ck li:before{content:"";position:absolute;left:2px;top:6px;width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--p),var(--p2));box-shadow:0 0 0 3px var(--pl)}
+.tk{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.tc{padding:18px;display:flex;flex-direction:column;gap:10px;cursor:pointer;text-align:left;position:relative;overflow:hidden}
+.tc:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--c1),var(--c2))}
+.tc .nb{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(135deg,var(--c1),var(--c2))}
+.tc h3{font-size:15.5px;line-height:1.35}.tc p{color:var(--mut);font-size:13.5px}
+.tc .ft{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;font-size:12.5px;color:var(--mut)}.tc .ft b{color:var(--p)}
+.prt{display:flex;flex-wrap:wrap;gap:10px}.prt span{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:9px 14px;font-size:13.5px;font-weight:550}
+.day{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;counter-reset:d}
+.day div{padding:14px;text-align:center;position:relative}
+.day i{font-style:normal;font-size:24px;display:block;margin-bottom:6px}.day b{display:block;font-size:14px}.day p{color:var(--mut);font-size:12.5px;line-height:1.4;margin-top:4px}
+.note{margin-top:18px;padding:14px 16px;border-radius:16px;background:var(--pl);color:var(--mut);font-size:13.5px;border:1px dashed var(--p3)}
+.fl{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.fl button{padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-weight:650;font-size:13.5px;color:var(--mut);transition:all .2s}
+.fl button.on{background:linear-gradient(135deg,var(--p),var(--p2));color:#fff;border-color:transparent;box-shadow:0 10px 20px -12px var(--p)}
+.lv{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.lc{padding:18px;display:flex;flex-direction:column;gap:10px;cursor:pointer;text-align:left}
+.lc .hd2{display:flex;gap:12px;align-items:center}
+.lc .av{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;background:linear-gradient(135deg,var(--pl),color-mix(in srgb,var(--p2) 22%,var(--card)))}
+.lc h3{font-size:15.5px;line-height:1.3}.lc .gp{font-size:12px;color:var(--p);font-weight:700}
+.lc p{color:var(--mut);font-size:13.5px}
+.lc .ft{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}.lc .ft span{font-size:12px;background:var(--bg2);padding:4px 9px;border-radius:99px;color:var(--mut)}
+/* haqida va aloqa */
+.lead{font-size:16px;max-width:860px;margin-bottom:18px}
+.facts{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.fc{padding:18px}.fc i{font-style:normal;font-size:24px}.fc h4{margin:8px 0 4px;font-size:15px}.fc p{font-size:14px}.fc small{color:var(--mut);font-size:12px;display:block;margin-top:6px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tl{display:grid;gap:12px}.ti{padding:16px 18px;display:grid;grid-template-columns:110px 1fr auto;gap:14px;align-items:start}
+.ti time{font-weight:800;color:var(--p);font-variant-numeric:tabular-nums}.ti b{display:block}.ti p{color:var(--mut);font-size:13.5px;margin-top:4px}
+.ti a{font-size:13px;font-weight:700;color:var(--p);white-space:nowrap}
+.ctc{display:grid;grid-template-columns:1fr 1.2fr;gap:16px}
+.ci{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.ci:last-child{border:0}
+.ci i{font-style:normal;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--pl);font-size:18px;flex:none}
+.ci b{display:block;font-size:12px;color:var(--mut);font-weight:600}.ci a,.ci span{font-weight:650}
+form label{display:block;font-size:13px;font-weight:650;margin:12px 0 6px}
+form input,form textarea{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:13px;padding:12px 14px;outline:none;transition:border-color .2s,box-shadow .2s}
+form input:focus,form textarea:focus{border-color:var(--p3);box-shadow:0 0 0 4px color-mix(in srgb,var(--p) 16%,transparent)}
+form textarea{min-height:130px;resize:vertical}
+.hp{position:absolute;left:-9999px;opacity:0;height:0;width:0}
+.msg{margin-top:10px;font-size:14px}.msg.ok{color:var(--ok)}.msg.er{color:var(--er)}
+footer{padding:18px 30px 26px;color:var(--mut);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+/* oynalar */
+.modal{position:fixed;inset:0;z-index:60;background:rgba(12,8,30,.62);display:none;align-items:flex-start;justify-content:center;padding:28px 16px;overflow:auto}
+.modal.on{display:flex;animation:fo .2s ease}
+@keyframes fo{from{opacity:0}}
+.mb{position:relative;width:min(880px,100%);background:var(--card);border-radius:24px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6);overflow:hidden;animation:pu .3s cubic-bezier(.2,.8,.2,1)}
+@keyframes pu{from{transform:translateY(16px) scale(.98);opacity:0}}
+.mb .x{position:absolute;right:14px;top:14px;z-index:3;width:40px;height:40px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:18px;display:grid;place-items:center}
+.mb .in{padding:24px 26px 26px}
+.mb h3{font-size:22px;line-height:1.3;letter-spacing:-.4px;margin:10px 46px 12px 0}
+.meta{display:flex;gap:10px;flex-wrap:wrap;align-items:center;color:var(--mut);font-size:13px}
+.chip{display:inline-flex;align-items:center;gap:6px;background:var(--pl);color:var(--p);font-weight:700;font-size:12.5px;padding:5px 11px;border-radius:99px}
+.txt{white-space:pre-wrap;font-size:15px;line-height:1.65}
+.gal{position:relative;background:#0c0a18}.gal .main{width:100%;max-height:62vh;object-fit:contain;cursor:zoom-in}
+.gal .ar{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.9);color:#222;font-size:24px}.gal .ar.l{left:12px}.gal .ar.r{right:12px}
+.gal .cn{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;padding:4px 9px;border-radius:99px}
+.thumbs{display:flex;gap:8px;padding:10px;overflow:auto;background:var(--bg2)}.thumbs img{width:64px;height:48px;object-fit:cover;border-radius:8px;opacity:.6;cursor:pointer;flex:none}.thumbs img.on{opacity:1;outline:2px solid var(--p)}
+.vid{margin:6px 0 14px}.vid video,.vid iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#000}.vlink{display:inline-block;margin-top:8px;font-size:13px;color:var(--p);font-weight:700}
+.acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.acts>*{height:40px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);display:inline-flex;align-items:center;gap:6px;font-weight:650;font-size:13.5px}
+.acts .lk.on{color:#e11d48;border-color:#fecdd3}
+.srcl{display:inline-block;margin-top:12px;color:var(--p);font-weight:650;font-size:14px}
+.cm{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}.cm h4{margin-bottom:10px}.cm form{display:grid;gap:8px;margin-bottom:12px}.cm form input,.cm form textarea{background:var(--bg)}.cm form textarea{min-height:80px}
+.cm .row{display:flex;gap:10px;align-items:center}
+.ci2{display:flex;gap:10px;padding:10px 0;border-top:1px solid var(--line)}.ci2 i{font-style:normal;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--pl);color:var(--p);font-weight:800;flex:none}.ci2 time{font-size:12px;color:var(--mut);margin-left:8px}.ci2 p{font-size:14px;white-space:pre-wrap}
+.sec{margin-top:18px}.sec h4{font-size:15px;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.src .it{padding:12px 14px;border:1px solid var(--line);border-radius:14px;margin-bottom:8px}.src .it b{display:block;font-size:14px}.src .it .dt{font-size:12.5px;color:var(--p);font-weight:650}.src .it small{display:block;color:var(--mut);font-size:13px;margin:4px 0}.src .it a{font-size:13px;color:var(--p);font-weight:700}
+.lvh{display:flex;gap:14px;align-items:center;margin-top:6px}.lvh .av{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;font-size:30px;background:var(--pl);flex:none}
+.lvh h3{margin:0 46px 4px 0}
+.lb{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center}.lb.on{display:flex}
+.lb img{max-width:94vw;max-height:88vh;object-fit:contain}
+.lb button{position:absolute;color:#fff;background:rgba(255,255,255,.14);border-radius:12px;height:44px;min-width:44px;padding:0 12px;font-size:20px}
+.lx{right:16px;top:16px}.lk2{left:16px;top:16px;font-size:13px!important}.ll{left:12px;top:50%}.lr{right:12px;top:50%}.lc2{bottom:16px;left:50%;transform:translateX(-50%);position:absolute;color:#fff;font-size:13px}
+/* pastki menyu (telefon) */
+.bn{display:none}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(20px);background:var(--tx);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:14px;opacity:0;pointer-events:none;transition:all .3s;z-index:80}.toast.on{opacity:1;transform:translateX(-50%)}
+@media (max-width:1180px){.stats{grid-template-columns:repeat(2,1fr)}.g2,.g3,.org{grid-template-columns:1fr}.day{grid-template-columns:repeat(3,1fr)}.flow{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:1023px){
+ .sb{transform:translateX(-102%);box-shadow:none}.sb.open{transform:none;box-shadow:30px 0 60px -20px rgba(0,0,0,.45)}
+ .ovl{position:fixed;inset:0;z-index:35;background:rgba(10,6,25,.5);display:block;opacity:0;pointer-events:none;transition:opacity .3s}.ovl.on{opacity:1;pointer-events:auto}
+ .main{margin-left:0}.bgr{display:grid}
+ .tb{padding:12px 16px}.cnt{padding:4px 16px 30px}footer{padding:14px 16px 90px}
+ .sx{width:auto;flex:1}.hi{display:none}.dz span{display:none}.dz{width:44px;padding:0;justify-content:center}
+ .hm{display:block!important}
 }
-@media(max-width:640px){
-  .hero{border-radius:0 0 34px 34px}.brand .bn{display:none}.brand{padding:5px}
-  .lg button{padding:6px 7px;font-size:11.5px}
-  .latest .side{grid-template-columns:1fr}.card.sm{flex-direction:column}.card.sm .ph{width:100%;aspect-ratio:16/10}
-  .card.big{min-height:380px}.card.big .bd{padding:90px 20px 22px}
-  .grid{grid-template-columns:1fr}.fs{flex:1 1 100%}.sech h2::before{height:26px}
-  #news,#all{padding-top:40px}
+.hm{display:none;margin:6px 0 14px}.hm h1{font-size:21px;letter-spacing:-.4px}.hm p{color:var(--mut);font-size:13px}
+@media (max-width:760px){
+ .bn{display:flex;position:fixed;left:10px;right:10px;bottom:10px;z-index:45;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 16px 40px -14px rgba(40,20,90,.45);padding:6px;padding-bottom:calc(6px + env(safe-area-inset-bottom)/2)}
+ .bn a,.bn button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px;border-radius:14px;font-size:10.5px;font-weight:650;color:var(--mut)}
+ .bn .on{color:var(--p);background:var(--pl)}
+ .hero{grid-template-columns:1fr;padding:22px 20px;border-radius:22px}.hlogo{display:none}
+ .stats{gap:12px}.sc1{padding:14px}.sc1 .n{font-size:26px}.sc1 small{display:none}.ic{width:38px;height:38px;border-radius:12px}
+ .chart{height:170px;gap:8px}.xl{gap:8px}
+ .day{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr}
+ .ti{grid-template-columns:1fr;gap:4px}.ctc{grid-template-columns:1fr}
+ .modal{padding:0;align-items:flex-end}.mb{border-radius:24px 24px 0 0;max-height:94vh;overflow:auto}.mb .in{padding:20px 18px 28px}.mb h3{font-size:19px}
+ h2.t{font-size:21px}.toast{bottom:96px}
 }
-@media(max-width:380px){.lg{display:none}}
-
-/* ===== v3: qalqon logo, to'liq ekranli menyu, barcha qurilmalar ===== */
-html{-webkit-text-size-adjust:100%}body{overflow-x:hidden}img,video{max-width:100%}
-.nav{top:calc(12px + env(safe-area-inset-top))}
-.wrap{width:min(1180px,calc(100% - 28px - env(safe-area-inset-left) - env(safe-area-inset-right)))}
-footer .in{padding-bottom:calc(26px + env(safe-area-inset-bottom))}
-.hv{justify-self:center;display:grid;place-items:center;position:relative}
-.hv::before{content:'';position:absolute;width:170%;aspect-ratio:1;max-width:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.5) 0%,rgba(170,225,255,.32) 32%,transparent 66%);filter:blur(6px);pointer-events:none}
-.hv img{position:relative;width:clamp(220px,19vw,260px);height:auto;aspect-ratio:1;object-fit:contain;border:0;border-radius:0;box-shadow:none;filter:drop-shadow(0 26px 26px rgba(0,14,70,.45)) drop-shadow(0 0 22px rgba(190,230,255,.35));animation:flt 6s ease-in-out infinite}
-@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
-@media(prefers-reduced-motion:reduce){.hv img{animation:none}.card,.card:hover{transition:none}.card:hover{transform:none}}
-.mm{display:none}
-.btn,.chips button,.allk,.more-btn,.acts button,.acts a,.lg button,.cta,.burger,.x,.gal .ar{min-height:44px}
-.lg button{min-width:44px}.x{width:44px;height:44px}
-@media(max-width:1020px){
-  .nav-in{grid-template-columns:1fr auto}.navr{display:contents}.navr .lg,.navr .cta{display:none}.burger{display:grid;width:48px;height:48px;justify-self:end}
-  .nav-in.open .links{display:none}
-  .mm{display:flex;position:fixed;inset:0;z-index:-1;padding:calc(84px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom));background:linear-gradient(165deg,#081f5c 0%,#1648d8 60%,#2a8bff 100%);overflow-y:auto;overscroll-behavior:contain;flex-direction:column;gap:22px;opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .25s,transform .25s,visibility .25s;pointer-events:auto}
-  .nav-in.open~.mm{opacity:1;visibility:visible;transform:none}
-  .mm nav{display:flex;flex-direction:column;gap:8px}
-  .mm nav a{display:flex;align-items:center;min-height:56px;padding:0 20px;border-radius:18px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#fff;font-weight:700;font-size:18px}
-  .mm nav a.on{background:#fff;color:var(--blue)}
-  .mlg{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-  .mlg button{min-height:52px;border-radius:16px;border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.1);color:#fff;font:700 16px inherit;font-family:inherit;cursor:pointer}
-  .mlg button.on{background:#fff;color:var(--navy)}
-  .mcta{display:flex;align-items:center;justify-content:center;gap:8px;min-height:58px;border-radius:18px;background:#fff;color:var(--blue);font-weight:800;font-size:17px;box-shadow:0 12px 28px rgba(0,10,50,.3)}
-  .hw{justify-items:center;text-align:center}.hw .hl{display:flex;flex-direction:column;align-items:center}.hv{order:-1}.hv img{width:140px}
-  .hv::before{width:260px}
-  .hero{padding:calc(96px + env(safe-area-inset-top)) 0 44px}
-  .brand{position:relative;z-index:2}.burger{position:relative;z-index:2}
-}
-body.mo{overflow:hidden}
-@media(max-width:640px){
-  .modal,.modal.on{padding:0;overflow:hidden}.modal.on{display:block}
-  .mb,.mb.has{display:block;width:100%;height:100vh;height:100dvh;max-height:100dvh;border-radius:0;box-shadow:none;overflow-x:hidden;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;animation:none}
-  .mb>.x{position:sticky;top:calc(10px + env(safe-area-inset-top));display:block;width:46px;height:46px;margin:calc(10px + env(safe-area-inset-top)) 12px -56px auto;float:none;z-index:130;box-shadow:0 6px 18px rgba(0,0,0,.35)}
-  .mb .meta{padding-right:56px}.mb .gal+.in .meta,.mb .gcol+.in .meta{padding-right:0}
-  .mb .gal,.mb .gcol{touch-action:pan-y}.gal .main{touch-action:pan-y}
-  .mb .in{overflow:visible;height:auto}
-  .mb .in{padding-bottom:calc(26px + env(safe-area-inset-bottom))}
-  .gal .main{height:min(44vh,360px)}
-  .lb .lx{top:calc(16px + env(safe-area-inset-top))}
-  .tools{gap:10px}.fs input{min-height:44px;font-size:16px}
-  .chips button{padding:10px 15px}
-  .hero h1{font-size:clamp(26px,8vw,34px)}
-}
-@media(max-width:360px){.hero h1{font-size:25px}.brand .bn{display:none}.card .bd{padding:14px 15px 16px}}
-.facts,.contact,.flow,.tk{min-width:0}
-.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
-.cm input,.cm textarea,.hs input{font-size:16px}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
-<header class="nav"><div class="nav-in" id="ni">
-  <a class="brand glass" href="#top"><span class="blogo" id="blg"><picture><source srcset="/icons/logo-shield.webp" type="image/webp"><img src="/icons/logo-shield.png" width="38" height="38" alt="" onerror="this.closest('.blogo').classList.add('nl');this.parentNode.remove()"></picture></span><span class="bn">Direksiya</span></a>
-  <nav class="links glass" id="lk"></nav>
-  <div class="navr"><div class="lg glass" id="lg"></div><a class="cta" href="/tizim">🔐 <span class="t" id="loginT"></span></a><button class="burger glass" id="bg" aria-label="Menu" type="button">☰</button></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="i-news" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 9h10M7 13h10M7 17h6"/></symbol>
+<symbol id="i-task" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 1.5 1.5L7.5 5M3.5 12l1.5 1.5L7.5 11M3.5 18l1.5 1.5L7.5 17"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.3-5.5 6.5-5.5s5.9 1.9 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c2 .7 3.2 2.5 3.5 5.2"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></symbol>
+<symbol id="i-srch" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h13l-3.5-3.5M20 16H7l3.5 3.5"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+</defs></svg>
+<aside class="sb" id="sb">
+  <a class="brand" href="#top" data-v="home"><img src="/icons/icon-96.png" width="42" height="42" alt=""><div><b>Direksiya</b><small id="brS"></small></div></a>
+  <nav class="nav" id="nav"></nav>
+  <div class="sbx">
+    <div class="seglbl" id="lgL">Til</div><div class="seg" id="lg"></div>
+    <div class="seglbl" id="dzL"></div><div class="seg" id="dz"></div>
+    <a class="login" href="/tizim"><b id="lgT"></b><small id="lgS"></small><span><svg class="i" style="width:16px;height:16px"><use href="#i-lock"/></svg><em id="lgB" style="font-style:normal"></em></span></a>
+    <div class="clock"><span id="ckL"></span><b id="ck">--:--</b></div>
+  </div>
+</aside>
+<div class="ovl" id="ovl"></div>
+<div class="main">
+  <header class="tb" id="tb">
+    <button class="ib bgr" id="bgr" aria-label="Menu"><svg class="i"><use href="#i-menu"/></svg></button>
+    <div class="hi"><h1 id="hg"></h1><p id="hd"></p></div>
+    <div class="sx"><svg class="i"><use href="#i-srch"/></svg><input id="q" type="search" autocomplete="off" aria-label="Search"><div class="sr2" id="qr"></div></div>
+    <button class="ib" id="thB" aria-label="Theme"><svg class="i"><use href="#i-moon"/></svg></button>
+    <button class="dz" id="dzB"><svg class="i"><use href="#i-swap"/></svg><span id="dzT"></span></button>
+  </header>
+  <main class="cnt">
+    <div class="hm"><h1 id="hg2"></h1><p id="hd2"></p></div>
+    <section class="view on" id="v-home">
+      <div class="hero"><div><span class="tag" id="hTag"></span><h2 id="hT"></h2><p id="hP"></p>
+        <div class="bt"><a class="btn w" href="#news" id="hB1"></a><a class="btn g" href="#lavozim" id="hB2"></a></div></div>
+        <div class="hlogo"><img src="/icons/icon-192.png" width="92" height="92" alt=""></div></div>
+      <div class="stats" id="stats"></div>
+      <div class="g2">
+        <div class="card pn"><div class="hd"><div><h4 id="chH"></h4><small id="chS"></small></div><span class="pill" id="chT"></span></div><div class="chart" id="chart"></div><div class="xl" id="xl"></div></div>
+        <div class="card pn"><div class="hd"><div><h4 id="ggH"></h4><small>PF-56 · 24.03.2025</small></div></div>
+          <div class="gauge"><svg viewBox="0 0 220 130"><defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#d946ef"/></linearGradient></defs>
+            <path d="M20 115a90 90 0 0 1 180 0" stroke="var(--bg2)" stroke-width="18" fill="none" stroke-linecap="round"/>
+            <path class="a" id="ga" d="M20 115a90 90 0 0 1 180 0" stroke="url(#gg)" stroke-width="18" fill="none" stroke-linecap="round" stroke-dasharray="282.7" stroke-dashoffset="282.7"/></svg>
+            <div class="v"><span id="gv">0</span>%<small id="ggL"></small></div><p id="ggP"></p></div></div>
+      </div>
+      <div class="g3">
+        <div class="card pn"><div class="hd"><h4 id="lnH"></h4><a class="pill" href="#news" id="lnA"></a></div><div class="ln" id="ln"></div></div>
+        <div class="card pn"><div class="hd"><h4 id="hwH"></h4></div><div class="steps" id="hw"></div></div>
+      </div>
+    </section>
+    <section class="view" id="v-news"><h2 class="t" id="nH"></h2><p class="st" id="nS"></p><div class="ng" id="grid"></div><div class="mr"><button class="btn o" id="moreBtn" style="display:none"></button></div></section>
+    <section class="view" id="v-vazifa">
+      <h2 class="t" id="vH"></h2><p class="st" id="vS"></p>
+      <div class="org"><div class="card pn"><h4 id="oWh"></h4><p id="oWp"></p><p id="oWy"></p></div><div class="card pn"><h4 id="oWi"></h4><div class="prt" id="oPr" style="margin-top:12px"></div></div></div>
+      <h3 class="t2" id="oDh"></h3><div class="dg" id="oDo"></div>
+      <h3 class="t2" id="tkH"></h3><div class="tk" id="tk"></div>
+      <h3 class="t2" id="oDy"></h3><div class="day" id="oDa"></div>
+      <div class="note" id="vN"></div>
+    </section>
+    <section class="view" id="v-lavozim"><h2 class="t" id="lvH"></h2><p class="st" id="lvS"></p><div class="fl" id="lvF"></div><div class="lv" id="lv"></div><div class="note" id="lvN"></div></section>
+    <section class="view" id="v-about"><h2 class="t" id="aH"></h2><p class="lead" id="aL"></p><div class="facts" id="aF"></div><h3 class="t2" id="aHw"></h3><div class="flow steps" id="aS"></div><h3 class="t2" id="lgH"></h3><div class="tl" id="aT"></div></section>
+    <section class="view" id="v-contact"><h2 class="t" id="cH"></h2><p class="st" id="cS"></p>
+      <div class="ctc"><div class="card pn" id="cL"></div>
+        <div class="card pn"><form id="cf" novalidate>
+          <label id="lN" for="cn"></label><input id="cn" maxlength="80">
+          <label id="lP" for="cp"></label><input id="cp" maxlength="13" inputmode="numeric" autocomplete="tel" value="+998" placeholder="+998901234567">
+          <input class="hp" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" placeholder="website">
+          <label id="lM" for="ct"></label><textarea id="ct" maxlength="1500"></textarea>
+          <div style="margin-top:14px"><button class="btn p" id="cs" type="submit"></button></div><div class="msg" id="cm"></div></form></div></div>
+    </section>
+  </main>
+  <footer><span>© <span id="yr"></span> <b id="ft"></b></span><a href="tel:+998916074141">📞 +998 91 607 41 41</a></footer>
 </div>
-<div class="mm" id="mm"><nav id="mk"></nav><div class="mlg" id="mlg"></div><a class="mcta" href="/tizim">🔐 <span id="mloginT"></span></a></div></header>
-<main>
-<div class="view on" id="v-home">
-  <section class="hero" id="top"><div class="wrap hw">
-    <div class="hl">
-      <h1 id="hTitle"></h1>
-      <p class="hsub" id="orgline"></p>
-    </div>
-    <div class="hv" id="hv"><picture><source srcset="/icons/logo-shield.webp" type="image/webp"><img src="/icons/logo-shield.png" width="512" height="512" alt="" decoding="async" fetchpriority="high" onerror="this.closest('.hv').style.display='none'"></picture></div>
-  </div></section>
-  <section class="s" id="news"><div class="wrap">
-    <div class="sech"><h2 id="latT"></h2><button type="button" class="allk" id="latA"></button></div>
-    <div class="latest" id="latest"></div>
-  </div></section>
-  <section class="s" id="all"><div class="wrap">
-    <div class="sech"><h2 id="allT"></h2><span class="tot" id="tot"></span></div>
-    <div class="tools"><div class="chips" id="chips"></div><label class="fs"><span>🔎</span><input id="fq" type="search" autocomplete="off" maxlength="80"></label></div>
-    <div class="grid" id="grid"></div>
-    <div class="mrow"><button class="btn gold more-btn" id="moreBtn" style="display:none"></button><small id="shownT"></small></div>
-  </div></section>
-</div>
-<div class="view" id="v-vazifa"><section class="s vtop"><div class="wrap">
-  <div class="sh"><h2 id="hT"></h2><p id="sT"></p><div class="bar"></div></div>
-  <div class="tk" id="tk"></div><div class="tknote" id="nT"></div>
-</div></section></div>
-<div class="view" id="v-about"><section class="s vtop"><div class="wrap">
-  <div class="sh"><h2 id="aH"></h2><div class="bar"></div></div>
-  <p class="lead" id="aL"></p><div class="facts" id="aF"></div>
-  <h3 class="sub" id="hw"></h3><div class="flow" id="aS"></div>
-  <h3 class="sub" id="lgH"></h3><div class="tl" id="aT"></div>
-</div></section></div>
-<div class="view" id="v-contact"><section class="s vtop"><div class="wrap">
-  <div class="sh"><h2 id="cH"></h2><p id="cS"></p><div class="bar"></div></div>
-  <div class="contact"><div class="panel cl" id="cL"></div>
-    <div class="panel"><form id="cf" novalidate>
-      <label id="lN"></label><input id="cn" maxlength="80">
-      <label id="lP"></label><input id="cp" maxlength="13" inputmode="numeric" autocomplete="tel" value="+998" placeholder="+998957877474">
-      <input class="hp" id="hp" tabindex="-1" autocomplete="off" placeholder="website">
-      <label id="lM"></label><textarea id="ct" maxlength="1500"></textarea>
-      <button class="btn gold" id="cs" type="submit"></button><div class="msg" id="cm"></div></form></div></div>
-</div></section></div>
-</main>
-<footer><div class="wrap in"><span>© <span id="yr"></span> <b id="ft"></b></span><a href="tel:+998916074141">📞 +998 91 607 41 41</a></div></footer>
-<div class="modal" id="md"><div class="mb" id="mb"></div></div>
-<div class="lb" id="lb"><button class="lx" id="lbx">✕</button><button class="lk2" id="lbk">🔗 Rasm havolasi</button><button class="ll" id="lbl">‹</button><img id="lbi" alt=""><button class="lr" id="lbr">›</button><span class="lc" id="lbc"></span></div>
-<div class="modal" id="tm"><div class="mb" id="tmb"></div></div>
-<script type="application/json" id="siteDefs">[{"k": "about_lead", "l": "Tizim haqida: kiriş matni", "d": "«Çiqindi poligonlarini boşqariş direksiyasi» — çiqindi poligonlarini boşqariş sohasida faoliyat yurituvçi davlat muassasasi. Andijon viloyatida poligonlar iş jarayoni Andijon viloyat hududiy boşqarmasi orqali nazorat qilinadi, har bir texnika GPS orqali kuzatiladi."}, {"k": "f1_p", "l": "Tizim haqida: Maqomi", "d": "Yuridik şaxs maqomiga ega davlat muassasasi"}, {"k": "f2_p", "l": "Tizim haqida: Böysunuvi", "d": "Çiqindilarni boşqariş va sirkulyar iqtisodiyotni rivojlantiriş agentligi tizimi"}, {"k": "f3_p", "l": "Tizim haqida: Hudud", "d": "Andijon viloyati poligonlari"}, {"k": "f4_p", "l": "Tizim haqida: Taşkiliy şakli", "d": "Budjet taşkiloti — davlat budjeti hisobidan moliyalaştiriladi"}, {"k": "task1", "l": "Asosiy vazifa 1", "d": "Poligonlar boşqarişini tizimlaştiriş, modernizatsiya qiliş va optimallaştiriş"}, {"k": "task2", "l": "Asosiy vazifa 2", "d": "Poligonga kelgan çiqindini qabul qiliş, saralaş va utilizatsiyasini taşkil etiş"}, {"k": "task3", "l": "Asosiy vazifa 3", "d": "Çiqindi hajmini yagona elektron tizim orqali hisobga oliş va hisobot beriş"}, {"k": "task4", "l": "Asosiy vazifa 4", "d": "Poligonlarda suriş, ziçlaş va tekislaş işlari"}, {"k": "task5", "l": "Asosiy vazifa 5", "d": "Poligonlarni rekultivatsiya qiliş, yopiş va infratuzilma bilan ta'minlaş"}, {"k": "task6", "l": "Asosiy vazifa 6", "d": "Poligon gazi (metan) va muqobil energiya imkoniyatlarini örganiş"}, {"k": "task7", "l": "Asosiy vazifa 7", "d": "2030-yilgaça poligonlarni 50 foizga qisqartiriş dasturlarida iştirok etiş"}]</script>
+<nav class="bn" id="bn"></nav>
+<div class="modal" id="md" role="dialog" aria-modal="true"><div class="mb" id="mb"></div></div>
+<div class="modal" id="tm" role="dialog" aria-modal="true"><div class="mb" id="tmb"></div></div>
+<div class="lb" id="lb" role="dialog" aria-modal="true"><button class="lx" id="lbx">✕</button><button class="lk2" id="lbk"></button><button class="ll" id="lbl">‹</button><img id="lbi" alt=""><button class="lr" id="lbr">›</button><span class="lc2" id="lbc"></span></div>
+<div class="toast" id="toast"></div>
+<script src="/site-data.js"></script>
 <script>
-var U={
-nav_home:["Boş sahifa","Главная","Home"],nav_news:["Yangiliklar","Новости","News"],nav_tasks:["Asosiy vazifalar","Основные задачи","Main tasks"],nav_about:["Tizim haqida","О системе","About"],nav_contact:["Boğlaniş","Контакты","Contact"],login:["Tizimga kiriş","Вход в систему","Sign in"],
-hero_kick:["Rasmiy axborot sayti","Официальный информационный сайт","Official information website"],hero_sub:["Davlat muassasasi · Andijon viloyat hududiy boşqarmasi","Государственное учреждение · Андижанское областное территориальное управление","State institution · Andijan Regional Territorial Department"],
-f_ph:["Sarlavha yoki matn böyiça qidiriş…","Поиск по заголовку или тексту…","Search by title or text…"],
-lat_h:["Eng sönggi","Последние новости","Latest"],all_a:["Barçasi","Все новости","See all"],all_h:["Barça yangiliklar","Все новости","All news"],
-total:["Jami: {n} ta yangilik","Всего новостей: {n}","Total: {n} posts"],found:["Topildi: {m} / {n}","Найдено: {m} из {n}","Found: {m} of {n}"],shown:["{m} / {n} ta körsatilmoqda","Показано {m} из {n}","Showing {m} of {n}"],
-nores:["Heç narsa topilmadi. Boşqa söz bilan urinib köring.","Ничего не найдено. Попробуйте другой запрос.","Nothing found. Try another search."],
-
-cat_all:["Barçasi","Все","All"],"cat_Yangilik":["Yangilik","Новости","News"],"cat_E'lon":["E'lon","Объявление","Announcement"],"cat_Ish jarayoni":["Iş jarayoni","Рабочий процесс","Operations"],"cat_Tadbir":["Tadbir","Мероприятие","Event"],
-more:["Yana körsatiş","Показать ещё","Show more"],read:["Batafsil öqiş →","Читать подробнее →","Read more →"],det:["Batafsil →","Подробнее →","Details →"],
-empty:["📰 Hozirça yangiliklar e'lon qilinmagan. Tez orada şu yerda paydo böladi.","📰 Новости пока не опубликованы. Скоро они появятся здесь.","📰 No news published yet. It will appear here soon."],
-nocat:["Bu bölimda hozirça yangilik yöq.","В этом разделе пока нет новостей.","No news in this section yet."],
-loaderr:["Yangiliklarni yuklab bölmadi. Internetni tekşirib, sahifani yangilang.","Не удалось загрузить новости. Проверьте интернет и обновите страницу.","Could not load the news. Check your connection and refresh."],
-h_tasks:["Asosiy vazifalar","Основные задачи","Main tasks"],
-s_tasks:["Har bir vazifa ustiga bosing — töliq ma'lumot, rasmiy manba va tasdiqlangan sanani körasiz","Нажмите на задачу — полное описание, официальный источник и дата утверждения","Click a task to see full details, the official source and the approval date"],
-tasks_note:["Ma'lumotlar rasmiy hujjatlar (lex.uz) va davlat organlarining rasmiy xabarlari (gov.uz) asosida tayyorlangan. Aniq vakolatlar uçun direksiya nizomiga qarang.","Сведения подготовлены на основе официальных документов (lex.uz) и сообщений госорганов (gov.uz). Точные полномочия см. в положении о Дирекции.","Based on official documents (lex.uz) and government announcements (gov.uz). See the Directorate's charter for exact powers."],
-src_n:["{n} ta rasmiy manba","Официальных источников: {n}","{n} official sources"],task_of:["Vazifa {i} / {n}","Задача {i} / {n}","Task {i} / {n}"],
-src_h:["📜 Manba va tasdiqlangan sana","📜 Источник и дата утверждения","📜 Source and approval date"],d_appr:["tasdiqlangan","утверждено","approved"],d_pub:["e'lon qilingan","опубликовано","published"],
-h_about:["Tizim haqida","О системе","About the system"],
-about_lead:["«Çiqindi poligonlarini boşqariş direksiyasi» — çiqindi poligonlarini boşqariş sohasida faoliyat yurituvçi davlat muassasasi. Andijon viloyatida poligonlar iş jarayoni Andijon viloyat hududiy boşqarmasi orqali nazorat qilinadi, har bir texnika GPS orqali kuzatiladi.","«Дирекция по управлению мусорными полигонами» — государственное учреждение, работающее в сфере управления полигонами отходов. В Андижанской области работа полигонов контролируется через Андижанское областное территориальное управление, каждая единица техники отслеживается по GPS.","“The Directorate for Management of Waste Landfills” is a state institution working in the field of landfill management. In Andijan region landfill operations are overseen through the Andijan Regional Territorial Department, and every vehicle is tracked by GPS."],
-f1_h:["Maqomi","Статус","Status"],f1_p:["Yuridik şaxs maqomiga ega davlat muassasasi","Государственное учреждение со статусом юридического лица","State institution with legal-entity status"],f1_s:["Asos: PQ-171, 31.05.2023","Основание: ПП-171 от 31.05.2023","Basis: Presidential Resolution PQ-171, 31.05.2023"],
-f2_h:["Böysunuvi","Подчинение","Subordination"],f2_p:["Çiqindilarni boşqariş va sirkulyar iqtisodiyotni rivojlantiriş agentligi tizimi","Система Агентства по управлению отходами и развитию циркулярной экономики","System of the Agency for Waste Management and Circular Economy Development"],f2_s:["Asos: VMQ-648, 16.10.2025; gov.uz","Основание: ПКМ-648 от 16.10.2025; gov.uz","Basis: Cabinet Resolution 648, 16.10.2025; gov.uz"],
-f3_h:["Hudud","Территория","Territory"],f3_p:["Andijon viloyati poligonlari","Полигоны Андижанской области","Landfills of Andijan region"],f3_s:["Andijon viloyat hududiy boşqarmasi","Андижанское областное территориальное управление","Andijan Regional Territorial Department"],
-f4_h:["Taşkiliy şakli","Организационная форма","Organizational form"],f4_p:["Budjet taşkiloti — davlat budjeti hisobidan moliyalaştiriladi","Бюджетная организация — финансируется из государственного бюджета","Budget-funded organization — financed from the state budget"],f4_s:["Hisob-kitoblar davlat ğaznaçiligi orqali","Расчёты через государственное казначейство","Settlements via the state treasury"],
-how_h:["Qanday işlaymiz","Как мы работаем","How we work"],
-s1_b:["Poligonga kiriş","Въезд на полигон","Arrival at the landfill"],s1_p:["Texnika poligonga çiqindi olib keladi","Техника доставляет отходы на полигон","Vehicles deliver waste to the landfill"],
-s2_b:["GPS nazorat","GPS-контроль","GPS monitoring"],s2_p:["Kiriş-çiqiş vaqti avtomatik qayd etiladi","Время въезда и выезда фиксируется автоматически","Entry and exit times are recorded automatically"],
-s3_b:["Kunlik hisob","Ежедневный учёт","Daily records"],s3_p:["Qatnovlar va hajm elektron tizimda hisobga olinadi","Рейсы и объёмы учитываются в электронной системе","Trips and volumes are logged in the electronic system"],
-s4_b:["Oçiq axborot","Открытая информация","Open information"],s4_p:["Natijalar va yangiliklar saytda e'lon qilinadi","Результаты и новости публикуются на сайте","Results and news are published on the site"],
-legal_h:["Huquqiy asoslar","Правовая основа","Legal basis"],
-l1_b:["PF-5580 — tölovlar tizimi va poligonlar zanjiri","УП-5580 — система платежей и цепочка полигонов","Decree PF-5580 — payment system and landfill chain"],l1_p:["Qattiq maişiy çiqindilarni töplaş va olib çiqiş tölovlari tizimi; poligonlar çiqindini qabul qilib, saralab, utilizatsiyasini taşkil etadi.","Система платежей за сбор и вывоз ТБО; полигоны принимают отходы, сортируют их и организуют утилизацию.","Payment system for municipal solid waste collection and removal; landfills receive and sort waste and arrange its utilization."],
-l2_b:["PQ-171 — Ekologiya vazirligi faoliyati","ПП-171 — деятельность Министерства экологии","Resolution PQ-171 — activity of the Ministry of Ecology"],l2_p:["«Çiqindi poligonlarini boşqariş direksiyasi» davlat muassasasi vazirlik tizimidagi taşkilotlar qatorida körsatilgan.","Государственное учреждение «Дирекция по управлению мусорными полигонами» указано среди организаций в системе министерства.","The state institution “Directorate for Management of Waste Landfills” is listed among organizations within the ministry's system."],
-l3_b:["PF-5 — çiqindi boşqariş tizimini takomillaştiriş","УП-5 — совершенствование системы управления отходами","Decree PF-5 — improving the waste management system"],l3_p:["Poligonlarni rekultivatsiya qiliş va yopiş, muhandislik-kommunikatsiya infratuzilmasi bilan ta'minlaş böyiça manzilli dasturlar.","Адресные программы рекультивации и закрытия полигонов, обеспечения их инженерно-коммуникационной инфраструктурой.","Targeted programs for landfill recultivation and closure and for providing engineering and utility infrastructure."],
-l4_b:["PF-56 — çiqindi qayta işlaş sohasini kompleks tizimlaştiriş","УП-56 — комплексная систематизация переработки отходов","Decree PF-56 — comprehensive systematization of waste processing"],l4_p:["Poligonlarni 2030-yilgaça 50 foizga qisqartiriş maqsadi; poligon ma'lumotlarini yagona elektron tizim orqali hisobga oliş.","Цель — сократить полигоны на 50% к 2030 году; учёт данных полигонов через единую электронную систему.","Goal: reduce landfills by 50% by 2030; landfill data recorded through a single electronic system."],
-l5_b:["VMQ-648 — Çiqindilarni boşqariş agentligi","ПКМ-648 — Агентство по управлению отходами","Cabinet Resolution 648 — Waste Management Agency"],l5_p:["Ekologiya vazirligi huzurida Çiqindilarni boşqariş va sirkulyar iqtisodiyotni rivojlantiriş agentligi faoliyati taşkil etildi.","Создано Агентство по управлению отходами и развитию циркулярной экономики при Министерстве экологии.","The Agency for Waste Management and Circular Economy Development was established under the Ministry of Ecology."],
-h_contact:["Boğlaniş","Контакты","Contact"],s_contact:["Savol, taklif yoki murojaatingizni yuboring — xabar bevosita mas'ulga yetadi","Отправьте вопрос, предложение или обращение — сообщение дойдёт напрямую ответственному","Send your question, suggestion or request — it goes straight to the person in charge"],
-c_phone:["Telefon","Телефон","Phone"],c_org:["Taşkilot","Организация","Organization"],c_reg:["Hudud","Регион","Region"],
-org_name:["Çiqindi poligonlarini boşqariş direksiyasi","Дирекция по управлению мусорными полигонами","Directorate for Management of Waste Landfills"],reg_name:["Andijon viloyati","Андижанская область","Andijan region"],
-orgline:["«Çiqindi poligonlarini boşqariş direksiyasi» — Davlat muassasasi — Andijon viloyat hududiy boşqarmasi","«Дирекция по управлению мусорными полигонами» — Государственное учреждение — Андижанское областное территориальное управление","“Directorate for Management of Waste Landfills” — State institution — Andijan Regional Territorial Department"],
-f_name:["Ismingiz","Ваше имя","Your name"],ph_name:["Ism familiyangiz","Имя и фамилия","Full name"],f_phone:["Telefon raqamingiz","Ваш номер телефона","Your phone number"],f_msg:["Xabar / savol","Сообщение / вопрос","Message / question"],ph_msg:["Savol yoki murojaatingizni yozing…","Напишите вопрос или обращение…","Write your question or request…"],
-send:["✉️ Yuboriş","✉️ Отправить","✉️ Send"],sending:["⏳ Yuborilmoqda…","⏳ Отправка…","⏳ Sending…"],
-e_short:["Xabar matnini yozing.","Напишите текст сообщения.","Please write a message."],
-e_phone:["Telefon raqam +998 bilan jami 12 ta raqam bölişi şart. Masalan: +998957877474","Номер должен содержать 12 цифр вместе с +998. Например: +998957877474","The number must have 12 digits including +998. Example: +998957877474"],
-ok_sent:["✅ Rahmat! Murojaatingiz yuborildi. Tez orada javob beramiz.","✅ Спасибо! Ваше обращение отправлено. Мы скоро ответим.","✅ Thank you! Your request has been sent. We will reply soon."],
-e_net:["❌ Aloqa yöq. Internetni tekşiring yoki +998 91 607 41 41 ga qönğiroq qiling.","❌ Нет связи. Проверьте интернет или позвоните +998 91 607 41 41.","❌ No connection. Check your internet or call +998 91 607 41 41."],
-foot:["Çiqindi poligonlarini boşqariş direksiyasi · Andijon viloyat hududiy boşqarmasi","Дирекция по управлению мусорными полигонами · Андижанское областное территориальное управление","Directorate for Management of Waste Landfills · Andijan Regional Territorial Department"],
-share:["🔗 Ulaşiş","🔗 Поделиться","🔗 Share"],tg:["✈️ Telegram","✈️ Telegram","✈️ Telegram"],copy:["📋 Nusxa oliş","📋 Копировать ссылку","📋 Copy link"],copied:["✅ Nusxalandi","✅ Скопировано","✅ Copied"],
-cm_h:["💬 Izohlar","💬 Комментарии","💬 Comments"],cm_name:["Ismingiz (ixtiyoriy)","Ваше имя (необязательно)","Your name (optional)"],cm_text:["Izohingizni yozing…","Напишите комментарий…","Write a comment…"],cm_send:["Yuboriş","Отправить","Post"],
-cm_none:["Hozirça izoh yöq. Birinçi böling!","Комментариев пока нет. Будьте первым!","No comments yet. Be the first!"],cm_ok:["✅ Izoh qöşildi","✅ Комментарий добавлен","✅ Comment added"],cm_guest:["Mehmon","Гость","Guest"],
-zoom:["🔍 kattalaştiriş","🔍 увеличить","🔍 enlarge"],yt:["▶ YouTube'da oçiş ↗","▶ Открыть на YouTube ↗","▶ Open on YouTube ↗"],vopen:["▶ Videoni oçiş","▶ Открыть видео","▶ Open video"],video:["video","видео","video"],imglink:["🔗 Rasm havolasi","🔗 Ссылка на фото","🔗 Photo link"]
-};
-var MONTHS=[["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentabr","oktabr","noyabr","dekabr"],["января","февраля","марта","апреля","мая","июня","июля","августа","сентября","октября","ноября","декабря"],["January","February","March","April","May","June","July","August","September","October","November","December"]];
-var DOCS={
-g1:{u:'https://gov.uz/oz/eco/news/view/36875',d:'19.02.2025',pub:1,n:["gov.uz — Ekologiya, atrof-muhitni muhofaza qiliş va iqlim özgarişi vazirligi xabari «Çiqindi poligonlarining ekologik holati yaxşilanmoqda»","gov.uz — сообщение Министерства экологии, охраны окружающей среды и изменения климата «Экологическое состояние полигонов отходов улучшается»","gov.uz — announcement of the Ministry of Ecology, Environmental Protection and Climate Change “The ecological condition of waste landfills is improving”"],t:["Direksiya vazifalari: poligonlar boşqaruvini tizimlaştiriş, modernizatsiya qiliş va optimallaştiriş; metan gazini baholaş; poligonlarni suriş, ziçlaş va tekislaş.","Задачи Дирекции: систематизация, модернизация и оптимизация управления полигонами; оценка объёмов метана; сдвигание, уплотнение и выравнивание полигонов.","Tasks of the Directorate: systematization, modernization and optimization of landfill management; assessment of methane volumes; pushing, compacting and leveling of landfills."]},
-p5580:{u:'https://www.lex.uz/docs/-4072861',d:'22.11.2018',n:["PF-5580 — «Qattiq maişiy çiqindilarni töplaş va olib çiqiş uçun tölovlarni tölaş tizimini tubdan takomillaştiriş çora-tadbirlari töğrisida» (Prezident Farmoni)","УП-5580 — «О мерах по коренному совершенствованию системы оплаты сбора и вывоза твёрдых бытовых отходов» (Указ Президента)","Decree PF-5580 — “On measures to radically improve the system of payments for collection and removal of solid household waste” (Presidential Decree)"],t:["Poligonlar sanitar tozalaş korxonalari olib kelgan maişiy çiqindilarni qabul qiladi, saralaydi va utilizatsiya qilinişini taşkil etadi (3-bosqiç). Hisobga olişning yagona elektron tizimi ma'lumotlari asosida har bir tonna uçun tölov hisoblanadi.","Полигоны принимают бытовые отходы, доставленные предприятиями санитарной очистки, сортируют их и организуют утилизацию (3-й этап). Платёж за каждую тонну рассчитывается на основе данных единой электронной системы учёта.","Landfills receive household waste delivered by sanitation enterprises, sort it and arrange its utilization (stage 3). Payment per tonne is calculated from data of the single electronic accounting system."]},
-p56:{u:'https://lex.uz/uz/docs/-7445858',d:'24.03.2025',n:["PF-56 — «Çiqindilarni qayta işlaş sohasini yanada takomillaştiriş hamda kompleks tizimlaştiriş çora-tadbirlari töğrisida» (Prezident Farmoni)","УП-56 — «О мерах по дальнейшему совершенствованию и комплексной систематизации сферы переработки отходов» (Указ Президента)","Decree PF-56 — “On measures to further improve and comprehensively systematize the waste processing sector” (Presidential Decree)"],t:["6-ilova 1(v)-band (PF-5580 ga özgartiriş): Direksiya poligonga töğridan-töğri kelgan qayta işlanmagan çiqindini saralaydi, kul utilizatsiyasini taşkil etadi va yagona hisob tizimi orqali Agentlikka hisobot beradi.","Приложение 6, п. 1(в) (изменение к УП-5580): Дирекция сортирует необработанные отходы, поступившие напрямую на полигон, организует утилизацию золы и отчитывается перед Агентством через единую систему учёта.","Annex 6, item 1(v) (amendment to PF-5580): the Directorate sorts unprocessed waste delivered directly to the landfill, arranges ash utilization and reports to the Agency through the single accounting system."]},
-p56a:{u:'https://lex.uz/uz/docs/-7445858',d:'24.03.2025',n:["PF-56 — I bölim 1(a)-band va 9-band","УП-56 — раздел I, п. 1(а) и п. 9","Decree PF-56 — Section I, item 1(a) and item 9"],t:["Mavjud qattiq maişiy çiqindi poligonlarini 2030-yilgaça 50 foizga qisqartiriş; Agentlik rekultivatsiyani amalga oşiradi va poligonlarni tartibga keltiriş, rekultivatsiya va yopiş böyiça buyurtmaçi vazifasini bajaradi (9-band).","Сократить действующие полигоны твёрдых бытовых отходов на 50% к 2030 году; Агентство осуществляет рекультивацию и выступает заказчиком работ по приведению в порядок, рекультивации и закрытию полигонов (п. 9).","Reduce existing municipal solid waste landfills by 50% by 2030; the Agency carries out recultivation and acts as customer for tidying, recultivation and closure of landfills (item 9)."]},
-p56e:{u:'https://lex.uz/uz/docs/-7445858',d:'24.03.2025',n:["PF-56 — 4-band (d), (m) va 4-ilova","УП-56 — п. 4 (d), (m) и приложение 4","Decree PF-56 — item 4 (d), (m) and Annex 4"],t:["Çiqindidan muqobil energiya oliş; investorlarga poligondagi çiqindi gazidan elektr energiyasi işlab çiqariş imkoni (4-ilova 8-band); muqobil energiya narxlari 2026-yildan.","Получение альтернативной энергии из отходов; возможность для инвесторов производить электроэнергию из газа полигонов (прил. 4, п. 8); цены на альтернативную энергию — с 2026 года.","Obtaining alternative energy from waste; opportunity for investors to generate electricity from landfill gas (Annex 4, item 8); alternative energy prices from 2026."]},
-p5:{u:'https://lex.uz/en/docs/-6732832',d:'04.01.2024',n:["PF-5 — «Çiqindilarni boşqariş tizimini takomillaştiriş va ularning ekologik vaziyatga salbiy ta'sirini kamaytiriş böyiça çora-tadbirlar töğrisida» (Prezident Farmoni)","УП-5 — «О мерах по совершенствованию системы управления отходами и снижению их негативного воздействия на экологическую обстановку» (Указ Президента)","Decree PF-5 — “On measures to improve the waste management system and reduce its negative impact on the environment” (Presidential Decree)"],t:["11-band: 2024–2025-yillarda poligonlarni rekultivatsiya qiliş va tuproq qatlami bilan yopiş (4a-ilova) hamda 2024-yilda muhandislik-kommunikatsiya infratuzilmasi bilan ta'minlaş (4b-ilova) manzilli dasturlari. 12-band: 2030-yildan qayta işlaşga yaroqli çiqindini poligonga joylaştiriş taqiqlanadi.","П. 11: адресные программы на 2024–2025 годы по рекультивации и закрытию полигонов с покрытием слоем грунта (прил. 4a) и обеспечению инженерно-коммуникационной инфраструктурой в 2024 году (прил. 4b). П. 12: с 2030 года размещение на полигонах отходов, пригодных для переработки, запрещается.","Item 11: targeted programs for 2024–2025 for recultivation and closure of landfills with a soil layer (Annex 4a) and for engineering and utility infrastructure in 2024 (Annex 4b). Item 12: from 2030, placing recyclable waste in landfills is prohibited."]}
-};
-var TASKS=[
-{c:['#2f6bff','#7aa2ff'],t:["Poligonlar boşqarişini tizimlaştiriş, modernizatsiya qiliş va optimallaştiriş","Систематизация, модернизация и оптимизация управления полигонами","Systematization, modernization and optimization of landfill management"],s:["Poligonlar işini yagona tizimga soliş va zamonaviylaştiriş.","Приведение работы полигонов в единую систему и её модернизация.","Bringing landfill operations into a single system and modernizing them."],x:["Direksiyaning asosiy vazifalaridan biri — çiqindi poligonlari boşqarişini yagona tizimga soliş, eskirgan usullarni zamonaviylaştiriş va iş jarayonini samaraliroq qiliş. Bu iş Agentlik tizimida olib boriladi.","Одна из основных задач Дирекции — привести управление мусорными полигонами в единую систему, модернизировать устаревшие методы и сделать рабочие процессы эффективнее. Работа ведётся в системе Агентства.","One of the Directorate's main tasks is to bring landfill management into a single system, modernize outdated methods and make workflows more efficient. This work is carried out within the Agency's system."],src:['g1']},
-{c:['#18a35a','#7ae0a6'],t:["Poligonga kelgan çiqindini qabul qiliş, saralaş va utilizatsiyasini taşkil etiş","Приём, сортировка и организация утилизации отходов, поступивших на полигон","Receiving, sorting and arranging utilization of waste delivered to the landfill"],s:["Qabul → saralaş → utilizatsiya zanjiri.","Цепочка: приём → сортировка → утилизация.","Chain: receiving → sorting → utilization."],x:["Poligonlar sanitar tozalaş korxonalari olib kelgan maişiy çiqindini qabul qiladi, saralaydi va utilizatsiya qilinişini taşkil etadi. Yoqiş natijasida hosil bölgan kul utilizatsiyasi ham şu tizimda taşkil etiladi.","Полигоны принимают бытовые отходы, доставленные предприятиями санитарной очистки, сортируют их и организуют утилизацию. Утилизация золы, образовавшейся при сжигании, также организуется в этой системе.","Landfills receive household waste delivered by sanitation enterprises, sort it and arrange its utilization. Utilization of ash produced by incineration is organized in the same system."],src:['p5580','p56']},
-{c:['#7a4dff','#b79bff'],t:["Çiqindi hajmini yagona elektron tizim orqali hisobga oliş va hisobot beriş","Учёт объёма отходов в единой электронной системе и отчётность","Recording waste volumes in the single electronic system and reporting"],s:["Har bir tonna elektron tizimda hisobga olinadi.","Каждая тонна учитывается в электронной системе.","Every tonne is recorded in the electronic system."],x:["Poligonga qabul qilingan va utilizatsiya qilingan çiqindi «Hisobga olişning yagona elektron tizimi» orqali hisobga olinadi va Agentlikka hisobot beriladi. Tölovlar şu ma'lumotlar asosida har bir tonna uçun hisoblanadi. Direksiya GPS va kunlik hisob tizimi ham şu nazoratni kuçaytiradi.","Отходы, принятые на полигон и утилизированные, учитываются через «Единую электронную систему учёта», по ним отчитываются перед Агентством. Платежи рассчитываются за каждую тонну на основе этих данных. GPS и система ежедневного учёта Дирекции усиливают этот контроль.","Waste received and utilized at the landfill is recorded through the “Single electronic accounting system” and reported to the Agency. Payments are calculated per tonne from these data. The Directorate's GPS and daily accounting system strengthen this control."],src:['p5580','p56']},
-{c:['#ff7a1a','#ffc08a'],t:["Poligonlarda suriş, ziçlaş va tekislaş işlari","Сдвигание, уплотнение и выравнивание отходов на полигонах","Pushing, compacting and leveling waste at landfills"],s:["Poligon maydonini tartibli va xavfsiz saqlaş.","Содержание территории полигона в порядке и безопасности.","Keeping the landfill area orderly and safe."],x:["Poligonlarda çiqindini suriş, ziçlaş va tekislaş işlari muntazam bajariladi. Rasmiy xabarga köra 2025-yil yanvar–fevral oylarida bu işlar sakkizta hududda, jumladan Toşkent, Samarqand va Farğona viloyatlarida amalga oşirilgan. Poligonlarni tuproq qatlami bilan yopiş ham alohida dastur doirasida olib boriladi.","На полигонах регулярно проводятся работы по сдвиганию, уплотнению и выравниванию отходов. По официальному сообщению, в январе–феврале 2025 года такие работы выполнены в восьми регионах, включая Ташкентскую, Самаркандскую и Ферганскую области. Закрытие полигонов слоем грунта также ведётся в рамках отдельной программы.","Pushing, compacting and leveling of waste is carried out regularly at landfills. According to an official announcement, in January–February 2025 such work was done in eight regions, including Tashkent, Samarkand and Fergana regions. Covering landfills with a soil layer is also done under a separate program."],src:['g1','p5']},
-{c:['#0fa38a','#7de0cf'],t:["Poligonlarni rekultivatsiya qiliş, yopiş va infratuzilma bilan ta'minlaş","Рекультивация и закрытие полигонов, обеспечение инфраструктурой","Recultivation and closure of landfills, providing infrastructure"],s:["Eski poligonlarni yopiş va ekologik holatini tiklaş.","Закрытие старых полигонов и восстановление экологии.","Closing old landfills and restoring their ecological condition."],x:["2024–2025-yillarga möljallangan manzilli dasturda poligonlarni rekultivatsiya qiliş va yopiş, şuningdek poligonlarni muhandislik-kommunikatsiya infratuzilmasi bilan ta'minlaş közda tutilgan. 2024-yil uçun dasturda taxminan 205 gektar maydon va 29 596,7 mln söm mablag' belgilangan. Rasmiy xabarda 2024-yilda 29 ta poligon (81,02 ga) rekultivatsiya qilingani aytilgan.","Адресная программа на 2024–2025 годы предусматривает рекультивацию и закрытие полигонов, а также обеспечение их инженерно-коммуникационной инфраструктурой. На 2024 год в программе определены около 205 гектаров и 29 596,7 млн сумов. В официальном сообщении указано, что в 2024 году рекультивировано 29 полигонов (81,02 га).","The targeted program for 2024–2025 provides for recultivation and closure of landfills and for supplying them with engineering and utility infrastructure. For 2024 the program set about 205 hectares and 29,596.7 million soums. An official announcement states that 29 landfills (81.02 ha) were recultivated in 2024."],src:['p5','p56a','g1']},
-{c:['#e6a100','#ffd76a'],t:["Poligon gazi (metan) va muqobil energiya imkoniyatlarini örganiş","Изучение газа полигонов (метана) и возможностей альтернативной энергии","Studying landfill gas (methane) and alternative energy options"],s:["Metan miqdorini baholaş va bioenergiya oliş.","Оценка объёма метана и получение биоэнергии.","Assessing methane volumes and producing bioenergy."],x:["Poligonlarda hosil bölgan metan gazi miqdorini baholaş va uni bioenergiyaga aylantiriş yönalişida iş olib borilmoqda; bu loyihalarda Jahon banki va Yevropa tiklaniş va taraqqiyot banki bilan hamkorlik qilinişi aytilgan. Qonunçilikda investorlarga poligondagi çiqindi gazidan elektr energiyasi işlab çiqariş imkoni berilgan.","Ведётся работа по оценке объёма метана, образующегося на полигонах, и его превращению в биоэнергию; сообщается о сотрудничестве по этим проектам со Всемирным банком и Европейским банком реконструкции и развития. Законодательство позволяет инвесторам производить электроэнергию из газа полигонов.","Work is under way to assess the methane generated at landfills and convert it into bioenergy; cooperation with the World Bank and the European Bank for Reconstruction and Development on these projects is reported. Legislation allows investors to generate electricity from landfill gas."],src:['g1','p56e']},
-{c:['#e5484d','#ff9ea1'],t:["2030-yilgaça poligonlarni 50 foizga qisqartiriş dasturlarida iştirok etiş","Участие в программах сокращения полигонов на 50% к 2030 году","Taking part in programs to reduce landfills by 50% by 2030"],s:["Çiqindi poligonlariga yukni kamaytiriş maqsadi.","Цель — снизить нагрузку на полигоны.","Goal: reduce the load on landfills."],x:["Davlat maqsadiga köra mavjud qattiq maişiy çiqindi poligonlari 2030-yilgaça 50 foizga qisqartirilişi kerak. 2030-yildan boşlab qayta işlaşga yoki muqobil energiya olişga yaroqli çiqindini poligonlarga joylaştiriş taqiqlanadi. Direksiya bu dasturlarni amalga oşirişda Agentlik va Vazirlik bilan hamkorlik qiladi.","По государственной цели действующие полигоны твёрдых бытовых отходов должны быть сокращены на 50% к 2030 году. С 2030 года размещение на полигонах отходов, пригодных для переработки или получения альтернативной энергии, запрещается. Дирекция участвует в реализации этих программ совместно с Агентством и Министерством.","Under the state target, existing municipal solid waste landfills must be reduced by 50% by 2030. From 2030, placing waste suitable for recycling or alternative energy in landfills is prohibited. The Directorate takes part in implementing these programs together with the Agency and the Ministry."],src:['p56a','p5']},
-{c:['#0b7ea8','#7fd0f0'],t:["Poligon texnik xodimi (texnik lavozim)","Технический сотрудник полигона (техническая должность)","Landfill technical officer (technical position)"],s:["Poligonga kirgan texnikani qabul qiliş, hisobga oliş va xavfsizlikni nazorat qiliş.","Приём техники на полигон, учёт рейсов и контроль безопасности.","Receiving vehicles at the landfill, logging trips and overseeing safety."],x:["Vazifalari:\n• Poligonga kirgan texnikani qabul qiliş, GPS va elektron tizimda kiriş-çiqiş vaqtini nazorat qiliş\n• Olib kelingan çiqindi turini va hajmini tekşiriş, qatnovlarni hisobga oliş\n• Çiqindilarni belgilangan joyga joylaştiriş va saralaş işlarini taşkil etiş\n• Poligon hududi, içki yöllar va texnikaning soz holatini kuzatiş\n• Ekologik, sanitariya va yonğin xavfsizligi talablariga rioya etilişini nazorat qiliş\n• Kunlik hisobotni tayyorlab, Andijon viloyat hududiy boşqarmasiga topşiriş\n\nTalablar:\n• Örta maxsus yoki oliy texnik (ekologiya, muhandislik) ma'lumot\n• Kompyuter va elektron hisob tizimlarida işlay oliş\n\nMas'uliyati:\n• Hisob ma'lumotlarining töğriligi va poligonda xavfsizlik qoidalariga rioya etilişi","Обязанности:\n• Приём техники, прибывшей на полигон; контроль времени въезда и выезда по GPS и в электронной системе\n• Проверка вида и объёма привезённых отходов, учёт рейсов\n• Организация размещения отходов в установленном месте и сортировки\n• Наблюдение за территорией полигона, внутренними дорогами и исправностью техники\n• Контроль соблюдения экологических, санитарных и противопожарных требований\n• Подготовка ежедневного отчёта и его передача в Андижанское областное территориальное управление\n\nТребования:\n• Среднее специальное или высшее техническое (экология, инженерия) образование\n• Умение работать с компьютером и электронными системами учёта\n\nОтветственность:\n• Достоверность данных учёта и соблюдение правил безопасности на полигоне","Duties:\n• Receive vehicles arriving at the landfill; monitor entry and exit times via GPS and the electronic system\n• Check the type and volume of delivered waste; record trips\n• Organize placement of waste in the designated area and sorting\n• Monitor the landfill territory, internal roads and the working condition of vehicles\n• Ensure compliance with environmental, sanitary and fire-safety requirements\n• Prepare the daily report and submit it to the Andijan Regional Territorial Department\n\nRequirements:\n• Secondary specialized or higher technical (ecology, engineering) education\n• Ability to work with computers and electronic accounting systems\n\nResponsibility:\n• Accuracy of records and compliance with safety rules at the landfill"],src:[]},
-];
-var LEGAL=[['22.11.2018','l1','https://www.lex.uz/docs/-4072861'],['31.05.2023','l2','https://www.lex.uz/uz/docs/-6479134'],['04.01.2024','l3','https://lex.uz/en/docs/-6732832'],['24.03.2025','l4','https://lex.uz/uz/docs/-7445858'],['16.10.2025','l5','https://www.lex.uz/uz/docs/-7771554']];
 (function(){
 var W='https://direksiyapoligonbot.rumaysoyim.workers.dev',$=function(i){return document.getElementById(i)};
 var E=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})};
-/* ---- lotin -> kirill ---- */
+/* ---- matnlar: umumiy (site-data.js) + yangi dizayn uchun qo'shimcha ---- */
+var U=U0;
+var UX={
+nav_news:["Yangiliklar","Новости","News"],nav_lav:["Lavozimlar","Должности","Positions"],brand_s:["Çiqindi poligonlari","Полигоны отходов","Waste landfills"],
+g1:["Xayrli tong","Доброе утро","Good morning"],g2:["Xayrli kun","Добрый день","Good afternoon"],g3:["Xayrli keç","Добрый вечер","Good evening"],g4:["Xayrli tun","Доброй ночи","Good night"],
+hello:["Direksiya saytiga xuş kelibsiz","Добро пожаловать на сайт Дирекции","Welcome to the Directorate's website"],
+q:["Qidiriş: yangilik, vazifa, lavozim…","Поиск: новости, задачи, должности…","Search news, tasks, positions…"],q_none:["Heç nima topilmadi","Ничего не найдено","Nothing found"],
+th_d:["Tungi rejim","Тёмная тема","Dark mode"],th_l:["Kunduzgi rejim","Светлая тема","Light mode"],
+dz_h:["Dizayn","Дизайн","Design"],dz_new:["Yangi","Новый","New"],dz_old:["Eski","Старый","Old"],dz_btn:["Eski dizayn","Старый дизайн","Old design"],
+lang_h:["Til","Язык","Language"],login_s:["Xodimlar uçun içki tizim","Внутренняя система для сотрудников","Internal system for staff"],login_b:["Kiriş","Войти","Sign in"],time_l:["Andijon vaqti","Время в Андижане","Andijan time"],
+hero_tag:["🏛 Davlat muassasasi · Andijon viloyati","🏛 Государственное учреждение · Андижанская область","🏛 State institution · Andijan region"],
+st_news:["Yangiliklar","Новости","News"],st_news_s:["saytda eʼlon qilingan","опубликовано на сайте","published on the site"],
+st_task:["Asosiy vazifalar","Основные задачи","Main tasks"],st_task_s:["faoliyat yönalişlari","направления работы","areas of work"],
+st_lav:["Lavozimlar","Должности","Positions"],st_lav_s:["vazifalari batafsil yozilgan","с подробными обязанностями","with detailed duties"],
+st_doc:["Huquqiy hujjatlar","Правовые документы","Legal documents"],st_doc_s:["lex.uz dagi rasmiy hujjatlar","официальные документы на lex.uz","official documents on lex.uz"],
+ch_h:["Yangiliklar oylar böyiça","Новости по месяцам","News by month"],ch_s:["Oxirgi 6 oy","Последние 6 месяцев","Last 6 months"],ch_t:["Jami: {n}","Всего: {n}","Total: {n}"],ch_n:["{n} ta","{n}","{n}"],
+gg_h:["2030-yilgaça maqsad","Цель до 2030 года","Target by 2030"],gg_l:["maqsad","цель","target"],
+gg_p:["Mavjud poligonlarni 50 foizga qisqartiriş. Bu davlat maqsadi, hozirgi natija emas.","Сократить действующие полигоны на 50%. Это государственная цель, а не текущий результат.","Reduce existing landfills by 50%. This is a national target, not current progress."],
+ln_h:["Sönggi yangiliklar","Последние новости","Latest news"],all:["Barçasi →","Все →","All →"],
+n_s:["Direksiya faoliyati, eʼlonlar va poligonlardagi iş jarayoni","Деятельность Дирекции, объявления и работа на полигонах","Directorate activity, announcements and work at the landfills"],
+v_s:["Direksiya nima, nima uçun kerak va har kuni qanday işlar qiladi","Что такое Дирекция, зачем она нужна и чем занимается каждый день","What the Directorate is, why it exists and what it does every day"],
+lav_s:["Poligon xodimlari: har bir lavozimning vazifasi, talablari va masʼuliyati. Batafsil uçun lavozim ustiga bosing.","Сотрудники полигона: обязанности, требования и ответственность по каждой должности. Нажмите на должность для подробностей.","Landfill staff: the duties, requirements and responsibility of each position. Tap a position for details."],
+lg_boss:["Rahbariyat","Руководство","Management"],lg_tex:["Texnik","Технические","Technical"],lg_naz:["Nazorat","Контроль","Control"],
+lv_b:["Böysunadi","Подчиняется","Reports to"],lv_v:["Vazifalari","Обязанности","Duties"],lv_t:["Talablar","Требования","Requirements"],lv_m:["Masʼuliyati","Ответственность","Responsibility"],
+lv_n:["{a} ta vazifa · {b} ta talab","{a} обяз. · {b} треб.","{a} duties · {b} requirements"],
+lv_note:["Bu bölimdagi matn umumiy tavsif. Aniq vazifalar direksiyaning lavozim yöriqnomalarida belgilanadi.","Текст этого раздела — общее описание. Точные обязанности определяются должностными инструкциями Дирекции.","This section is a general description. Exact duties are set by the Directorate's job instructions."],
+src_own:["📋 Direksiya amaliyoti","📋 Практика Дирекции","📋 Directorate practice"],
+src_none:["Bu vazifa direksiyaning kundalik iş amaliyotidan olingan. Aniq tartib içki hujjatlarda belgilanadi.","Эта задача взята из повседневной практики Дирекции. Точный порядок определяется внутренними документами.","This task comes from the Directorate's daily practice. The exact procedure is set by internal documents."],
+more_nav:["Yana","Ещё","More"],theme_t:["Rejim","Тема","Theme"]
+};
+for(var k0 in UX)U[k0]=UX[k0];
 function tc(s){s=String(s==null?'':s).replace(/ç/g,'ch').replace(/Ç/g,'Ch').replace(/ş/g,'sh').replace(/Ş/g,'Sh').replace(/ı/g,'i').replace(/İ/g,'I').replace(/ñ/g,'ng').replace(/ğ/g,"g'").replace(/Ğ/g,"G'").replace(/ö/g,"o'").replace(/Ö/g,"O'").replace(/[‘’ʻʼ`´]/g,"'");
  var M={a:'а',b:'б',d:'д',f:'ф',g:'г',h:'ҳ',i:'и',j:'ж',k:'к',l:'л',m:'м',n:'н',o:'о',p:'п',q:'қ',r:'р',s:'с',t:'т',u:'у',v:'в',x:'х',y:'й',z:'з',c:'ц',w:'в',e:'е'};
- return s.replace(/\{[a-z]+\}|sh|ch|yo(?!')|yu|ya|ye|ng(?!')|o'|g'|ts|[a-z']/gi,function(m,off){if(m[0]==='{')return m;
+ return s.replace(/sh|ch|yo|yu|ya|ye|ng|o'|g'|ts|[a-z']/gi,function(m,off){
   var lo=m.toLowerCase(),up=m[0]!==m[0].toLowerCase(),all=m.length>1&&m===m.toUpperCase(),r;
   var T={sh:'ш',ch:'ч',yo:'ё',yu:'ю',ya:'я',ye:'е',ng:'нг',"o'":'ў',"g'":'ғ',ts:'ц'};
   if(lo==="'"){var p=s[off-1];return (p&&/[a-z]/i.test(p))?'ъ':"'";}
@@ -413,42 +379,96 @@ function tc(s){s=String(s==null?'':s).replace(/ç/g,'ch').replace(/Ç/g,'Ch').re
   if(up)r=all?r.toUpperCase():r.charAt(0).toUpperCase()+r.slice(1);
   return r;});
 }
-/* server tahrirlagan UZ matnlarini yangi alifboga o'tkazadi (ş ç ö ğ, ı→i) */
-function nu(s){return String(s==null?'':s).split(/(https?:\/\/\S+|lex\.uz|gov\.uz|(?:PF|PQ|VMQ)-\d+)/).map(function(p,i){if(i%2)return p;return p.replace(/ı/g,'i').replace(/İ/g,'I').replace(/([oOgG])['ʻʼ’‘`´](?=[A-Za-zÇçŞşĞğ])/g,function(_,c){return{o:'ö',O:'Ö',g:'ğ',G:'Ğ'}[c]}).replace(/sh/gi,function(m){return m[0]==='S'?'Ş':'ş'}).replace(/ch/gi,function(m){return m[0]==='C'?'Ç':'ç'})}).join('')}
-/* ---- til ---- */
+function nl(s){return String(s==null?'':s).replace(/ı/g,'i').replace(/İ/g,'I')}
+function nlx(s){s=nl(s);if(/https?:|@/.test(s))return s;
+ return s.replace(/([oOgG])[ʻ‘’'`]/g,function(m,c){return{o:'ö',O:'Ö',g:'ğ',G:'Ğ'}[c]}).replace(/SH|Sh/g,'Ş').replace(/sh/g,'ş').replace(/CH|Ch/g,'Ç').replace(/ch/g,'ç').replace(/([A-Za-zÀ-ſ])[ʻ‘’'`](?=[A-Za-zÀ-ſ])/g,'$1ʼ')}
+function exc(s){s=String(s||'').replace(/\s+$/,'');if(s.length<150||/[.!?…»”"]$/.test(s))return s;var i=s.lastIndexOf(' ');if(i>60)s=s.slice(0,i);return s.replace(/[\s,;:–—-]+$/,'')+'…'}
+/* ---- aloqa ma'lumotlari: to'ldirilsa saytda chiqadi ---- */
+var CONTACT={address:['','',''],email:'',hours:['','',''],telegram:''};
 var LANGS=['uz','uzc','ru','en'],L='uz';try{var sl=localStorage.getItem('pnLang');if(LANGS.indexOf(sl)>=0)L=sl;}catch(e){}
 function li(){return L==='ru'?1:L==='en'?2:0}
-function X(a){var v=a[li()];return L==='uzc'?tc(a[0]):v}
+function X(a){if(!a)return '';var v=a[li()];return L==='uzc'?tc(a[0]):v}
 function t(k,r){var a=U[k];if(!a)return k;var v=X(a);if(r)for(var q in r)v=v.replace('{'+q+'}',r[q]);return v}
-function fd(d){var m=String(d||'').match(/^(\d{4})-(\d{2})-(\d{2})(?:T(\d{2}:\d{2}))?/);if(!m)return'';var mo=MONTHS[li()][+m[2]-1];if(L==='uzc')mo=tc(mo);return L==='en'?mo+' '+(+m[3])+', '+m[1]:(+m[3])+' '+mo+' '+m[1]}
+function fd(d){var m=String(d||'').match(/^(\d{4})-(\d{2})-(\d{2})/);if(!m)return'';var mo=MONTHS[li()][+m[2]-1];if(L==='uzc')mo=tc(mo);return L==='en'?mo+' '+(+m[3])+', '+m[1]:(+m[3])+' '+mo+' '+m[1]}
+function svg(n,st){return '<svg class="i"'+(st?' style="'+st+'"':'')+'><use href="#i-'+n+'"/></svg>'}
+function toast(s){var el=$('toast');el.textContent=s;el.classList.add('on');clearTimeout(toast._t);toast._t=setTimeout(function(){el.classList.remove('on')},1800)}
 var CAT_ICO={'Yangilik':'📰',"E'lon":'📢','Ish jarayoni':'🚛','Tadbir':'🎉'};
-var CFG={like:false,cmt:false,view:false};var NEWS=[],ST={},CAT='all',SHOWN=9,TM=null,CURID='';
-/* ---- statik ko'rinishlar ---- */
-function card(h,p,s){return '<div class="fc"><i>'+s[0]+'</i><h4>'+h+'</h4><p>'+p+'</p><small>'+s[1]+'</small></div>'}
+var CFG={like:false,cmt:false,view:false},NEWS=[],ST={},SHOWN=12,CURID='',LOADED=false,LVF='all';
+/* ---- Andijon vaqti ---- */
+function tz(){var d=new Date(Date.now()+(5*60+new Date().getTimezoneOffset())*60000);return d}
+function greet(){var h=tz().getHours();return t(h>=5&&h<11?'g1':h>=11&&h<17?'g2':h>=17&&h<22?'g3':'g4')}
+function today(){var d=tz(),mo=MONTHS[li()][d.getMonth()];if(L==='uzc')mo=tc(mo);var wd=[["Yakşanba","Duşanba","Seşanba","Çorşanba","Payşanba","Juma","Şanba"],["Воскресенье","Понедельник","Вторник","Среда","Четверг","Пятница","Суббота"],["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]][li()][d.getDay()];if(L==='uzc')wd=tc(wd);return wd+', '+(L==='en'?mo+' '+d.getDate()+', '+d.getFullYear():d.getDate()+' '+mo+' '+d.getFullYear())}
+function clock(){var d=tz();$('ck').textContent=('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2);$('hg').textContent=$('hg2').textContent=greet()+' 👋'}
+setInterval(function(){if(!document.hidden)clock()},30000);
+/* ---- sahifa bo'limlari ---- */
+var NV=[['home','nav_home','home'],['news','nav_news','news'],['vazifa','nav_tasks','task'],['lavozim','nav_lav','user'],['about','nav_about','info'],['contact','nav_contact','mail']];
+function count(el,to){if(!el)return;to=+to||0;var t0=null,d=900;if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=to;return}
+ function f(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/d);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
 function renderStatic(){
-  document.documentElement.lang=L==='ru'?'ru':L==='en'?'en':'uz';
-  var nv=[['home','nav_home'],['news','nav_news'],['vazifa','nav_tasks'],['about','nav_about'],['contact','nav_contact']];
-  $('lk').innerHTML=nv.map(function(x){return '<a href="#'+(x[0]==='home'?'top':x[0])+'" data-v="'+x[0]+'">'+t(x[1])+'</a>'}).join('');
-  $('loginT').textContent=t('login');$('mloginT').textContent=t('login');
-  $('mk').innerHTML=$('lk').innerHTML;$('lg').innerHTML=[['uz','UZ'],['uzc','ЎЗ'],['ru','RU'],['en','EN']].map(function(x){return '<button data-l="'+x[0]+'" class="'+(L===x[0]?'on':'')+'">'+x[1]+'</button>'}).join('');$('mlg').innerHTML=$('lg').innerHTML;
-  $('hTitle').textContent=t('org_name');$('orgline').textContent=t('hero_sub');$('fq').placeholder=t('f_ph');
-  $('latT').textContent=t('lat_h');$('latA').textContent=t('all_a')+' ›';$('allT').textContent=t('all_h');
-  /* vazifalar */
-  $('hT').textContent=t('h_tasks');$('sT').textContent=t('s_tasks');$('nT').textContent=t('tasks_note');
-  $('tk').innerHTML=TASKS.map(function(k,i){return '<div class="tkc" data-t="'+i+'" style="--c1:'+k.c[0]+';--c2:'+k.c[1]+'"><span class="no">'+(i+1)+'</span><div class="ic"><img src="/icons/icon-96.png" width="44" height="44" alt=""></div><h3>'+E(X(k.t))+'</h3><p>'+E(X(k.s))+'</p><div class="bt"><span>'+(k.src.length?'📜 '+t('src_n',{n:k.src.length}):'')+'</span><b>'+t('det')+'</b></div></div>'}).join('');
-  /* haqida */
-  $('aH').textContent=t('h_about');$('aL').textContent=X(U.about_lead);
-  $('aF').innerHTML=[['🏛','f1'],['🧭','f2'],['📍','f3'],['💰','f4']].map(function(f){return card(t(f[1]+'_h'),E(t(f[1]+'_p')),[f[0],t(f[1]+'_s')])}).join('');
-  $('hw').textContent=t('how_h');
-  $('aS').innerHTML=[['🚛','s1'],['🛰','s2'],['🧾','s3'],['📢','s4']].map(function(s){return '<div class="st"><i>'+s[0]+'</i><b>'+t(s[1]+'_b')+'</b><p>'+t(s[1]+'_p')+'</p></div>'}).join('');
-  $('lgH').textContent=t('legal_h');
-  $('aT').innerHTML=LEGAL.map(function(l){return '<div class="ti"><time>'+l[0]+'</time><b>'+t(l[1]+'_b')+'</b><p>'+t(l[1]+'_p')+'</p><a href="'+l[2]+'" target="_blank" rel="noopener">lex.uz ↗</a></div>'}).join('');
-  /* aloqa */
-  $('cH').textContent=t('h_contact');$('cS').textContent=t('s_contact');
-  $('cL').innerHTML='<img class="bigl" src="/icons/icon-192.png" width="96" height="96" alt=""><div class="ci"><i>📞</i><div><b>'+t('c_phone')+'</b><a href="tel:+998916074141">+998 91 607 41 41</a></div></div><div class="ci"><i>🏛</i><div><b>'+t('c_org')+'</b><span style="font-size:15px">'+E(t('org_name'))+'</span></div></div><div class="ci"><i>📍</i><div><b>'+t('c_reg')+'</b><span style="font-size:15px">'+E(t('reg_name'))+'</span></div></div>';
-  $('lN').textContent=t('f_name');$('cn').placeholder=t('ph_name');$('lP').textContent=t('f_phone');$('lM').textContent=t('f_msg');$('ct').placeholder=t('ph_msg');$('cs').textContent=t('send');
-  $('ft').textContent=X(U.foot);
-  $('moreBtn').textContent=t('more');
+ document.documentElement.lang=L==='ru'?'ru':L==='en'?'en':L==='uzc'?'uz-Cyrl':'uz';document.title=t('p_title');$('mdesc').setAttribute('content',t('p_desc'));
+ $('brS').textContent=t('brand_s');
+ $('nav').innerHTML=NV.map(function(x){return '<a href="#'+(x[0]==='home'?'top':x[0])+'" data-v="'+x[0]+'">'+svg(x[2])+'<span>'+t(x[1])+'</span></a>'}).join('');
+ $('bn').innerHTML=NV.slice(0,4).map(function(x){return '<a href="#'+(x[0]==='home'?'top':x[0])+'" data-v="'+x[0]+'">'+svg(x[2])+'<span>'+t(x[1]).split(' ')[0]+'</span></a>'}).join('')+'<button id="bnM">'+svg('menu')+'<span>'+t('more_nav')+'</span></button>';
+ $('lgL').textContent=t('lang_h');$('lg').innerHTML=[['uz','UZ'],['uzc','ЎЗ'],['ru','RU'],['en','EN']].map(function(x){return '<button data-l="'+x[0]+'" class="'+(L===x[0]?'on':'')+'">'+x[1]+'</button>'}).join('');
+ $('dzL').textContent=t('dz_h');$('dz').innerHTML='<button class="on" data-d="new">✨ '+t('dz_new')+'</button><button data-d="old">🗂 '+t('dz_old')+'</button>';$('dzT').textContent=t('dz_btn');$('dzB').title=t('dz_btn');
+ $('lgT').textContent=t('login');$('lgS').textContent=t('login_s');$('lgB').textContent=t('login_b');$('ckL').textContent=t('time_l');
+ $('q').placeholder=t('q');themeIc();
+ $('hd').textContent=$('hd2').textContent=today()+' · '+t('hello');clock();
+ /* bosh sahifa */
+ $('hTag').textContent=t('hero_tag');$('hT').textContent=t('org_name');$('hP').textContent=X(U.about_lead);
+ $('hB1').innerHTML=svg('news','width:18px;height:18px')+t('nav_news');$('hB2').innerHTML=svg('user','width:18px;height:18px')+t('nav_lav');
+ $('chH').textContent=t('ch_h');$('chS').textContent=t('ch_s');$('ggH').textContent=t('gg_h');$('ggL').textContent=t('gg_l');$('ggP').textContent=t('gg_p');
+ $('lnH').textContent=t('ln_h');$('lnA').textContent=t('all');$('hwH').textContent=t('how_h');
+ $('hw').innerHTML=$('aS').innerHTML=[['🚛','s1'],['🛰','s2'],['🧾','s3'],['📢','s4']].map(function(s){return '<div class="stp"><span class="k">'+s[0]+'</span><div><b>'+t(s[1]+'_b')+'</b><p>'+t(s[1]+'_p')+'</p></div></div>'}).join('');
+ stats();
+ /* yangiliklar */
+ $('nH').textContent=t('nav_news');$('nS').textContent=t('n_s');$('moreBtn').textContent=t('more');
+ /* vazifalar */
+ $('vH').textContent=t('h_tasks');$('vS').textContent=t('v_s');
+ $('oWh').textContent=X(ORG.what_h);$('oWp').textContent=X(ORG.what_p);$('oWy').textContent=X(ORG.why_p);$('oWi').textContent=X(ORG.with_h);
+ $('oPr').innerHTML=ORG['with'].map(function(w){return '<span>'+E(X(w))+'</span>'}).join('');
+ $('oDh').textContent=X(ORG.do_h);
+ $('oDo').innerHTML=ORG['do'].map(function(g){return '<div class="card pn hv"><h4><span>'+g[0]+'</span>'+E(X(g[1]))+'</h4><ul class="ck">'+g[2].map(function(b){return '<li>'+E(X(b))+'</li>'}).join('')+'</ul></div>'}).join('');
+ $('tkH').textContent=t('h_tasks');
+ $('tk').innerHTML=TASKS.map(function(k,i){return '<button class="card tc hv" data-t="'+i+'" style="--c1:'+k.c[0]+';--c2:'+k.c[1]+'"><span class="nb">'+(i+1)+'</span><h3>'+E(X(k.t))+'</h3><p>'+E(X(k.s))+'</p><span class="ft"><span>'+(k.src&&k.src.length?'📜 '+t('src_n',{n:k.src.length}):t('src_own'))+'</span><b>'+t('det')+'</b></span></button>'}).join('');
+ $('oDy').textContent=X(ORG.day_h);
+ $('oDa').innerHTML=ORG.day.map(function(d){return '<div class="card hv"><i>'+d[0]+'</i><b>'+E(X(d[1]))+'</b><p>'+E(X(d[2]))+'</p></div>'}).join('');
+ $('vN').textContent=X(ORG.gen_note)+' '+t('tasks_note');
+ /* lavozimlar */
+ $('lvH').textContent=t('nav_lav');$('lvS').textContent=t('lav_s');$('lvN').textContent=t('lv_note');lavs();
+ /* haqida */
+ $('aH').textContent=t('h_about');$('aL').textContent=X(U.about_lead);$('aHw').textContent=t('how_h');$('lgH').textContent=t('legal_h');
+ $('aF').innerHTML=[['🏛','f1'],['🧭','f2'],['📍','f3'],['💰','f4']].map(function(f){return '<div class="card fc hv"><i>'+f[0]+'</i><h4>'+t(f[1]+'_h')+'</h4><p>'+E(t(f[1]+'_p'))+'</p><small>'+t(f[1]+'_s')+'</small></div>'}).join('');
+ $('aT').innerHTML=LEGAL.map(function(l){return '<div class="card ti hv"><time>'+l[0]+'</time><div><b>'+t(l[1]+'_b')+'</b><p>'+t(l[1]+'_p')+'</p></div><a href="'+l[2]+'" target="_blank" rel="noopener">lex.uz ↗</a></div>'}).join('');
+ /* aloqa */
+ $('cH').textContent=t('h_contact');$('cS').textContent=t('s_contact');
+ var ad=X(CONTACT.address),hr=X(CONTACT.hours),em=CONTACT.email,tg=String(CONTACT.telegram||'').replace(/^@/,'');
+ $('cL').innerHTML='<div class="ci"><i>📞</i><div><b>'+t('c_phone')+'</b><a href="tel:+998916074141">+998 91 607 41 41</a></div></div><div class="ci"><i>🏛</i><div><b>'+t('c_org')+'</b><span>'+E(t('org_name'))+'</span></div></div><div class="ci"><i>📍</i><div><b>'+t('c_reg')+'</b><span>'+E(t('reg_name'))+'</span></div></div>'
+  +(ad?'<div class="ci"><i>🏢</i><div><b>'+t('c_addr')+'</b><span>'+E(ad)+'</span></div></div>':'')+(hr?'<div class="ci"><i>🕘</i><div><b>'+t('c_hours')+'</b><span>'+E(hr)+'</span></div></div>':'')
+  +(em?'<div class="ci"><i>✉️</i><div><b>'+t('c_mail')+'</b><a href="mailto:'+E(em)+'">'+E(em)+'</a></div></div>':'')+(tg?'<div class="ci"><i>✈️</i><div><b>'+t('c_tg')+'</b><a href="https://t.me/'+E(tg)+'" target="_blank" rel="noopener">@'+E(tg)+'</a></div></div>':'');
+ $('lN').textContent=t('f_name');$('cn').placeholder=t('ph_name');$('lP').textContent=t('f_phone');$('lM').textContent=t('f_msg');$('ct').placeholder=t('ph_msg');$('cs').textContent=t('send');
+ $('ft').textContent=X(U.foot);$('lbk').textContent=t('imglink');
+ markNav();
+}
+function stats(){
+ var S=[['news','st_news',LOADED?NEWS.length:'—','#7c3aed','#a855f7','news'],['vazifa','st_task',TASKS.length,'#2563eb','#60a5fa','task'],['lavozim','st_lav',LAV.length,'#db2777','#f472b6','user'],['about','st_doc',LEGAL.length,'#0d9488','#2dd4bf','doc']];
+ $('stats').innerHTML=S.map(function(s){return '<a class="card sc1 hv" href="#'+s[0]+'"><span class="top"><span class="ic" style="--a:'+s[3]+';--b:'+s[4]+'">'+svg(s[5])+'</span><span class="ar">'+svg('arr','width:18px;height:18px')+'</span></span><span class="n" data-n="'+s[2]+'">'+(typeof s[2]==='number'?0:s[2])+'</span><span><span class="l">'+t(s[1])+'</span><br><small>'+t(s[1]+'_s')+'</small></span></a>'}).join('');
+ $('stats').querySelectorAll('.n').forEach(function(el){var n=el.getAttribute('data-n');if(/^\d+$/.test(n))count(el,+n)});
+}
+function chart(){
+ var d=tz(),ms=[];for(var i=5;i>=0;i--){var x=new Date(d.getFullYear(),d.getMonth()-i,1);ms.push([x.getFullYear()+'-'+('0'+(x.getMonth()+1)).slice(-2),x.getMonth(),0])}
+ NEWS.forEach(function(n){var k=String(n.d||'').slice(0,7);ms.forEach(function(m){if(m[0]===k)m[2]++})});
+ var mx=Math.max.apply(null,ms.map(function(m){return m[2]}).concat([1])),tot=ms.reduce(function(a,m){return a+m[2]},0);
+ $('chT').textContent=t('ch_t',{n:LOADED?tot:'—'});
+ $('chart').innerHTML=ms.map(function(m){var h=Math.round(m[2]/mx*100);return '<div class="bar'+(m[2]?'':' z')+'" style="--h:'+h+'%"><em>'+t('ch_n',{n:m[2]})+'</em><i data-h="'+Math.max(h,3)+'%"></i></div>'}).join('');
+ $('xl').innerHTML=ms.map(function(m){var s=MONTHS[li()][m[1]];s=L==='uzc'?tc(s):s;return '<span>'+s.slice(0,3)+'</span>'}).join('');
+ requestAnimationFrame(function(){requestAnimationFrame(function(){$('chart').querySelectorAll('i').forEach(function(i){i.style.height=i.getAttribute('data-h')})})});
+}
+function gauge(){var g=$('ga');g.style.strokeDashoffset=282.7;requestAnimationFrame(function(){requestAnimationFrame(function(){g.style.strokeDashoffset=282.7*0.5})});count($('gv'),50)}
+function lavs(){
+ var G={boss:'lg_boss',tex:'lg_tex',naz:'lg_naz'};
+ $('lvF').innerHTML=['all','boss','tex','naz'].map(function(g){return '<button data-g="'+g+'" class="'+(LVF===g?'on':'')+'">'+(g==='all'?t('cat_all'):t(G[g]))+'</button>'}).join('');
+ $('lv').innerHTML=LAV.map(function(p,i){if(LVF!=='all'&&p.g!==LVF)return '';return '<button class="card lc hv" data-lv="'+i+'"><span class="hd2"><span class="av">'+p.ic+'</span><span><span class="gp">'+t(G[p.g])+'</span><h3>'+E(X(p.t))+'</h3></span></span><p>'+E(X(p.s))+'</p><span class="ft"><span>'+t('lv_n',{a:p.v.length,b:p.tal.length})+'</span><span>'+t('det')+'</span></span></button>'}).join('');
 }
 /* ---- yangiliklar ---- */
 var cnt=function(n){return n.n!=null?n.n:(n.img?1:0)};
@@ -457,159 +477,159 @@ var thumb=function(n){return n.th?W+'/pub/thumb/'+n.id+'?v='+(n.v||1):img(n,0)};
 function ytId(u){u=String(u||'');var m=u.match(/youtu\.be\/([\w-]{11})/)||u.match(/youtube(?:-nocookie)?\.com\/(?:embed\/|shorts\/|live\/|v\/)([\w-]{11})/)||u.match(/[?&]v=([\w-]{11})/);return m?m[1]:''}
 function vimeoId(u){var m=String(u||'').match(/vimeo\.com\/(\d+)/);return m?m[1]:''}
 function ytThumb(n){var y=n.vurl&&ytId(n.vurl);return y?'https://img.youtube.com/vi/'+y+'/hqdefault.jpg':''}
-function pt(n){/* sarlavha / qisqa matn tanlangan tilda */
-  var x=(L==='ru'||L==='en')&&n.tr&&n.tr[L]?n.tr[L]:null;
-  if(x&&x.t)return{t:x.t,ex:x.ex||n.ex||''};
-  return{t:L==='uzc'?tc(n.t):n.t,ex:L==='uzc'?tc(n.ex||''):(n.ex||'')};}
+function pt(n){var x=(L==='ru'||L==='en')&&n.tr&&n.tr[L]?n.tr[L]:null;if(x&&x.t)return{t:x.t,ex:exc(x.ex||n.ex||'')};return{t:L==='uzc'?tc(n.t):nl(n.t),ex:exc(L==='uzc'?tc(n.ex||''):nl(n.ex||''))}}
 function cat(c){return U['cat_'+c]?t('cat_'+c):E(c)}
-function stat(n){if(!CFG.like&&!CFG.cmt)return '';var s=ST[n.id]||{};return '<div class="st">'+(CFG.like?'<span>❤ '+(s.l||0)+'</span>':'')+(CFG.cmt?'<span>💬 '+(s.c||0)+'</span>':'')+'</div>'}
-function pgLy(i){var l=i.parentNode;try{var ar=i.naturalWidth/i.naturalHeight;if(i.naturalWidth&&(ar<1.2||ar>2.1)){l.classList.add('tall');l.style.setProperty('--b','url("'+i.src+'")')}}catch(e){}}
-function stack(n,first){var c=Math.min(cnt(n),10),h='';for(var k=0;k<c;k++){var s=k?img(n,k):first;h+='<div class="ly'+(k?'':' on')+'" data-s="'+E(s)+'"><img alt="" decoding="async"'+(k?'':' src="'+E(s)+'"')+'></div>'}return h}
-document.addEventListener('load',function(e){var t=e.target;if(t&&t.tagName==='IMG'&&t.parentNode&&t.parentNode.classList&&t.parentNode.classList.contains('ly'))pgLy(t)},true);
-function rotStep(r){var ls=r.children;if(ls.length<2)return;var cu=0;for(var i=0;i<ls.length;i++)if(ls[i].classList.contains('on'))cu=i;var l=ls[(cu+1)%ls.length],im=l.firstChild;
-  function sw(){ls[cu].classList.remove('on');l.classList.add('on')}
-  if(!im.getAttribute('src'))im.src=l.getAttribute('data-s');
-  if(im.complete&&im.naturalWidth)sw();else{im.onload=function(){pgLy(im);sw()}}}
-setInterval(function(){if(document.hidden)return;var now=Date.now();document.querySelectorAll('.rot').forEach(function(r){if(r.children.length<2)return;if(r._n===undefined)r._n=now+800+Math.random()*2600;if(now<r._n)return;
-  var rc=r.getBoundingClientRect();if(rc.bottom<0||rc.top>innerHeight)return;if(r.closest('.slide')&&!r.closest('.slide.on'))return;if(r.closest('.card:hover,.im:hover'))return;r._n=now+3800;rotStep(r)})},500);
-function badge(n){var c=cnt(n),h=n.vf||n.vurl;return (c>1||h)?'<span class="mc">'+(c>1?'📷 '+c:'')+(c>1&&h?' · ':'')+(h?'🎬 '+t('video'):'')+'</span>':''}
-function ck(c){return {'Yangilik':'y',"E'lon":'e','Ish jarayoni':'i','Tadbir':'t'}[c]||'y'}
-function nz(s){return String(s==null?'':s).toLowerCase().replace(/ç/g,'ch').replace(/ş/g,'sh').replace(/ö/g,'o').replace(/ğ/g,'g').replace(/ı/g,'i').replace(/ñ/g,'ng').replace(/[‘’ʻʼ`´'"«»“”]/g,'').replace(/\s+/g,' ').trim()}
-function byDate(a){return a.slice().sort(function(x,y){var p=String(x.d||''),q=String(y.d||'');return q<p?-1:q>p?1:0})}
-var Q='',qt=null;
-/* bitta yangilik kartochkasi: kind = 'big' (eng so'nggi), 'sm' (yon), '' (ro'yxat) */
-function cardH(n,kind,i){var p=pt(n),c=cnt(n),im=c?thumb(n):ytThumb(n),first=(kind==='big'&&c)?img(n,0):thumb(n);
-  return '<article class="card'+(kind?' '+kind:'')+'" data-open="'+n.id+'" data-k="'+ck(n.cat)+'"><div class="ph">'+(c?'<div class="rot">'+stack(n,first)+'</div>':(im?'<img class="cv" src="'+E(im)+'" alt="" '+(i>2?'loading="lazy" ':'')+'decoding="async">':'<em>'+(CAT_ICO[n.cat]||'📰')+'</em>'))+'<span class="c">'+(CAT_ICO[n.cat]||'')+' '+cat(n.cat)+'</span>'+(n.pin?'<span class="pin">📌</span>':'')+((!c&&im)?'<div class="play"><b>▶</b></div>':'')+'</div><div class="bd"><time>'+fd(n.d)+'</time><h3>'+E(p.t)+'</h3>'+(kind==='sm'?'':'<p>'+E(p.ex)+'</p>')+stat(n)+'<span class="more">'+t('det')+'</span></div></article>'}
-/* «Eng so'nggi»: sana bo'yicha eng yangi 3 ta post */
-function latest(){var l3=byDate(NEWS).slice(0,3),el=$('latest');$('news').style.display=l3.length?'':'none';if(!l3.length){el.innerHTML='';return}
-  el.innerHTML=cardH(l3[0],'big',0)+(l3.length>1?'<div class="side">'+l3.slice(1).map(function(n,i){return cardH(n,'sm',i+1)}).join('')+'</div>':'');el.classList.toggle('one',l3.length===1)}
-function chips(){var cs=['all','Yangilik',"E'lon",'Ish jarayoni','Tadbir'],cn={all:NEWS.length};NEWS.forEach(function(n){cn[n.cat]=(cn[n.cat]||0)+1});
-  $('chips').innerHTML=cs.filter(function(c){return c==='all'||c===CAT||cn[c]}).map(function(c){return '<button type="button" data-c="'+E(c)+'" class="'+(c===CAT?'on':'')+'">'+(c==='all'?t('cat_all'):(CAT_ICO[c]||'')+' '+cat(c))+' <b>'+(cn[c]||0)+'</b></button>'}).join('')}
-function filt(){var q=nz(Q),a=byDate(NEWS).sort(function(x,y){return (y.pin?1:0)-(x.pin?1:0)});
-  return a.filter(function(n){if(CAT!=='all'&&n.cat!==CAT)return false;if(!q)return true;var p=pt(n);return nz(p.t+' '+p.ex+' '+n.t+' '+(n.ex||'')).indexOf(q)>=0})}
-/* «Barcha yangiliklar»: HAMMA postlar, 9 tadan ko'rsatiladi */
-function grid(){var l=filt(),N=NEWS.length;$('tot').textContent=(l.length!==N)?t('found',{m:l.length,n:N}):t('total',{n:N});
-  if(!l.length){$('grid').innerHTML='<div class="empty" style="grid-column:1/-1">'+t(Q?'nores':(N?'nocat':'empty'))+'</div>';$('moreBtn').style.display='none';$('shownT').textContent='';return}
-  var sh=Math.min(SHOWN,l.length);$('grid').innerHTML=l.slice(0,sh).map(function(n,i){return cardH(n,'',i)}).join('');
-  $('moreBtn').style.display=l.length>sh?'':'none';$('shownT').textContent=t('shown',{m:sh,n:l.length})}
-function setNews(j){NEWS=(j&&j.news)||[];ST=(j&&j.st)||{};latest();chips();grid();queueAll()}
+function cover(n){var c=cnt(n);return c?thumb(n):ytThumb(n)}
+function grid(){
+ if(!NEWS.length){$('grid').innerHTML=LOADED?'<div class="emp card" style="grid-column:1/-1">'+t('empty')+'</div>':'<div class="skel"></div><div class="skel"></div><div class="skel"></div>';$('moreBtn').style.display='none';return}
+ $('grid').innerHTML=NEWS.slice(0,SHOWN).map(function(n,i){var p=pt(n),c=cnt(n),im=cover(n),s=ST[n.id]||{},h=n.vf||n.vurl;
+  return '<button class="card nc hv" data-open="'+E(n.id)+'"><span class="ph">'+(im?'<img src="'+E(im)+'" alt="" loading="'+(i<3?'eager':'lazy')+'" decoding="async">':'<em>'+(CAT_ICO[n.cat]||'📰')+'</em>')+'<span class="ct">'+(CAT_ICO[n.cat]||'')+' '+cat(n.cat)+'</span>'+((c>1||h)?'<span class="mc">'+(c>1?'📷 '+c:'')+(c>1&&h?' · ':'')+(h?'🎬':'')+'</span>':'')+'</span><span class="bd"><time>'+(n.pin?'📌 ':'')+fd(n.d)+'</time><h3>'+E(p.t)+'</h3><p>'+E(p.ex)+'</p>'+((CFG.like||CFG.cmt||CFG.view)?'<span class="ss">'+(CFG.view&&s.w?'<span>👁 '+s.w+'</span>':'')+(CFG.like?'<span>❤ '+(s.l||0)+'</span>':'')+(CFG.cmt?'<span>💬 '+(s.c||0)+'</span>':'')+'</span>':'')+'</span></button>'}).join('');
+ $('moreBtn').style.display=NEWS.length>SHOWN?'':'none';
+}
+function latest(){
+ if(!NEWS.length){$('ln').innerHTML='<div class="emp">'+(LOADED?t('empty'):'…')+'</div>';return}
+ $('ln').innerHTML=NEWS.slice(0,5).map(function(n){var p=pt(n),im=cover(n);return '<button data-open="'+E(n.id)+'">'+(im?'<img src="'+E(im)+'" alt="" loading="lazy" decoding="async">':'<span class="ph0">'+(CAT_ICO[n.cat]||'📰')+'</span>')+'<span><b>'+E(p.t)+'</b><small>'+fd(n.d)+' · '+cat(n.cat)+'</small></span></button>'}).join('');
+}
+function setNews(j){NEWS=(j&&j.news)||[];ST=(j&&j.st)||{};grid();latest();chart();stats();queueAll()}
 /* ---- yangilik oynasi ---- */
 var POSTS={},LIKED={};try{LIKED=JSON.parse(localStorage.getItem('pnLiked')||'{}')}catch(e){}
 function nm(){try{return localStorage.getItem('pnName')||''}catch(e){return ''}}
+function lock(on){document.body.style.overflow=on?'hidden':''}
 function openNews(id,keep){var n=NEWS.filter(function(x){return x.id===id})[0];if(!n)return;CURID=id;
-  var p=pt(n),c=cnt(n),g='',full=POSTS[id];if(full){var okb=(L==='ru'||L==='en')?!!(full.tr&&full.tr[L]&&full.tr[L].body):full.body!=null;if(!okb)full=null}
-  var body=full?bodyOf(n,full):p.ex;
-  if(c){g='<div class="gal"><img class="main" id="gm" src="'+img(n,0)+'" alt="">'+(c>1?'<button class="ar l" id="gl">‹</button><button class="ar r" id="gr">›</button>':'')+'<span class="cnt" id="gc">1 / '+c+'</span><span class="zm">'+t('zoom')+'</span></div>'+(c>1?'<div class="thumbs" id="gt">'+Array.apply(null,Array(c)).map(function(_,k){return '<img data-k="'+k+'" class="'+(k?'':'on')+'" src="'+(k?img(n,k):thumb(n))+'" alt="" loading="lazy">'}).join('')+'</div>':'')}
-  var v='';
-  if(n.vf)v='<div class="vid"><video controls playsinline preload="metadata" src="'+W+'/pub/video/'+n.id+'"></video></div>';
-  else if(n.vurl){var y=ytId(n.vurl),vm=vimeoId(n.vurl);
-    if(y)v='<div class="vid"><iframe src="https://www.youtube.com/embed/'+y+'?rel=0" title="Video" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer;encrypted-media;picture-in-picture;fullscreen"></iframe><a class="vlink" href="'+E(n.vurl)+'" target="_blank" rel="noopener">'+t('yt')+'</a></div>';
-    else if(vm)v='<div class="vid"><iframe src="https://player.vimeo.com/video/'+vm+'" allowfullscreen loading="lazy"></iframe></div>';
-    else v='<div class="vid"><a class="btn gold" href="'+E(n.vurl)+'" target="_blank" rel="noopener">'+t('vopen')+'</a></div>'}
-  var url=location.origin+'/#n='+id,lk=!!LIKED[id],s=ST[id]||{};
-  $('mb').className='mb'+(c?' has':'');
-  $('mb').innerHTML='<button class="x" id="mx">✕</button>'+(c?'<div class="gcol">'+g+'</div>':'')+'<div class="in"><div class="meta"><span class="chip">'+(CAT_ICO[n.cat]||'')+' '+cat(n.cat)+'</span><span>🗓 '+fd(n.d)+'</span>'+(CFG.view?'<span id="vwn">👁 '+(s.w||0)+'</span>':'')+'</div><h3>'+E(p.t)+'</h3>'+(c?'':v)+'<div class="txt" id="pbody">'+E(body)+'</div>'+(n.src?'<a class="srcl" href="'+E(n.src)+'" target="_blank" rel="noopener noreferrer">'+t('det')+'</a>':'')+(c?'<div style="margin-top:20px">'+v+'</div>':'')
+ var p=pt(n),c=cnt(n),g='',full=POSTS[id];if(full){var okb=(L==='ru'||L==='en')?!!(full.tr&&full.tr[L]&&full.tr[L].body):full.body!=null;if(!okb)full=null}
+ var body=full?bodyOf(n,full):p.ex;
+ if(c){g='<div class="gal"><img class="main" id="gm" src="'+img(n,0)+'" alt="">'+(c>1?'<button class="ar l" id="gl" aria-label="'+E(t('a_prev'))+'">‹</button><button class="ar r" id="gr" aria-label="'+E(t('a_next'))+'">›</button>':'')+'<span class="cn" id="gc">1 / '+c+'</span></div>'+(c>1?'<div class="thumbs" id="gt">'+Array.apply(null,Array(c)).map(function(_,k){return '<img data-k="'+k+'" class="'+(k?'':'on')+'" src="'+(k?img(n,k):thumb(n))+'" alt="" loading="lazy">'}).join('')+'</div>':'')}
+ var v='';
+ if(n.vf)v='<div class="vid"><video controls playsinline preload="metadata" src="'+W+'/pub/video/'+n.id+'"></video></div>';
+ else if(n.vurl){var y=ytId(n.vurl),vm=vimeoId(n.vurl);
+  if(y)v='<div class="vid"><iframe src="https://www.youtube.com/embed/'+y+'?rel=0" title="Video" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer;encrypted-media;picture-in-picture;fullscreen"></iframe><a class="vlink" href="'+E(n.vurl)+'" target="_blank" rel="noopener">'+t('yt')+'</a></div>';
+  else if(vm)v='<div class="vid"><iframe src="https://player.vimeo.com/video/'+vm+'" allowfullscreen loading="lazy"></iframe></div>';
+  else v='<div class="vid"><a class="btn p" href="'+E(n.vurl)+'" target="_blank" rel="noopener">'+t('vopen')+'</a></div>'}
+ var url=location.origin+'/#n='+id,lk=!!LIKED[id],s=ST[id]||{};
+ $('mb').innerHTML='<button class="x" id="mx" aria-label="'+E(t('a_close'))+'">✕</button>'+g+'<div class="in"><div class="meta"><span class="chip">'+(CAT_ICO[n.cat]||'')+' '+cat(n.cat)+'</span><span>🗓 '+fd(n.d)+'</span>'+(CFG.view?'<span id="vwn"'+(s.w?'':' style="display:none"')+'>👁 '+(s.w||0)+'</span>':'')+'</div><h3>'+E(p.t)+'</h3>'+v+'<div class="txt" id="pbody">'+E(body)+'</div>'+(n.src?'<a class="srcl" href="'+E(n.src)+'" target="_blank" rel="noopener">🔗 '+E(String(n.src).replace(/^https?:\/\//,'').slice(0,60))+'</a>':'')
   +'<div class="acts">'+(CFG.like?'<button class="lk'+(lk?' on':'')+'" id="lkb">'+(lk?'❤':'🤍')+' <span id="lkn">'+(s.l||0)+'</span></button>':'')+'<button id="shb">'+t('share')+'</button><a href="https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(p.t)+'" target="_blank" rel="noopener">'+t('tg')+'</a><button id="cpb">'+t('copy')+'</button></div>'
-  +(CFG.cmt?'<div class="cm"><h4>'+t('cm_h')+' <span id="cmn">'+(s.c?'('+s.c+')':'')+'</span></h4><form id="cmf"><input id="cmN" maxlength="40" placeholder="'+E(t('cm_name'))+'" value="'+E(nm())+'"><input class="hp" id="cmW" tabindex="-1" autocomplete="off"><textarea id="cmT" maxlength="600" placeholder="'+E(t('cm_text'))+'"></textarea><div class="row"><button class="btn gold" id="cmS" type="submit" style="padding:10px 22px">'+t('cm_send')+'</button><small id="cmM"></small></div></form><div id="cml"></div></div>':'')+'</div>';
-  $('md').classList.add('on');if(!ML){ML=1;lockB()}$('mb').scrollTop=0;if(!keep){try{history.replaceState(null,'','#n='+id)}catch(e){}}
-  $('mx').onclick=closeN;
-  var cur=0;
-  function show(k){cur=(k+c)%c;$('gm').src=img(n,cur);$('gc').textContent=(cur+1)+' / '+c;document.querySelectorAll('#gt img').forEach(function(x,i){x.classList.toggle('on',i===cur)})}
-  if(c>1){$('gl').onclick=function(e){e.stopPropagation();show(cur-1)};$('gr').onclick=function(e){e.stopPropagation();show(cur+1)};document.querySelectorAll('#gt img').forEach(function(x){x.onclick=function(){show(+x.getAttribute('data-k'))}});
-    var sx=0;$('gm').addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});$('gm').addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(cur+(dx<0?1:-1))},{passive:true});}
-  if(c){$('gm').onclick=function(){lbOpen(n,cur,c,function(k){if(c>1)show(k)})}}
-  $('shb').onclick=function(){if(navigator.share){navigator.share({title:p.t,url:url}).catch(function(){})}else cp(url)};
-  $('cpb').onclick=function(){cp(url)};
-  function cp(u){var b=$('cpb');function ok(){b.textContent=t('copied');setTimeout(function(){b.textContent=t('copy')},1800)}try{navigator.clipboard.writeText(u).then(ok,function(){prompt('',u)})}catch(e){prompt('',u)}}
-  if($('lkb'))$('lkb').onclick=function(){var on=!LIKED[id];if(on)LIKED[id]=1;else delete LIKED[id];try{localStorage.setItem('pnLiked',JSON.stringify(LIKED))}catch(e){}
-    var s2=ST[id]=ST[id]||{l:0,c:0};s2.l=Math.max(0,(s2.l||0)+(on?1:-1));this.className='lk'+(on?' on':'');this.firstChild.nodeValue=on?'❤ ':'🤍 ';$('lkn').textContent=s2.l;
-    fetch(W+'/pub/like',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id,on:on})}).then(function(r){return r.json()}).then(function(j){if(j&&j.ok){s2.l=j.l;if($('lkn'))$('lkn').textContent=j.l;grid()}}).catch(function(){});};
-  if($('cmf'))$('cmf').onsubmit=function(e){e.preventDefault();var tx=$('cmT').value.trim(),m=$('cmM');if(tx.length<2)return;var b=$('cmS');b.disabled=true;try{localStorage.setItem('pnName',$('cmN').value.trim())}catch(e2){}
-    fetch(W+'/pub/cmt',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id,name:$('cmN').value,text:tx,website:$('cmW').value})}).then(function(r){return r.json()}).then(function(j){b.disabled=false;if(j.ok){$('cmT').value='';m.style.color='#1c8a3a';m.textContent=t('cm_ok');var s2=ST[id]=ST[id]||{l:0,c:0};s2.c=(j.c||[]).length;renderCm(j.c||[]);grid()}else{m.style.color='#c0392b';m.textContent=j.error||'❌'}}).catch(function(){b.disabled=false;m.style.color='#c0392b';m.textContent=t('e_net')})};
-  /* ko'rishlar: har bir kishi bir marta hisoblanadi */
-  (function(){var seen={};try{seen=JSON.parse(localStorage.getItem('pnSeen')||'{}')}catch(e){}
-    if(seen[id])return;seen[id]=1;try{localStorage.setItem('pnSeen',JSON.stringify(seen))}catch(e){}
-    fetch(W+'/pub/view',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id})}).then(function(r){return r.json()}).then(function(j){if(j&&j.ok){var s3=ST[id]=ST[id]||{l:0,c:0};s3.w=j.w;if($('vwn')&&CURID===id)$('vwn').textContent='👁 '+j.w}}).catch(function(){});})();
-  /* to'liq matn va izohlar */
-  if(!full)fetch(W+'/pub/post?id='+id).then(function(r){return r.json()}).then(function(j){if(j&&j.ok){var o0=POSTS[id]||{};j.tr=Object.assign({},j.tr||{},o0.tr||{});POSTS[id]=j;if(CURID===id&&$('pbody'))$('pbody').textContent=bodyOf(n,j)}}).catch(function(){});
-  if(CFG.cmt)fetch(W+'/pub/cmts?id='+id).then(function(r){return r.json()}).then(function(j){if(CURID===id&&j&&j.ok)renderCm(j.c)}).catch(function(){});
-  if(CFG.cmt)renderCm([]);
-  needTr(n,true);
+  +(CFG.cmt?'<div class="cm"><h4>'+t('cm_h')+' <span id="cmn">'+(s.c?'('+s.c+')':'')+'</span></h4><form id="cmf"><input id="cmN" maxlength="40" placeholder="'+E(t('cm_name'))+'" value="'+E(nm())+'"><input class="hp" id="cmW" tabindex="-1" autocomplete="off" aria-hidden="true"><textarea id="cmT" maxlength="600" placeholder="'+E(t('cm_text'))+'"></textarea><div class="row"><button class="btn p" id="cmS" type="submit">'+t('cm_send')+'</button><small id="cmM"></small></div></form><div id="cml"></div></div>':'')+'</div>';
+ $('md').classList.add('on');lock(1);if(!keep){try{history.replaceState(null,'','#n='+id)}catch(e){}}
+ $('mx').onclick=closeN;
+ var cur=0;
+ function show(k){cur=(k+c)%c;$('gm').src=img(n,cur);$('gc').textContent=(cur+1)+' / '+c;document.querySelectorAll('#gt img').forEach(function(x,i){x.classList.toggle('on',i===cur)})}
+ if(c>1){$('gl').onclick=function(e){e.stopPropagation();show(cur-1)};$('gr').onclick=function(e){e.stopPropagation();show(cur+1)};document.querySelectorAll('#gt img').forEach(function(x){x.onclick=function(){show(+x.getAttribute('data-k'))}});
+  var sx=0;$('gm').addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});$('gm').addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(cur+(dx<0?1:-1))},{passive:true});}
+ if(c){$('gm').onclick=function(){lbOpen(n,cur,c,function(k){if(c>1)show(k)})}}
+ $('shb').onclick=function(){if(navigator.share){navigator.share({title:p.t,url:url}).catch(function(){})}else cp(url)};
+ $('cpb').onclick=function(){cp(url)};
+ function cp(u){try{navigator.clipboard.writeText(u).then(function(){toast(t('copied'))},function(){prompt('',u)})}catch(e){prompt('',u)}}
+ if($('lkb'))$('lkb').onclick=function(){var on=!LIKED[id];if(on)LIKED[id]=1;else delete LIKED[id];try{localStorage.setItem('pnLiked',JSON.stringify(LIKED))}catch(e){}
+  var s2=ST[id]=ST[id]||{l:0,c:0};s2.l=Math.max(0,(s2.l||0)+(on?1:-1));this.className='lk'+(on?' on':'');this.firstChild.nodeValue=on?'❤ ':'🤍 ';$('lkn').textContent=s2.l;
+  fetch(W+'/pub/like',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id,on:on})}).then(function(r){return r.json()}).then(function(j){if(j&&j.ok){s2.l=j.l;if($('lkn'))$('lkn').textContent=j.l;grid()}}).catch(function(){});};
+ if($('cmf'))$('cmf').onsubmit=function(e){e.preventDefault();var tx=$('cmT').value.trim(),m=$('cmM');if(tx.length<2)return;var b=$('cmS');b.disabled=true;try{localStorage.setItem('pnName',$('cmN').value.trim())}catch(e2){}
+  fetch(W+'/pub/cmt',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id,name:$('cmN').value,text:tx,website:$('cmW').value})}).then(function(r){return r.json()}).then(function(j){b.disabled=false;if(j.ok){$('cmT').value='';m.style.color='var(--ok)';m.textContent=t('cm_ok');var s2=ST[id]=ST[id]||{l:0,c:0};s2.c=(j.c||[]).length;renderCm(j.c||[]);grid()}else{m.style.color='var(--er)';m.textContent=j.error||'❌'}}).catch(function(){b.disabled=false;m.style.color='var(--er)';m.textContent=t('e_net')})};
+ (function(){var seen={};try{seen=JSON.parse(localStorage.getItem('pnSeen')||'{}')}catch(e){}
+  if(seen[id])return;seen[id]=1;try{localStorage.setItem('pnSeen',JSON.stringify(seen))}catch(e){}
+  fetch(W+'/pub/view',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:id})}).then(function(r){return r.json()}).then(function(j){if(j&&j.ok){var s3=ST[id]=ST[id]||{l:0,c:0};s3.w=j.w;if($('vwn')&&CURID===id){$('vwn').textContent='👁 '+j.w;$('vwn').style.display=j.w?'':'none'}}}).catch(function(){});})();
+ if(!full)fetch(W+'/pub/post?id='+id).then(function(r){return r.json()}).then(function(j){if(j&&j.ok){var o0=POSTS[id]||{};j.tr=Object.assign({},j.tr||{},o0.tr||{});POSTS[id]=j;if(CURID===id&&$('pbody'))$('pbody').textContent=bodyOf(n,j)}}).catch(function(){});
+ if(CFG.cmt){renderCm([]);fetch(W+'/pub/cmts?id='+id).then(function(r){return r.json()}).then(function(j){if(CURID===id&&j&&j.ok)renderCm(j.c)}).catch(function(){})}
+ needTr(n,true);
 }
-var TRQ=[],TRB={};
+var TRQ=[],TRB={},TRN=0;
 function needTr(n,pri){if(L!=='ru'&&L!=='en')return;if(n.tr&&n.tr[L]&&n.tr[L].t)return;var k=n.id+L;if(TRB[k])return;TRB[k]=1;if(pri)TRQ.unshift([n,L]);else TRQ.push([n,L]);trRun()}
-var TRN=0;
 function trRun(){if(TRN>=2||!TRQ.length)return;var q=TRQ.shift(),n=q[0],l=q[1];TRN++;
-  fetch(W+'/pub/tr?id='+n.id+'&l='+l).then(function(r){return r.json()}).then(function(j){if(j&&j.ok){n.tr=n.tr||{};n.tr[l]={t:j.t,ex:j.ex};var f=POSTS[n.id]=POSTS[n.id]||{ok:true,body:null,tr:{}};f.tr=f.tr||{};f.tr[l]={t:j.t,body:j.body};if(L===l){grid();slider();if(CURID===n.id&&$('md').classList.contains('on'))openNews(n.id,true)}}else delete TRB[n.id+l]}).catch(function(){delete TRB[n.id+l]}).then(function(){TRN--;trRun()})}
-function queueAll(){NEWS.slice(0,24).forEach(function(n){needTr(n,false)})}
-function bodyOf(n,f){if((L==='ru'||L==='en')&&f.tr&&f.tr[L]&&f.tr[L].body)return f.tr[L].body;return L==='uzc'?tc(f.body||''):(f.body||'')}
+ fetch(W+'/pub/tr?id='+n.id+'&l='+l).then(function(r){return r.json()}).then(function(j){if(j&&j.ok){n.tr=n.tr||{};n.tr[l]={t:j.t,ex:j.ex};var f=POSTS[n.id]=POSTS[n.id]||{ok:true,body:null,tr:{}};f.tr=f.tr||{};f.tr[l]={t:j.t,body:j.body};if(L===l){trPaint();if(CURID===n.id&&$('md').classList.contains('on'))openNews(n.id,true)}}else delete TRB[n.id+l]}).catch(function(){delete TRB[n.id+l]}).then(function(){TRN--;trRun()})}
+var trT=0;function trPaint(){clearTimeout(trT);trT=setTimeout(function(){grid();latest()},250)}
+/* faqat ko'rinadigan yangiliklar tarjima qilinadi (keraksiz so'rovlar yo'q) */
+function queueAll(){NEWS.slice(0,Math.min(SHOWN,12)).forEach(function(n){needTr(n,false)})}
+function bodyOf(n,f){if((L==='ru'||L==='en')&&f.tr&&f.tr[L]&&f.tr[L].body)return f.tr[L].body;return L==='uzc'?tc(f.body||''):nl(f.body||'')}
 function ago(ts){var d=new Date(ts);return d.getDate()+'.'+('0'+(d.getMonth()+1)).slice(-2)+'.'+d.getFullYear()+' '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)}
-function renderCm(c){var el=$('cml');if(!el)return;if($('cmn'))$('cmn').textContent=c.length?'('+c.length+')':'';el.innerHTML=c.length?c.map(function(x){var nm0=x.n==='Mehmon'?t('cm_guest'):x.n;return '<div class="ci2"><i>'+E((nm0||'?').charAt(0).toUpperCase())+'</i><div><b>'+E(nm0)+'</b><time>'+ago(x.d)+'</time><p>'+E(x.t)+'</p></div></div>'}).join(''):'<div style="color:#8a96b2;font-size:14px">'+t('cm_none')+'</div>'}
-var LK=0,LY=0,ML=0,TL=0;function lockB(){if(LK++)return;LY=window.pageYOffset||0;var b=document.body.style;b.position='fixed';b.top=(-LY)+'px';b.left='0';b.right='0';b.width='100%';b.overflow='hidden'}
-function unlockB(){if(!LK||--LK)return;var b=document.body.style;b.position='';b.top='';b.left='';b.right='';b.width='';b.overflow='';window.scrollTo({top:LY,left:0,behavior:'instant'})}
-function closeN(){var v=$('mb').querySelector('video');if(v)v.pause();var f=$('mb').querySelector('iframe');if(f)f.src='';$('md').classList.remove('on');if(ML){ML=0;unlockB()}CURID='';try{history.replaceState(null,'',location.pathname)}catch(e){}}
+function renderCm(c){var el=$('cml');if(!el)return;if($('cmn'))$('cmn').textContent=c.length?'('+c.length+')':'';el.innerHTML=c.length?c.map(function(x){var nm0=x.n==='Mehmon'?t('cm_guest'):x.n;return '<div class="ci2"><i>'+E((nm0||'?').charAt(0).toUpperCase())+'</i><div><b>'+E(nm0)+'</b><time>'+ago(x.d)+'</time><p>'+E(x.t)+'</p></div></div>'}).join(''):'<div style="color:var(--mut);font-size:14px">'+t('cm_none')+'</div>'}
+function closeN(){var v=$('mb').querySelector('video');if(v)v.pause();var f=$('mb').querySelector('iframe');if(f)f.src='';$('md').classList.remove('on');if(!$('tm').classList.contains('on'))lock(0);CURID='';if(/^#n=/.test(location.hash)){try{history.replaceState(null,'',location.pathname+'#news')}catch(e){}}}
 $('md').addEventListener('click',function(e){if(e.target===$('md'))closeN()});
 /* lightbox */
 var LB={n:null,i:0,c:0,cb:null};
-function lbShow(i){LB.i=(i+LB.c)%LB.c;$('lbi').src=img(LB.n,LB.i);$('lbc').textContent=(LB.i+1)+' / '+LB.c;$('lbl').style.display=$('lbr').style.display=LB.c>1?'':'none';$('lbc').style.display=LB.c>1?'':'none';if(LB.cb)LB.cb(LB.i)}
+function lbShow(i){LB.i=(i+LB.c)%LB.c;$('lbi').src=img(LB.n,LB.i);$('lbc').textContent=LB.c>1?(LB.i+1)+' / '+LB.c:'';$('lbl').style.display=$('lbr').style.display=LB.c>1?'':'none';if(LB.cb)LB.cb(LB.i)}
 function lbOpen(n,i,c,cb){LB={n:n,i:i,c:c,cb:cb};$('lb').classList.add('on');lbShow(i)}
 function lbClose(){$('lb').classList.remove('on')}
 $('lbx').onclick=lbClose;$('lbl').onclick=function(e){e.stopPropagation();lbShow(LB.i-1)};$('lbr').onclick=function(e){e.stopPropagation();lbShow(LB.i+1)};
-$('lbk').onclick=function(e){e.stopPropagation();var u=img(LB.n,LB.i).replace(/\?v=.*/,'');try{navigator.clipboard.writeText(u);this.textContent=t('copied');var b=this;setTimeout(function(){b.textContent=t('imglink')},1500)}catch(x){prompt('',u)}};
+$('lbk').onclick=function(e){e.stopPropagation();var u=img(LB.n,LB.i).replace(/\?v=.*/,'');try{navigator.clipboard.writeText(u);toast(t('copied'))}catch(x){prompt('',u)}};
 $('lb').addEventListener('click',function(e){if(e.target===$('lb'))lbClose()});
 (function(){var sx=0;$('lb').addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});$('lb').addEventListener('touchend',function(e){var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50&&LB.c>1)lbShow(LB.i+(dx<0?1:-1))},{passive:true})})();
-/* vazifa oynasi */
+/* ---- vazifa va lavozim oynasi ---- */
 function openTask(i){var k=TASKS[i];if(!k)return;
-  $('tmb').innerHTML='<button class="x" id="tx">✕</button><div class="in"><div class="meta"><span class="chip" style="background:#e8efff;color:#1f4fd1">'+t('task_of',{i:i+1,n:TASKS.length})+'</span></div><h3>'+E(X(k.t))+'</h3><div class="txt">'+E(X(k.x))+'</div>'+(k.src.length?'<div class="src"><h4>'+t('src_h')+'</h4>':'')+k.src.map(function(d){var o=DOCS[d];return '<div class="it"><b>'+E(X(o.n))+'</b><span class="dt">🗓 '+o.d+' ('+t(o.pub?'d_pub':'d_appr')+')</span><small>'+E(X(o.t))+'</small><a href="'+o.u+'" target="_blank" rel="noopener">'+o.u.replace('https://','')+' ↗</a></div>'}).join('')+(k.src.length?'</div>':'')+'</div>';
-  $('tm').classList.add('on');if(!TL){TL=1;lockB()}$('tx').onclick=closeT}
-function closeT(){$('tm').classList.remove('on');if(TL){TL=0;unlockB()}}
+ var src=(k.src&&k.src.length)?k.src.map(function(d){var o=DOCS[d];if(!o)return '';return '<div class="it"><b>'+E(X(o.n))+'</b><span class="dt">🗓 '+o.d+' ('+t(o.pub?'d_pub':'d_appr')+')</span>'+(o.t?'<small>'+E(X(o.t))+'</small>':'')+'<a href="'+E(o.u)+'" target="_blank" rel="noopener">'+E(o.u.replace(/^https?:\/\/(www\.)?/,'').split('/')[0])+' ↗</a></div>'}).join(''):'<div class="it"><small>'+t('src_none')+'</small></div>';
+ $('tmb').innerHTML='<button class="x" id="tx" aria-label="'+E(t('a_close'))+'">✕</button><div class="in"><div class="meta"><span class="chip">'+t('task_of',{i:i+1,n:TASKS.length})+'</span></div><h3>'+E(X(k.t))+'</h3><div class="txt">'+E(X(k.x))+'</div><div class="sec src"><h4>'+((k.src&&k.src.length)?t('src_h'):t('src_own'))+'</h4>'+src+'</div></div>';
+ openT()}
+function openLav(i){var p=LAV[i];if(!p)return;var G={boss:'lg_boss',tex:'lg_tex',naz:'lg_naz'};
+ function ul(a){return '<ul class="ck">'+a.map(function(x){return '<li>'+E(X(x))+'</li>'}).join('')+'</ul>'}
+ $('tmb').innerHTML='<button class="x" id="tx" aria-label="'+E(t('a_close'))+'">✕</button><div class="in"><div class="lvh"><span class="av">'+p.ic+'</span><div><span class="chip">'+t(G[p.g])+'</span><h3 style="margin-top:8px">'+E(X(p.t))+'</h3></div></div>'
+  +'<p style="color:var(--mut);margin-top:12px">'+E(X(p.s))+'</p><div class="meta" style="margin-top:10px"><b style="color:var(--tx)">'+t('lv_b')+':</b> '+E(X(p.b))+'</div>'
+  +'<div class="sec"><h4>📋 '+t('lv_v')+'</h4>'+ul(p.v)+'</div><div class="sec"><h4>🎓 '+t('lv_t')+'</h4>'+ul(p.tal)+'</div><div class="sec"><h4>⚖️ '+t('lv_m')+'</h4>'+ul(p.mas)+'</div><div class="note">'+t('lv_note')+'</div></div>';
+ openT()}
+function openT(){$('tm').classList.add('on');$('tm').scrollTop=0;lock(1);$('tx').onclick=closeT}
+function closeT(){$('tm').classList.remove('on');if(!$('md').classList.contains('on'))lock(0)}
 $('tm').addEventListener('click',function(e){if(e.target===$('tm'))closeT()});
-document.addEventListener('keydown',function(e){if($('lb').classList.contains('on')){if(e.key==='Escape')lbClose();else if(e.key==='ArrowLeft')lbShow(LB.i-1);else if(e.key==='ArrowRight')lbShow(LB.i+1);return}if(e.key==='Escape'){closeN();closeT()}});
+document.addEventListener('keydown',function(e){
+ if($('lb').classList.contains('on')){if(e.key==='Escape')lbClose();else if(e.key==='ArrowLeft')lbShow(LB.i-1);else if(e.key==='ArrowRight')lbShow(LB.i+1);return}
+ if(e.key==='Escape'){if($('qr').classList.contains('on')){$('qr').classList.remove('on');return}closeT();closeN();drawer(0)}
+ if(e.key==='/'&&document.activeElement.tagName!=='INPUT'&&document.activeElement.tagName!=='TEXTAREA'){e.preventDefault();$('q').focus()}});
+/* ---- qidiruv ---- */
+function norm(s){return String(s||'').toLowerCase().replace(/[ʼʻ'’‘`]/g,'').replace(/ö/g,'o').replace(/ğ/g,'g').replace(/ş/g,'sh').replace(/ç/g,'ch')}
+var QI=[];
+function search(){var q=norm($('q').value.trim()),r=$('qr');if(q.length<2){r.classList.remove('on');return}
+ var out=[],cap=function(h,items){if(items.length)out.push('<h6>'+h+'</h6>'+items.slice(0,6).join(''))};
+ cap(t('nav_news'),NEWS.filter(function(n){var p=pt(n);return norm(p.t+' '+p.ex).indexOf(q)>=0}).map(function(n){return '<button data-open="'+E(n.id)+'">📰 <span>'+E(pt(n).t)+'</span></button>'}));
+ cap(t('h_tasks'),TASKS.map(function(k,i){return [k,i]}).filter(function(x){return norm(X(x[0].t)+' '+X(x[0].s)+' '+X(x[0].x)).indexOf(q)>=0}).map(function(x){return '<button data-t="'+x[1]+'">✅ <span>'+E(X(x[0].t))+'</span></button>'}));
+ cap(t('nav_lav'),LAV.map(function(p,i){return [p,i]}).filter(function(x){var p=x[0];return norm(X(p.t)+' '+X(p.s)+' '+p.v.map(X).join(' ')).indexOf(q)>=0}).map(function(x){return '<button data-lv="'+x[1]+'">'+x[0].ic+' <span>'+E(X(x[0].t))+'</span></button>'}));
+ r.innerHTML=out.length?out.join(''):'<div class="no">'+t('q_none')+'</div>';r.classList.add('on')}
+var qT=0;$('q').addEventListener('input',function(){clearTimeout(qT);qT=setTimeout(search,140)});
+$('q').addEventListener('focus',search);
+document.addEventListener('click',function(e){if(!e.target.closest('.sx'))$('qr').classList.remove('on')});
+/* ---- rejim va dizayn ---- */
+function theme(){return document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light'}
+function themeIc(){var d=theme()==='dark';$('thB').innerHTML=svg(d?'sun':'moon');$('thB').title=t(d?'th_l':'th_d');$('thB').setAttribute('aria-label',$('thB').title);var m=document.querySelector('meta[name=theme-color]');if(m)m.content=d?'#0e0b1c':'#6d28d9'}
+$('thB').onclick=function(){var n=theme()==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('pnTheme',n)}catch(e){}themeIc()};
+function goOld(){try{localStorage.setItem('pnDesign','old')}catch(e){}location.href='/eski.html'+(location.hash||'')}
+$('dzB').onclick=goOld;
+/* ---- mobil menyu ---- */
+function drawer(on){$('sb').classList.toggle('open',!!on);$('ovl').classList.toggle('on',!!on)}
+$('bgr').onclick=function(){drawer(1)};$('ovl').onclick=function(){drawer(0)};
 /* ---- sahifalar ---- */
-var VIEWS={home:'v-home',news:'v-home',vazifa:'v-vazifa',about:'v-about',contact:'v-contact'};
-function show(v,noScroll){var id=VIEWS[v]||'v-home';document.querySelectorAll('.view').forEach(function(x){x.classList.toggle('on',x.id===id)});
-  document.querySelectorAll('#lk a,#mk a').forEach(function(a){a.classList.toggle('on',a.getAttribute('data-v')===v)});$('ni').classList.remove('open');document.body.classList.remove('mo');$('bg').textContent='☰';
-  if(v==='news')setTimeout(function(){$('news').scrollIntoView({behavior:'smooth'})},60);else if(!noScroll)window.scrollTo({top:0,behavior:'auto'})}
-
-/* bosilganda: rasm yaqinlashib, keyin yangilik oynasi ochiladi */
-document.addEventListener('click',function(e){
-  var c=e.target.closest&&e.target.closest('#v-home .card[data-open]');
-  if(c&&!e.target.closest('a,button')){e.preventDefault();e.stopPropagation();var id=c.getAttribute('data-open');if(c.classList.contains('zin'))return;c.classList.add('zin');setTimeout(function(){c.classList.remove('zin');openNews(id)},300)}
-},true);
-function route(){var h=location.hash||'',m=h.match(/^#n=([\w-]+)/);if(m){show('home',true);if(NEWS.length)openNews(m[1],true);return}var v=h.replace('#','');if(!VIEWS[v])v='home';show(v)}
+var VIEWS={home:'v-home',news:'v-news',vazifa:'v-vazifa',lavozim:'v-lavozim',about:'v-about',contact:'v-contact'},CV='';
+function markNav(){document.querySelectorAll('#nav a,#bn a').forEach(function(a){a.classList.toggle('on',a.getAttribute('data-v')===CV)})}
+function show(v){if(!VIEWS[v])v='home';var ch=CV!==v;CV=v;document.querySelectorAll('.view').forEach(function(x){x.classList.toggle('on',x.id===VIEWS[v])});markNav();drawer(0);
+ if(ch){window.scrollTo(0,0);if(v==='home'){chart();gauge();stats()}}}
+function route(){var h=location.hash||'',m=h.match(/^#n=([\w-]+)/);if(m){if(!CV)show('news');if(NEWS.length)openNews(m[1],true);return}var v=h.replace('#','');if(v==='top'||!v)v='home';show(v)}
 window.addEventListener('hashchange',route);
-function setLang(l){L=l;try{localStorage.setItem('pnLang',l)}catch(e){}renderStatic();latest();chips();grid();queueAll();var on=document.querySelector('.view.on');if($('md').classList.contains('on')&&CURID)openNews(CURID,true);show((location.hash||'').replace('#','')||'home',true)}
+function setLang(l){L=l;try{localStorage.setItem('pnLang',l)}catch(e){}renderStatic();grid();latest();chart();queueAll();if($('md').classList.contains('on')&&CURID)openNews(CURID,true);closeT()}
 document.addEventListener('click',function(e){
-  var lg=e.target.closest('#lg button,#mlg button');if(lg){setLang(lg.getAttribute('data-l'));return}
-  var o=e.target.closest('[data-open]');if(o){openNews(o.getAttribute('data-open'));return}
-  var c=e.target.closest('#chips button');if(c){CAT=c.getAttribute('data-c');SHOWN=9;chips();grid();return}
-  var tk=e.target.closest('.tkc');if(tk){openTask(+tk.getAttribute('data-t'));return}
-  var a=e.target.closest('#lk a,#mk a,.brand');if(a){e.preventDefault();var h=a.getAttribute('href');if(h==='#top'){history.replaceState(null,'',location.pathname);route()}else if(location.hash===h)route();else location.hash=h}
+ var a=e.target.closest('#lg button');if(a){setLang(a.getAttribute('data-l'));return}
+ a=e.target.closest('#dz button');if(a){if(a.getAttribute('data-d')==='old')goOld();return}
+ a=e.target.closest('#bnM');if(a){drawer(1);return}
+ a=e.target.closest('[data-open]');if(a){$('qr').classList.remove('on');openNews(a.getAttribute('data-open'));return}
+ a=e.target.closest('[data-t]');if(a){$('qr').classList.remove('on');openTask(+a.getAttribute('data-t'));return}
+ a=e.target.closest('[data-lv]');if(a){$('qr').classList.remove('on');openLav(+a.getAttribute('data-lv'));return}
+ a=e.target.closest('#lvF button');if(a){LVF=a.getAttribute('data-g');lavs();return}
+ a=e.target.closest('a[href^="#"]');if(a){var h=a.getAttribute('href');e.preventDefault();if(h==='#top'){try{history.pushState(null,'',location.pathname)}catch(x){}route()}else if(location.hash===h)route();else location.hash=h}
 });
-$('moreBtn').onclick=function(){SHOWN+=9;grid()};$('bg').onclick=function(){var o=$('ni').classList.toggle('open');document.body.classList.toggle('mo',o);this.textContent=o?'✕':'☰';this.setAttribute('aria-expanded',o)};
-/* qidiruv va tezkor tugmalar */
-function toAll(){var a=$('all');if(a)window.scrollTo({top:a.getBoundingClientRect().top+window.pageYOffset-84,behavior:'smooth'})}
-function resetF(c,q){CAT=c;Q=q;SHOWN=9;$('fq').value=q;chips();grid()}
-$('fq').addEventListener('input',function(){var v=this.value;clearTimeout(qt);qt=setTimeout(function(){Q=v;SHOWN=9;grid()},150)});
-$('latA').addEventListener('click',function(){resetF('all','');toAll()});
-/* ---- ma'lumot: avval keshdan, so'ng yangisi ---- */
-renderStatic();chips();
+$('moreBtn').onclick=function(){SHOWN+=12;grid();queueAll()};
+addEventListener('scroll',function(){$('tb').classList.toggle('sc',scrollY>8)},{passive:true});
+/* ---- ma'lumot: avval keshdan, keyin yangisi ---- */
+renderStatic();
 var cached=null;try{cached=JSON.parse(localStorage.getItem('pnNews')||'null')}catch(e){}
-if(cached){setNews(cached)}else{$('latest').innerHTML='<div class="skel" style="min-height:460px"></div><div class="skel"></div>';$('grid').innerHTML='<div class="skel"></div><div class="skel"></div><div class="skel"></div>'}
-(window.__nw||fetch(W+'/pub/news').then(function(r){return r.json()})).then(function(j){if(j&&j.ok){try{localStorage.setItem('pnNews',JSON.stringify(j))}catch(e){}setNews(j);route()}}).catch(function(){if(!cached)$('grid').innerHTML='<div class="empty" style="grid-column:1/-1">'+t('loaderr')+'</div>'});
-(window.__ns||fetch(W+'/pub/site').then(function(r){return r.json()})).then(function(j){if(j&&j.cfg){CFG=j.cfg;latest();grid()}var m=(j&&j.site)||{};var ch=0;Object.keys(m).forEach(function(k){if(U[k]){U[k][0]=nu(m[k]);ch=1}var tm=k.match(/^task(\d)$/);if(tm&&TASKS[+tm[1]-1]){TASKS[+tm[1]-1].t[0]=nu(m[k]);ch=1}});if(ch)renderStatic()}).catch(function(){});
-route();
+if(cached&&cached.news){LOADED=true;setNews(cached)}else{grid();latest();chart()}
+route();if(CV==='home'){gauge()}
+(window.__nw||Promise.resolve(null)).then(function(j){if(j&&j.ok){try{localStorage.setItem('pnNews',JSON.stringify(j))}catch(e){}LOADED=true;setNews(j);if(/^#n=/.test(location.hash))route()}else if(!cached){LOADED=true;$('grid').innerHTML='<div class="emp card" style="grid-column:1/-1">'+t('loaderr')+'</div>';latest();chart();stats()}});
+(window.__ns||Promise.resolve(null)).then(function(j){if(!j)return;if(j.cfg){CFG=j.cfg;grid()}var m=j.site||{},ch=0;Object.keys(m).forEach(function(k){var v=nlx(m[k]);if(U[k]){U[k][0]=v;ch=1}var tm=k.match(/^task(\d)$/);if(tm&&TASKS[+tm[1]-1]){TASKS[+tm[1]-1].t[0]=v;ch=1}});if(ch){renderStatic();if(CV==='home')gauge()}});
 /* aloqa shakli */
 $('cp').addEventListener('input',function(){var d=this.value.replace(/\D/g,'');if(d.indexOf('998')!==0)d='998'+d.replace(/^9{0,3}8?/,'');this.value='+'+d.slice(0,12)});
 $('cp').addEventListener('focus',function(){if(!this.value)this.value='+998'});
 $('cf').addEventListener('submit',function(e){e.preventDefault();var m=$('cm'),b=$('cs');m.className='msg';
-  if($('ct').value.trim().length<5){m.className='msg er';m.textContent=t('e_short');return}
-  if($('cp').value.replace(/\D/g,'').length!==12){m.className='msg er';m.textContent=t('e_phone');return}
-  b.disabled=true;b.textContent=t('sending');
-  fetch(W+'/pub/msg',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:$('cn').value,phone:$('cp').value,text:$('ct').value,website:$('hp').value})}).then(function(r){return r.json().then(function(j){return{ok:r.ok&&j.ok,j:j}})}).then(function(x){
-    if(x.ok){m.className='msg ok';m.textContent=t('ok_sent');$('ct').value=''}else{m.className='msg er';m.textContent='❌ '+(x.j.error||'')}
-  }).catch(function(){m.className='msg er';m.textContent=t('e_net')}).then(function(){b.disabled=false;b.textContent=t('send')})});
+ if($('ct').value.trim().length<5){m.className='msg er';m.textContent=t('e_short');return}
+ if($('cp').value.replace(/\D/g,'').length!==12){m.className='msg er';m.textContent=t('e_phone');return}
+ b.disabled=true;b.textContent=t('sending');
+ fetch(W+'/pub/msg',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:$('cn').value,phone:$('cp').value,text:$('ct').value,website:$('hp').value})}).then(function(r){return r.json().then(function(j){return{ok:r.ok&&j.ok,j:j}})}).then(function(x){
+  if(x.ok){m.className='msg ok';m.textContent=t('ok_sent');$('ct').value=''}else{m.className='msg er';m.textContent='❌ '+(x.j.error||'')}
+ }).catch(function(){m.className='msg er';m.textContent=t('e_net')}).then(function(){b.disabled=false;b.textContent=t('send')})});
 $('yr').textContent=new Date().getFullYear();
+/* xizmat ishchisi: sayt qobig'ini keshlaydi (ikkinchi ochilish tezroq) */
+if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})});
 })();
-
 </script></body></html>

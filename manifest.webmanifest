@@ -1,7 +1,7 @@
 {
  "name": "Poligon nazorati — Andijon viloyati",
  "short_name": "Poligon",
- "description": "Chiqindi poligonlari kunlik nazorat tizimi (Andijon viloyat hududiy boshqarmasi)",
+ "description": "Çiqindi poligonlari kunlik nazorat tizimi (Andijon viloyat hududiy boşqarmasi)",
  "id": "/",
  "start_url": "/tizim?src=app",
  "scope": "/",

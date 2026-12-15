@@ -1,6 +1,6 @@
 /* Poligon nazorati — xizmat oqimi (service worker): ilova kabi o'rnatish va internet uzilganda oxirgi nusxani ochish.
    Firebase, Worker va boshqa tashqi so'rovlarga TEGMAYDI (ma'lumot har doim yangi). Sayt yangilansa, hamma narsa o'zi yangilanadi. */
-const V = 'pg-shell-v1';
+const V = 'pg-shell-v2';
 const SHELL = ['/tizim', 'icons/icon-192.png', 'icons/icon-512.png', 'manifest.webmanifest'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting()));
@@ -24,9 +24,13 @@ self.addEventListener('fetch', (e) => {
         return fr;
       } catch (err) {
         const c = await caches.open(V);
-        return (await c.match('/tizim')) || (await c.match(r)) || new Response('<meta charset="utf-8"><body style="font-family:sans-serif;background:#071226;color:#e9f1ff;padding:30px"><h2>Internet yo\'q</h2><p>Aloqa tiklangach sahifani yangilang.</p>', { headers: { 'Content-Type': 'text/html;charset=utf-8' } });
+        return (await c.match('/tizim')) || (await c.match(r)) || new Response('<meta charset="utf-8"><body style="font-family:sans-serif;background:#071226;color:#e9f1ff;padding:30px"><h2>Internet yöq</h2><p>Aloqa tiklangaç sahifani yangilang.</p>', { headers: { 'Content-Type': 'text/html;charset=utf-8' } });
       }
     })());
+    return;
+  }
+  if (/^\/lib\//.test(u.pathname)) {                     // tizim kutubxonalari (Excel, PDF, rasm): nomi o'zgarmaydi — bir marta yuklanadi
+    e.respondWith(caches.match(r).then((m) => m || fetch(r).then((fr) => { if (fr.ok) { const cp = fr.clone(); caches.open(V).then((c) => c.put(r, cp)); } return fr; })));
     return;
   }
   if (/\/icons\/|manifest\.webmanifest$/.test(u.pathname)) {  // ikonka va manifest: avval kesh
