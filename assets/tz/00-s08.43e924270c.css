@@ -1,0 +1,455 @@
+
+:root{
+  --ink:#1b2a38; --ink2:#51636f; --paper:#eef2f1; --card:#ffffff;
+  --brand:#1e6e5a; --brand-dk:#155445; --blue:#2f6fae; --blue-dk:#245a8f;
+  --gold:#c9a227; --line:#d5dedb;
+  --ok:#2e8b57; --okbg:#e7f5ec; --warn:#b07d00; --warnbg:#fdf3d7; --bad:#b23a2a; --badbg:#fbe9e5;
+  --serif:'Times New Roman', Georgia, serif;
+  --sans:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:14.5px}
+
+/* ===== Letterhead ===== */
+.letterhead{background:linear-gradient(135deg,#274156 0%,#1e6e5a 130%);color:#fff;padding:14px 22px;display:flex;align-items:center;gap:16px}
+.letterhead img{width:54px;height:60px;object-fit:cover;border-radius:8px;box-shadow:0 2px 8px rgba(var(--pm-k,0,0,0),.35);border:2px solid rgba(var(--pm-w,255,255,255),.55)}
+.lh-text{flex:1}
+.lh-org{font-family:var(--serif);font-weight:bold;font-size:15.5px;letter-spacing:.4px;line-height:1.25;text-transform:uppercase}
+.lh-sub{font-size:12px;opacity:.85;margin-top:3px;letter-spacing:.6px}
+.lh-rule{height:5px;background:repeating-linear-gradient(90deg,var(--gold) 0 40px,#fff 40px 44px)}
+
+/* ===== Toolbar ===== */
+.toolbar{position:sticky;top:0;z-index:40;background:var(--card);border-bottom:1px solid var(--line);padding:9px 18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;box-shadow:0 2px 6px rgba(27,42,56,.06)}
+.toolbar label{font-weight:600;color:var(--ink2);font-size:13px}
+input[type=date]{padding:7px 9px;border:1.5px solid var(--line);border-radius:8px;font-family:inherit;font-size:14px;background:#fff}
+.btn{border:none;border-radius:9px;padding:8px 14px;font-family:inherit;font-size:13.5px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.15s;color:#fff;background:var(--brand)}
+.btn:hover{background:var(--brand-dk)}
+.btn.blue{background:var(--blue)} .btn.blue:hover{background:var(--blue-dk)}
+.btn.ghost{background:#fff;color:var(--ink);border:1.5px solid var(--line)} .btn.ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn.gold{background:var(--gold)} .btn.gold:hover{background:#a8861c}
+.btn.danger{background:var(--bad)}
+.btn.confirm-pending{background:#c0392b;animation:confirmPulse 1s ease-in-out infinite}
+@keyframes confirmPulse{0%,100%{box-shadow:0 0 0 0 rgba(192,57,43,.55)}50%{box-shadow:0 0 0 6px rgba(192,57,43,0)}}
+.btn.sm{padding:4px 9px;font-size:12.5px;border-radius:7px}
+.spacer{flex:1}
+.bigbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:22px 16px;font-size:18px;font-weight:800;border:none;border-radius:14px;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--blue) 0%,var(--brand) 100%);box-shadow:0 4px 14px rgba(30,110,90,.3);transition:.15s}
+.bigbtn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(30,110,90,.4)}
+.bigbtn:focus{outline:3px solid rgba(var(--pm-w,255,255,255),.6);outline-offset:2px}
+.bigbtn small{display:block;font-size:12.5px;font-weight:500;opacity:.9}
+details.card summary{cursor:pointer;font-weight:700;color:var(--ink2);font-size:14px}
+details.card[open] summary{margin-bottom:10px}
+
+/* ===== Tabs ===== */
+.tabs{display:flex;gap:4px;padding:10px 18px 0;flex-wrap:wrap;background:var(--card);border-bottom:1px solid var(--line)}
+.tab{padding:9px 16px;border-radius:10px 10px 0 0;cursor:pointer;font-weight:600;color:var(--ink2);border:1px solid transparent;border-bottom:none;font-size:14px}
+.tab:hover{color:var(--brand)}
+.tab.active{background:var(--paper);color:var(--brand-dk);border-color:var(--line)}
+main{padding:16px 18px 60px;max-width:1500px;margin:0 auto}
+.panel{display:none}.panel.active{display:block}
+
+/* ===== District chips ===== */
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:4px 0 14px}
+.chip{padding:7px 14px;border-radius:20px;background:#fff;border:1.5px solid var(--line);cursor:pointer;font-weight:600;font-size:13px;color:var(--ink2)}
+.chip:hover{border-color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip .cnt{background:rgba(var(--pm-k,0,0,0),.12);border-radius:10px;padding:1px 7px;margin-left:5px;font-size:11.5px}
+.chip.active .cnt{background:rgba(var(--pm-w,255,255,255),.25)}
+
+/* ===== Cards & tables ===== */
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:15px;margin-bottom:14px}
+.card h3{margin:0 0 10px;font-size:15px;color:var(--brand-dk)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:900px){.grid2{grid-template-columns:1fr}}
+table.data{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff}
+table.data th{background:#f0f4f3;color:var(--ink2);font-size:12px;text-transform:uppercase;letter-spacing:.4px;padding:8px;border:1px solid var(--line);text-align:left}
+table.data td{padding:6px 8px;border:1px solid var(--line)}
+table.data tr:hover td{background:#f7faf9}
+table.data input{width:100%;border:1px solid transparent;background:transparent;font-family:inherit;font-size:13.5px;padding:3px 4px;border-radius:5px}
+table.data input:focus{border-color:var(--brand);background:#fff;outline:none}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.stat{display:inline-block;padding:3px 10px;border-radius:12px;font-size:12px;font-weight:700}
+.s-ok{background:var(--okbg);color:var(--ok)} .s-warn{background:var(--warnbg);color:var(--warn)} .s-bad{background:var(--badbg);color:var(--bad)}
+tr.r-ok td{background:var(--okbg)} tr.r-warn td{background:var(--warnbg)} tr.r-bad td{background:var(--badbg)}
+.cards4{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-bottom:14px}
+.kpi{background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:10px;padding:12px 14px}
+.kpi .v{font-size:26px;font-weight:800;font-variant-numeric:tabular-nums}
+.kpi .l{font-size:12px;color:var(--ink2);font-weight:600;margin-top:2px}
+.kpi.blue{border-left-color:var(--blue)} .kpi.bad{border-left-color:var(--bad)} .kpi.warn{border-left-color:var(--gold)}
+.veh-chips{display:flex;flex-wrap:wrap;gap:7px}
+.vchip{padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-weight:700;font-size:14px;font-variant-numeric:tabular-nums}
+.vchip:hover{border-color:var(--brand);background:var(--okbg)}
+.vchip small{display:block;font-weight:400;font-size:10.5px;color:var(--ink2)}
+.vchip .c{color:var(--brand);font-weight:800}
+.hint{font-size:12.5px;color:var(--ink2);margin:6px 0}
+textarea{width:100%;min-height:110px;border:1.5px solid var(--line);border-radius:9px;padding:9px;font-family:ui-monospace,Consolas,monospace;font-size:12.5px}
+select,input[type=text],input[type=number],input[type=time]{padding:7px 9px;border:1.5px solid var(--line);border-radius:8px;font-family:inherit;font-size:13.5px;background:#fff}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.badge-off{background:#e8e8e8;color:var(--pm-t2,#777);padding:2px 8px;border-radius:10px;font-size:11px;font-weight:700}
+.msg{padding:10px 13px;border-radius:9px;font-size:13px;margin:8px 0;display:none}
+.msg.show{display:block}
+.msg.ok{background:var(--okbg);color:var(--brand-dk)} .msg.err{background:var(--badbg);color:var(--bad)} .msg.info{background:#e8f0f8;color:var(--blue-dk)}
+
+/* ===== Modal ===== */
+.overlay{display:none;position:fixed;inset:0;background:rgba(20,32,42,.55);z-index:90;align-items:center;justify-content:center;padding:20px}
+.overlay.show{display:flex}
+.modal{background:#fff;border-radius:14px;max-width:860px;width:100%;max-height:88vh;overflow:auto;padding:18px}
+.modal h3{margin:0 0 10px;color:var(--brand-dk)}
+
+/* ===== Official report (Jamlanma) ===== */
+.report{background:#fff;border:1px solid var(--line);padding:26px 30px;font-family:var(--serif);color:#000}
+.rep-head{display:flex;align-items:center;gap:14px;border-bottom:3px double var(--pm-s0,#000);padding-bottom:10px;margin-bottom:12px}
+.rep-head img{width:44px;height:49px;object-fit:cover;display:block}
+.rep-org{font-weight:bold;font-size:13px;text-transform:uppercase;line-height:1.3}
+.rep-title{text-align:center;font-weight:bold;font-size:15.5px;margin:12px 0 14px;line-height:1.45}
+table.official{width:100%;border-collapse:collapse;font-size:12.5px}
+table.official th,table.official td{border:1px solid var(--pm-s0,#000);padding:4px 6px;text-align:center;vertical-align:middle}
+table.official th{font-weight:bold}
+table.official td.lft{text-align:left}
+table.official tr.total td{font-weight:bold;background:#f3efdc}
+.rep-sign,.svod-sign{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:20px;width:82%;box-sizing:border-box;margin:22px auto 0;font-weight:800;font-size:14px;text-align:center;white-space:nowrap}.rep-sign span,.svod-sign span{display:block;margin:0 !important}.rep-sign span:first-child,.svod-sign span:first-child{text-align:right}.rep-sign span:nth-child(2),.svod-sign span:nth-child(2){text-align:center}.rep-sign span:last-child,.svod-sign span:last-child{text-align:left}
+.rep-annex h4{font-size:13.5px;margin:20px 0 8px;text-transform:uppercase}
+.stopped{font-style:italic;color:#333}
+
+/* ===== Print ===== */
+@keyframes dateFlash{0%,100%{box-shadow:none}50%{box-shadow:0 0 0 4px rgba(217,154,6,.6)}}
+#curDate.flash{animation:dateFlash .7s ease 4;border-radius:6px}
+/* ===== PIN kirish oynasi ===== */
+#lockOverlay{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#17293a 0%,#1e6e5a 100%)}
+#lockOverlay.lock-open{display:none}
+.lock-card{background:rgba(var(--pm-w,255,255,255),.97);border-radius:20px;padding:34px 40px;max-width:400px;width:92%;
+  text-align:center;box-shadow:0 24px 70px rgba(var(--pm-k,0,0,0),.5)}
+.lock-card img{width:74px;height:82px;object-fit:cover;border-radius:12px;box-shadow:0 4px 16px rgba(var(--pm-k,0,0,0),.25);margin-bottom:12px}
+.lock-org{font-weight:800;font-size:13px;letter-spacing:.4px;color:#274156;text-transform:uppercase}
+.lock-sub{font-size:11px;color:var(--pm-t2,#6b7d8a);margin:3px 0 18px}
+.lock-title{font-size:15px;font-weight:700;color:#1e6e5a;margin-bottom:14px}
+.lock-pins{display:flex;gap:12px;justify-content:center;margin-bottom:14px}
+.lock-pins input{width:56px;height:64px;text-align:center;font-size:30px;font-weight:800;border:2px solid #cfd8de;
+  border-radius:14px;outline:none;transition:.15s;-webkit-text-security:disc}
+.lock-pins input:focus{border-color:#1e6e5a;box-shadow:0 0 0 4px rgba(30,110,90,.18)}
+.lock-err{min-height:38px;font-size:13px;font-weight:700;color:#b0322f}
+.lock-err.severe{font-size:14px;animation:lockPulse .9s infinite}
+@keyframes lockPulse{0%,100%{opacity:1}50%{opacity:.55}}
+.lock-card.shake{animation:lockShake .4s}
+@keyframes lockShake{0%,100%{transform:translateX(0)}20%{transform:translateX(-11px)}40%{transform:translateX(11px)}60%{transform:translateX(-7px)}80%{transform:translateX(7px)}}
+/* ===== Tashriflar hisobot (GPS) — zamonaviy ko'rinish ===== */
+.vr-report{font-family:inherit}
+.vr-daylabel{font-weight:800;font-size:13.5px;margin:18px 0 6px;color:#fff;background:linear-gradient(135deg,#2b5f52,#1c3b33);display:inline-block;padding:5px 14px;border-radius:20px;letter-spacing:.2px}
+.vr-table{border-collapse:separate;border-spacing:0;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(20,40,35,.12);border:1px solid #dfe6e2}
+.vr-table th{background:linear-gradient(135deg,#2b5f52,#20443a);color:#fff;font-weight:700;font-size:11.5px;letter-spacing:.3px;text-transform:uppercase;padding:8px 9px;text-align:center;vertical-align:middle;border:none}
+.vr-table td{text-align:center;vertical-align:middle;white-space:normal;line-height:1.25}
+.vr-table th:first-child,.vr-table td:first-child{width:42px}
+.vr-table th:nth-child(2),.vr-table td:nth-child(2){text-align:center;vertical-align:middle}
+.vr-table td{padding:7px 9px;font-size:12px;border-bottom:1px solid rgba(var(--pm-k,0,0,0),.06);border-left:none;border-right:none;border-top:none;text-align:center;vertical-align:middle}
+.vr-table tbody tr:hover td{filter:brightness(.97)}
+.vr-daytotal td{background:#eef4f0 !important;font-weight:800;text-align:right;color:#1c3b33;opacity:1 !important;padding:7px 12px}
+.vr-grandtotal td{background:linear-gradient(135deg,#dcefe6,#eaf5ee) !important;font-weight:800;text-align:right;color:#154536;opacity:1 !important;padding:9px 14px;font-size:13px}
+.vr-table th,.vr-table td{text-align:center !important;vertical-align:middle !important}
+.vr-table td:nth-child(2){text-align:center !important}
+.vr-machine-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px;padding:10px;border:1px solid #dfe6e2;border-radius:10px;background:linear-gradient(135deg,#f8fbfa,#eef6f2);box-shadow:0 1px 4px rgba(20,40,35,.08)}
+.vr-ms-item{display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:7px 10px;border-radius:8px;background:#fff;border:1px solid #e3e9e6;color:#24453b;text-align:center}
+.vr-ms-item.ok{background:#eef9f2;border-color:#cce7d6;color:#1d6245}
+.vr-ms-item.muted{background:#f5f6f6;border-color:#dfe2e2;color:var(--pm-t2,#5d6663)}
+.vr-ms-icon{font-size:20px;line-height:1}
+.vr-ms-item b{display:block;font-size:11px;font-weight:700;margin-bottom:2px}
+.vr-ms-item strong{display:block;font-size:16px;font-weight:800}
+.vr-ms-item small{font-size:10px;font-weight:600}
+@media(max-width:1100px){.vr-machine-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.vr-machine-summary{grid-template-columns:1fr}}
+.vr-machine-summary-card{min-width:0;padding:12px 13px;border:1px solid color-mix(in srgb,var(--vehicle-bg,#6b8f84) 35%,#dfe6e2);border-left:5px solid var(--vehicle-bg,#6b8f84);border-radius:12px;background:linear-gradient(145deg,#fff,#f7faf8);box-shadow:0 3px 10px rgba(20,40,35,.08);display:flex;flex-direction:column;gap:6px;transition:transform .15s,box-shadow .15s}
+.vr-machine-summary-card:hover{transform:translateY(-1px);box-shadow:0 5px 14px rgba(20,40,35,.12)}
+.vr-machine-card-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.vr-machine-card-count{font-size:18px;font-weight:900;color:#173f35;white-space:nowrap}
+.vr-machine-card-count small{font-size:10px;font-weight:700;color:var(--pm-t2,#6c7c76)}
+.vr-machine-card-name{font-size:11.5px;line-height:1.3;color:#173f35}
+.vr-machine-card-mchj{font-size:10px;color:var(--pm-t2,#65756f);line-height:1.25}
+@media print{.vr-machine-summary{break-inside:avoid;page-break-inside:avoid}.vr-machine-summary-card{break-inside:avoid;page-break-inside:avoid;box-shadow:none}}
+.vr-month{text-align:right;font-weight:800;background:#fbf3df;color:#7a5a12;padding:7px 12px;margin:4px 0 16px;border-radius:8px;border:1px solid #f0e1b0}
+.vr-sectitle{font-weight:800;font-size:15.5px;margin:26px 0 8px;padding-top:14px;border-top:2px solid #2b5f52;color:#1c3b33}
+@media print{
+  .vr-report{padding:0 !important}
+  .vr-report, .vr-report *{
+    -webkit-print-color-adjust:exact !important;
+    print-color-adjust:exact !important}
+  .vr-report .vr-daylabel{break-after:avoid;page-break-after:avoid}
+  .vr-report .vr-table{break-inside:auto;page-break-inside:auto}
+  .vr-report .vr-table thead{display:table-header-group}
+  .vr-report .vr-table tr{break-inside:avoid;page-break-inside:avoid}
+  .vr-report .vr-month,.vr-report .vr-grandtotal{break-inside:avoid;page-break-inside:avoid}
+  #__vrPrintTmp .letterhead{break-inside:avoid;page-break-inside:avoid}
+}
+@media print{
+  input[type="file"], .rep-sign input[type="file"], .rep-sign label:has(input[type="file"]){display:none !important}
+  @page{size:A4 landscape;margin:7mm}
+  html,body{background:#fff !important}
+  body{background:#fff}
+  .letterhead,.lh-rule,.toolbar,.tabs,.no-print,.chips,.msg{display:none !important}
+  main{padding:0;max-width:none}
+  .panel{display:none !important}
+  #p-jamlanma{display:block !important}
+  #p-jamlanma #printWrap{display:block !important}
+  .report{border:none;padding:0}
+  table.official{font-size:8.5px}
+  table.official th,table.official td{padding:2px 3px}
+  .rep-title{font-size:13px;margin:8px 0 10px}
+   .rep-sign{display:grid !important;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) !important;justify-content:center !important;align-items:center !important;gap:20px !important;width:82% !important;box-sizing:border-box !important;white-space:nowrap !important;margin:8px auto 0 !important;font-weight:800 !important;font-size:10px !important}
+  .rep-sign span{display:block !important;text-align:center !important;margin:0 !important}
+  .rep-sign span:first-child{text-align:right !important}
+  .rep-sign span:last-child{text-align:left !important}
+  body.print-tahlil #p-jamlanma{display:none !important}
+  body.print-tahlil #p-tahlil{display:block !important}
+  body.print-tahlil #p-tahlil>*{display:none !important}
+  body.print-tahlil #p-tahlil #tahlilPrintCard{display:block !important}
+  body.print-tahlil #p-tahlil #tahlilPrintCard>*{display:none !important}
+  body.print-tahlil #p-tahlil #tahlilPrintCard #tahlilPrintHolder{display:block !important}
+  body.print-tahlil #p-tahlil #tahlilPrintCard #tahlilPrintWrap{display:block !important}
+  #tahlilPrintWrap table.official{font-size:9px}
+  #tahlilPrintWrap table.official th,#tahlilPrintWrap table.official td{padding:2px 4px}
+  body.__printing_visit>*{display:none !important}
+  body.__printing_visit #__vrPrintTmp{display:block !important}
+}
+#printWrap{display:none}
+.panel#p-jamlanma.active #printWrap{display:block}
+#tahlilPrintWrap .report{border:1px solid var(--line,#ddd)}
+
+/* Zamonaviy GPS hisobot sarlavhasi */
+.vr-report-print-actions{display:flex;justify-content:flex-end;gap:8px;flex-wrap:wrap;margin:0 0 10px;padding:8px 0}
+.vr-report-print-actions .btn{min-height:34px;font-weight:800}
+.vr-report-heading{
+  width:100%; box-sizing:border-box; text-align:center;
+  padding:14px 18px 13px; margin:0 0 12px;
+  border:1px solid #dfe9e5; border-radius:14px;
+  background:linear-gradient(180deg,#fbfdfc 0%,#f3f8f5 100%);
+  box-shadow:0 3px 12px rgba(28,59,51,.08)}
+.vr-report-title{
+  width:100%; box-sizing:border-box; text-align:center;
+  font-family:Inter,Segoe UI,Arial,sans-serif; font-size:20px;
+  line-height:1.2; font-weight:800; letter-spacing:.1px; color:#173f35;
+  display:flex; align-items:center; justify-content:center; gap:0; white-space:normal;
+  text-align:center}
+.vr-report-location-inline{
+  width:30px; height:30px;
+  display:inline-flex; align-items:center; justify-content:center;
+  vertical-align:middle; margin-right:7px;
+  border-radius:50%; background:#1c5a4c; color:#fff;
+  font-size:16px; line-height:1;
+  box-shadow:0 2px 6px rgba(28,90,76,.22)}
+.vr-title-dash{color:var(--pm-t1,#78908a);font-weight:600}
+.vr-report-subtitle{
+  margin:5px auto 0; font-family:Inter,Segoe UI,Arial,sans-serif;
+  font-size:11.5px; line-height:1.45; font-weight:500; color:var(--pm-t2,#687873);
+  text-align:center; width:100%; display:block}
+.vr-report-subtitle span{padding:0 5px;color:var(--pm-t1,#9aa9a4)}
+.vr-report-subtitle b{color:#1c5a4c;font-weight:800}
+@media print{
+  .vr-report-heading{border:0;border-radius:0;box-shadow:none;background:#fff;padding:2px 0 8px;margin-bottom:7px}
+  .vr-report-location-inline{width:24px;height:24px;flex-basis:24px;font-size:13px}
+  .vr-report-title{font-size:17px;text-align:center;width:100%;display:flex;align-items:center;justify-content:center}
+  .vr-report-location-inline{width:24px;height:24px;margin-right:6px;font-size:13px}
+  .vr-report-subtitle{font-size:9.5px}
+}
+
+/* ===== GPS hisobot: bir xil davlat raqamiga bir xil rang + qayta kirishni ajratish ===== */
+.vr-table{font-family:Inter,Segoe UI,Arial,sans-serif;border-radius:12px;box-shadow:0 4px 14px rgba(20,40,35,.10);overflow:hidden}
+.vr-table tbody tr{transition:transform .12s ease,filter .12s ease}
+.vr-table tbody tr.vr-vehicle-row td{background:var(--vehicle-bg) !important}
+.vr-table tbody tr.vr-vehicle-row td:first-child{border-left:4px solid var(--vehicle-bg)}
+.vr-table tbody tr.vr-vehicle-row:hover td{filter:brightness(.97)}
+.vr-vehicle-mark{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:1px;border:1px solid rgba(var(--pm-k,0,0,0),.10);box-shadow:0 0 0 2px rgba(var(--pm-w,255,255,255),.65)}
+.vr-visit-count{font-weight:900;font-size:13px}
+.vr-reentry-row td{font-weight:800 !important;color:#7d2525 !important;background:linear-gradient(90deg,#fff0f0,#fff8f8) !important}
+.vr-reentry-row td:first-child{border-left:4px solid #c53b3b !important}
+.vr-reentry-badge{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;padding:4px 8px;border-radius:999px;background:#c53b3b;color:#fff;font-size:10px;line-height:1;font-weight:900;letter-spacing:.35px;box-shadow:0 2px 5px rgba(197,59,59,.20)}
+.vr-month{display:flex !important;align-items:center;justify-content:center;gap:10px;text-align:center !important;margin:10px 0 16px;padding:10px 14px;background:linear-gradient(135deg,#f4faf7,#eef5f2);color:#245548;border:1px solid #d7e6df;border-radius:10px;font-size:12.5px;box-shadow:0 2px 8px rgba(20,40,35,.06)}
+.vr-month-sep{opacity:.35;font-weight:700}
+@media(max-width:700px){.vr-month{flex-wrap:wrap;gap:6px}.vr-month-sep{display:none}.vr-reentry-badge{font-size:9px;padding:4px 6px}}
+/* ===== MAXSUS MASHINA GPS HARAKATI ===== */
+.vr-vehicle-detail{margin-top:14px;border:1px solid #d7e6df;border-radius:14px;background:#fbfdfc;padding:14px;box-shadow:0 3px 12px rgba(28,59,51,.07)}
+.vr-vehicle-detail h3{margin:0 0 8px;color:#173f35;font-size:16px}
+.vrd-kpi{display:grid;grid-template-columns:repeat(4,minmax(120px,1fr));gap:8px;margin:10px 0}
+.vrd-kpi>div{background:#fff;border:1px solid #dfe9e5;border-radius:10px;padding:9px;text-align:center}
+.vrd-kpi b{display:block;font-size:10px;color:var(--pm-t2,#687873)}
+.vrd-kpi strong{display:block;font-size:20px;color:#173f35;margin-top:2px}
+.vrd-day{font-weight:800;color:#1c5a4c;margin:13px 0 6px;padding:6px 10px;background:#eef6f2;border-radius:8px}
+.vrd-table{width:100%;border-collapse:collapse;background:#fff;font-size:12px}
+.vrd-table th,.vrd-table td{border:1px solid #dfe6e2;padding:6px 7px;text-align:center;vertical-align:middle}
+.vrd-table th{background:#2b5f52;color:#fff}
+.vrd-table tr:hover td{background:#f6faf8}
+.vrd-reentry-detail td{background:#fff4f4 !important;color:#8e2f2f;font-weight:700}
+@media(max-width:800px){.vrd-kpi{grid-template-columns:repeat(2,minmax(120px,1fr))}.vrd-table{font-size:11px}}
+.vrd-analytics{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:4px 0 14px}
+.vrd-breakdown{background:#fff;border:1px solid #dfe9e5;border-radius:10px;padding:10px 12px}
+.vrd-breakdown>b{display:block;font-size:12px;color:#1c5a4c;margin-bottom:8px}
+.vrd-chips{display:flex;flex-wrap:wrap;gap:6px}
+.vrd-chip{display:inline-flex;align-items:center;gap:6px;background:#eef6f2;border:1px solid #d5e6de;border-radius:999px;padding:4px 10px;font-size:11.5px;color:#26443c;font-weight:600}
+.vrd-chip b{color:#0b4a3c;font-size:12px;font-weight:900}
+@media print{.vr-vehicle-detail{break-inside:avoid;page-break-inside:avoid;box-shadow:none}}
+
+
+
+
+/* ===== MAXSUS VAQT: SANA + SOAT BIR RAMKADA ===== */
+.vr-special-time-wrap{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  box-sizing:border-box !important;
+  max-width:none !important;
+  min-width:max-content !important;
+  width:max-content !important;
+  flex:0 0 auto !important;
+  padding:3px 7px !important;
+  border:1px solid #d94a4a !important;
+  border-radius:6px !important;
+  background:#fff7f7 !important;
+  color:#c42f2f !important;
+  font-size:11px !important;
+  font-weight:900 !important;
+  line-height:1.05 !important;
+  white-space:nowrap !important;
+  overflow:hidden !important;
+  text-overflow:clip !important;
+  vertical-align:middle !important}
+.vr-special-time{
+  display:inline !important;
+  color:#c42f2f !important;
+  font-weight:900 !important;
+  white-space:nowrap !important}
+.vr-single-table td .vr-special-time-wrap{max-width:100% !important}
+.vr-single-table td:has(.vr-special-time-wrap){overflow:visible !important;white-space:nowrap !important;vertical-align:middle !important;padding-left:4px !important;padding-right:4px !important}
+@media print{
+  .vr-special-time-wrap{
+    padding:2px 5px !important;
+    border-radius:5px !important;
+    font-size:10px !important;
+    max-width:100% !important}
+}
+
+/* ===== QIZIL MAXSUS VAQT RAMKASI — SAQLANADI ===== */
+.vr-special-time-wrap{display:inline-flex !important;align-items:center !important;justify-content:center !important;box-sizing:border-box !important;max-width:none !important;min-width:max-content !important;width:max-content !important;flex:0 0 auto !important;padding:3px 7px !important;border:1px solid #d94a4a !important;border-radius:6px !important;background:#fff7f7 !important;color:#c42f2f !important;font-size:11px !important;font-weight:900 !important;line-height:1.05 !important;white-space:nowrap !important;overflow:visible !important;vertical-align:middle !important}
+.vr-special-time{display:inline !important;color:#c42f2f !important;font-weight:900 !important;white-space:nowrap !important}
+.vr-single-table td:has(.vr-special-time-wrap){overflow:visible !important;white-space:nowrap !important;vertical-align:middle !important;padding-left:4px !important;padding-right:4px !important}
+@media print{.vr-special-time-wrap{padding:2px 5px !important;border-radius:5px !important;font-size:10px !important}}
+
+/* ===== GPS HISOBOT FINAL KO'RINISHI ===== */
+.vr-report-heading{margin-top:30px !important;margin-bottom:16px !important;padding-top:4px !important}
+.vr-report-title{font-size:20px !important}
+.vr-report-subtitle{margin-top:7px !important}
+.vr-list-caption{display:flex;justify-content:space-between;align-items:center;margin:0 0 7px;padding:7px 11px;border:1px solid #dfe8e4;border-radius:9px;background:#f7faf8;color:#1b5145;font-size:12px;font-weight:800}
+.vr-list-caption span{font-weight:700;color:var(--pm-t2,#687772)}
+.vr-single-table{table-layout:fixed !important;width:100% !important;max-width:100% !important}
+/* Ustunlar jami 100%: MChJ va Sana qo'shilganda jadval tashqariga chiqib ketmasin. */
+.vr-single-table:not(:has(th.vr-col-date)) .vr-col-no{width:3% !important}
+.vr-single-table:not(:has(th.vr-col-date)) .vr-col-vehicle{width:26% !important}
+.vr-single-table:not(:has(th.vr-col-date)) .vr-col-mchj{width:15% !important}
+.vr-single-table:not(:has(th.vr-col-date)) th:nth-child(4){width:11% !important}
+.vr-single-table:not(:has(th.vr-col-date)) th:nth-child(5){width:11% !important}
+.vr-single-table:not(:has(th.vr-col-date)) th:nth-child(6){width:7% !important}
+.vr-single-table:not(:has(th.vr-col-date)) th:nth-child(7){width:9% !important}
+.vr-single-table:not(:has(th.vr-col-date)) th:nth-child(8){width:12% !important}
+.vr-single-table:not(:has(th.vr-col-date)) th:nth-child(9){width:6% !important}
+/* Sana ustuni bor holat: 10 ta ustun = 100%. */
+.vr-single-table:has(th.vr-col-date) .vr-col-no{width:3% !important}
+.vr-single-table:has(th.vr-col-date) .vr-col-vehicle{width:23% !important}
+.vr-single-table:has(th.vr-col-date) .vr-col-mchj{width:14% !important}
+.vr-single-table:has(th.vr-col-date) .vr-col-date{width:7% !important}
+.vr-single-table:has(th.vr-col-date) th:nth-child(5){width:10% !important}
+.vr-single-table:has(th.vr-col-date) th:nth-child(6){width:10% !important}
+.vr-single-table:has(th.vr-col-date) th:nth-child(7){width:7% !important}
+.vr-single-table:has(th.vr-col-date) th:nth-child(8){width:9% !important}
+.vr-single-table:has(th.vr-col-date) th:nth-child(9){width:11% !important}
+.vr-single-table:has(th.vr-col-date) th:nth-child(10){width:6% !important}
+.vr-single-table th,.vr-single-table td{box-sizing:border-box;min-width:0}
+.vr-single-table .vr-mchj-cell{font-weight:700;color:#31584e;white-space:normal !important;overflow-wrap:anywhere !important;word-break:break-word !important}
+.vr-single-table th,.vr-single-table td{font-size:11.5px !important}
+.vr-single-table .vr-vehicle-cell{white-space:nowrap !important;overflow:visible !important;text-align:left !important;padding-left:9px !important}
+.vr-single-table .vr-vehicle-text{white-space:nowrap !important;display:inline-block !important;vertical-align:middle !important}
+.vr-single-table .vr-vehicle-mark{flex:none}
+.vr-single-table tbody tr.vr-vehicle-row td{color:#1f3f38 !important}
+.vr-single-table tbody tr.vr-vehicle-row td:nth-child(n+3){color:#28423d !important}
+.vr-reentry-row td{font-weight:400 !important;color:#7d2525 !important}
+.vr-reentry-badge{background:#fff !important;color:#b44949 !important;border:1px solid #e9b5b5 !important;box-shadow:none !important;font-weight:700 !important;padding:3px 7px !important}
+.vr-visit-count{font-weight:500 !important;font-size:12px !important}
+.vr-final-note{margin-top:10px;padding:9px 12px;border:1px solid #d8e3df;border-left:3px solid #2b6b5a;border-radius:9px;background:#f6faf8;color:#314b45;font-size:11.5px;line-height:1.45;display:flex;gap:8px;align-items:flex-start}
+.vr-final-note-icon{font-size:14px;line-height:1.2}
+@media print{
+  .vr-report-heading{margin-top:22px !important}
+  .vr-list-caption{break-after:avoid;page-break-after:avoid}
+  .vr-single-table{break-inside:auto;page-break-inside:auto}
+  .vr-single-table thead{display:table-header-group}
+  .vr-single-table tr{break-inside:avoid;page-break-inside:avoid}
+  .vr-final-note{break-inside:avoid;page-break-inside:avoid}
+}
+
+.stat.s-warn{display:inline-block;padding:3px 8px;border-radius:999px;background:#fff4cc;color:#7a5b00;font-weight:800}.stat.s-ok{display:inline-block;padding:3px 8px;border-radius:999px;background:#e8f7ee;color:#176b3a;font-weight:800}.stat.s-bad{display:inline-block;padding:3px 8px;border-radius:999px;background:#ffe9e7;color:#a52218;font-weight:800}
+
+/* ===== Zamonaviy "raqamli nazorat" ko'rinishi (faqat ekran uchun — chop etish/PDF ko'rinishiga tegmaydi) ===== */
+.plate-chip{display:inline-block;font-family:'Consolas','SFMono-Regular',Menlo,monospace;font-weight:800;letter-spacing:1.5px;background:#0f1f1c;color:var(--pm-hg,#7CFFC4);border:1px solid #1e6e5a;border-radius:6px;padding:3px 9px;font-size:12.5px;box-shadow:0 0 6px rgba(30,110,90,.35) inset;white-space:nowrap}
+.dxsh-badge{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;background:#eef6f2;color:#155445;border:1px solid #bfe0d3;white-space:nowrap}
+.kpi{position:relative;overflow:hidden;transition:transform .15s ease,box-shadow .15s ease}
+.kpi:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(21,84,69,.18)}
+.kpi .v{font-family:'Consolas','SFMono-Regular',Menlo,monospace;text-shadow:0 0 10px rgba(30,110,90,.25);transition:color .2s}
+.kpi.bad .v{text-shadow:0 0 10px rgba(178,58,42,.35)}
+.kpi.warn .v{text-shadow:0 0 10px rgba(176,125,0,.3)}
+.kpi.blue .v{text-shadow:0 0 10px rgba(47,111,174,.3)}
+.tab{transition:color .15s ease,background .15s ease}
+.tab.active{position:relative}
+.tab.active::after{content:'';position:absolute;left:8px;right:8px;bottom:-1px;height:2px;background:linear-gradient(90deg,var(--brand),var(--blue));border-radius:2px;box-shadow:0 0 8px rgba(30,110,90,.5)}
+.chip{transition:transform .12s ease,box-shadow .12s ease}
+.chip.active{box-shadow:0 0 0 2px rgba(30,110,90,.25)}
+.chip:hover{transform:translateY(-1px)}
+.btn{transition:.15s,box-shadow .15s ease}
+.btn:hover{box-shadow:0 3px 10px rgba(var(--pm-k,0,0,0),.18)}
+@media print{.plate-chip{background:transparent !important;color:#000 !important;box-shadow:none !important;border:1px solid #999 !important} .dxsh-badge{background:transparent !important;border:1px solid #999 !important;color:#000 !important}}
+
+/* Chop etish/PDF: yuqoridagi qorong'i qayta ko'rinishlar bekor qilinib, asl OQ hujjat
+   ko'rinishi qaytariladi — foydalanuvchi bosib chiqarayotgan hisobot hech qachon
+   o'zgarmaydi. */
+@media print{
+.vr-report-heading{width:100%  !important; box-sizing:border-box  !important; text-align:center  !important; padding:14px 18px 13px  !important; margin:0 0 12px  !important; border:1px solid #dfe9e5  !important; border-radius:14px  !important; background:linear-gradient(180deg,#fbfdfc 0%,#f3f8f5 100%)  !important; box-shadow:0 3px 12px rgba(28,59,51,.08)  !important}
+.vr-report-title{width:100%  !important; box-sizing:border-box  !important; text-align:center  !important; font-family:Inter,Segoe UI,Arial,sans-serif  !important; font-size:20px  !important; line-height:1.2  !important; font-weight:800  !important; letter-spacing:.1px  !important; color:#173f35  !important; display:flex  !important; align-items:center  !important; justify-content:center  !important; gap:0  !important; white-space:normal  !important; text-align:center  !important}
+.vr-report-subtitle{margin:5px auto 0  !important; font-family:Inter,Segoe UI,Arial,sans-serif  !important; font-size:11.5px  !important; line-height:1.45  !important; font-weight:500  !important; color:var(--pm-t2,#687873)  !important; text-align:center  !important; width:100%  !important; display:block  !important}
+.vr-report-subtitle b{color:#1c5a4c  !important; font-weight:800  !important}
+.vr-list-caption{display:flex  !important; justify-content:space-between  !important; align-items:center  !important; margin:0 0 7px  !important; padding:7px 11px  !important; border:1px solid #dfe8e4  !important; border-radius:9px  !important; background:#f7faf8  !important; color:#1b5145  !important; font-size:12px  !important; font-weight:800  !important}
+.vr-list-caption span{font-weight:700  !important; color:var(--pm-t2,#687772)  !important}
+.vr-table{border-collapse:separate  !important; border-spacing:0  !important; border-radius:10px  !important; overflow:hidden  !important; box-shadow:0 1px 4px rgba(20,40,35,.12)  !important; border:1px solid #dfe6e2  !important}
+.vr-table th{background:linear-gradient(135deg,#2b5f52,#20443a)  !important; color:#fff  !important; font-weight:700  !important; font-size:11.5px  !important; letter-spacing:.3px  !important; text-transform:uppercase  !important; padding:8px 9px  !important; text-align:center  !important; vertical-align:middle  !important; border:none  !important}
+.vr-table td{text-align:center  !important; vertical-align:middle  !important; white-space:normal  !important; line-height:1.25  !important}
+.vr-daylabel{font-weight:800  !important; font-size:13.5px  !important; margin:18px 0 6px  !important; color:#fff  !important; background:linear-gradient(135deg,#2b5f52,#1c3b33)  !important; display:inline-block  !important; padding:5px 14px  !important; border-radius:20px  !important; letter-spacing:.2px  !important}
+.vr-daytotal td{background:#eef4f0 !important; font-weight:800  !important; text-align:right  !important; color:#1c3b33  !important; opacity:1 !important; padding:7px 12px  !important}
+.vr-grandtotal td{background:linear-gradient(135deg,#dcefe6,#eaf5ee) !important; font-weight:800  !important; text-align:right  !important; color:#154536  !important; opacity:1 !important; padding:9px 14px  !important; font-size:13px  !important}
+.vr-month{text-align:right  !important; font-weight:800  !important; background:#fbf3df  !important; color:#7a5a12  !important; padding:7px 12px  !important; margin:4px 0 16px  !important; border-radius:8px  !important; border:1px solid #f0e1b0  !important}
+.vr-sectitle{font-weight:800  !important; font-size:15.5px  !important; margin:26px 0 8px  !important; padding-top:14px  !important; border-top:2px solid #2b5f52  !important; color:#1c3b33  !important}
+.vr-final-note{margin-top:10px  !important; padding:9px 12px  !important; border:1px solid #d8e3df  !important; border-left:3px solid #2b6b5a  !important; border-radius:9px  !important; background:#f6faf8  !important; color:#314b45  !important; font-size:11.5px  !important; line-height:1.45  !important; display:flex  !important; gap:8px  !important; align-items:flex-start  !important}
+.vr-machine-summary{display:grid  !important; grid-template-columns:repeat(3,minmax(0,1fr))  !important; gap:10px  !important; margin-top:12px  !important; padding:10px  !important; border:1px solid #dfe6e2  !important; border-radius:10px  !important; background:linear-gradient(135deg,#f8fbfa,#eef6f2)  !important; box-shadow:0 1px 4px rgba(20,40,35,.08)  !important}
+.vr-ms-item{display:flex  !important; align-items:center  !important; justify-content:center  !important; gap:9px  !important; min-height:48px  !important; padding:7px 10px  !important; border-radius:8px  !important; background:#fff  !important; border:1px solid #e3e9e6  !important; color:#24453b  !important; text-align:center  !important}
+.vr-ms-item.ok{background:#eef9f2  !important; border-color:#cce7d6  !important; color:#1d6245  !important}
+.vr-ms-item.muted{background:#f5f6f6  !important; border-color:#dfe2e2  !important; color:var(--pm-t2,#5d6663)  !important}
+.vr-machine-summary-card{min-width:0  !important; padding:12px 13px  !important; border:1px solid color-mix(in srgb,var(--vehicle-bg,#6b8f84) 35%,#dfe6e2)  !important; border-left:5px solid var(--vehicle-bg,#6b8f84)  !important; border-radius:12px  !important; background:linear-gradient(145deg,#fff,#f7faf8)  !important; box-shadow:0 3px 10px rgba(20,40,35,.08)  !important; display:flex  !important; flex-direction:column  !important; gap:6px  !important; transition:transform .15s,box-shadow .15s  !important}
+.vr-machine-card-count{font-size:18px  !important; font-weight:900  !important; color:#173f35  !important; white-space:nowrap  !important}
+.vr-machine-card-name{font-size:11.5px  !important; line-height:1.3  !important; color:#173f35  !important}
+.vr-machine-card-mchj{font-size:10px  !important; color:var(--pm-t2,#65756f)  !important; line-height:1.25  !important}
+.vr-vehicle-detail{margin-top:14px  !important; border:1px solid #d7e6df  !important; border-radius:14px  !important; background:#fbfdfc  !important; padding:14px  !important; box-shadow:0 3px 12px rgba(28,59,51,.07)  !important}
+.vr-vehicle-detail h3{margin:0 0 8px  !important; color:#173f35  !important; font-size:16px  !important}
+.vrd-kpi>div{background:#fff  !important; border:1px solid #dfe9e5  !important; border-radius:10px  !important; padding:9px  !important; text-align:center  !important}
+.vrd-kpi b{display:block  !important; font-size:10px  !important; color:var(--pm-t2,#687873)  !important}
+.vrd-kpi strong{display:block  !important; font-size:20px  !important; color:#173f35  !important; margin-top:2px  !important}
+.vrd-day{font-weight:800  !important; color:#1c5a4c  !important; margin:13px 0 6px  !important; padding:6px 10px  !important; background:#eef6f2  !important; border-radius:8px  !important}
+.vrd-table{width:100%  !important; border-collapse:collapse  !important; background:#fff  !important; font-size:12px  !important}
+.vrd-table th{background:#2b5f52  !important; color:#fff  !important}
+.vrd-breakdown{background:#fff  !important; border:1px solid #dfe9e5  !important; border-radius:10px  !important; padding:10px 12px  !important}
+.vrd-breakdown>b{display:block  !important; font-size:12px  !important; color:#1c5a4c  !important; margin-bottom:8px  !important}
+.vrd-chip{display:inline-flex  !important; align-items:center  !important; gap:6px  !important; background:#eef6f2  !important; border:1px solid #d5e6de  !important; border-radius:999px  !important; padding:4px 10px  !important; font-size:11.5px  !important; color:#26443c  !important; font-weight:600  !important}
+.vrd-chip b{color:#0b4a3c  !important; font-size:12px  !important; font-weight:900  !important}
+.report{background:#fff  !important; border:1px solid var(--line)  !important; padding:26px 30px  !important; font-family:var(--serif)  !important; color:#000  !important}
+.rep-head{display:flex  !important; align-items:center  !important; gap:14px  !important; border-bottom:3px double var(--pm-s0,#000)  !important; padding-bottom:10px  !important; margin-bottom:12px  !important}
+.rep-org{font-weight:bold  !important; font-size:13px  !important; text-transform:uppercase  !important; line-height:1.3  !important}
+.rep-title{text-align:center  !important; font-weight:bold  !important; font-size:15.5px  !important; margin:12px 0 14px  !important; line-height:1.45  !important}
+table.official{width:100%  !important; border-collapse:collapse  !important; font-size:12.5px  !important}
+table.official th,table.official td{border:1px solid var(--pm-s0,#000)  !important; padding:4px 6px  !important; text-align:center  !important; vertical-align:middle  !important}
+table.official th{font-weight:bold  !important}
+table.official tr.total td{font-weight:bold  !important; background:#f3efdc  !important}
+.rep-sign,.svod-sign{display:grid  !important; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)  !important; align-items:center  !important; gap:20px  !important; width:82%  !important; box-sizing:border-box  !important; margin:22px auto 0  !important; font-weight:800  !important; font-size:14px  !important; text-align:center  !important; white-space:nowrap  !important}
+.stopped{font-style:italic  !important; color:#333  !important}
+}
+
+

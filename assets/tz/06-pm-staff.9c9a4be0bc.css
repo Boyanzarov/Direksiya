@@ -1,0 +1,64 @@
+
+@media screen{
+.gps-tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 10px}
+.gps-tools input{flex:1 1 260px;min-width:0;padding:11px 14px}
+#gpsCards{display:none}
+.gcard{border:1px solid var(--pm-bord,rgba(150,185,255,.18));background:var(--pm-surface,rgba(255,255,255,.04));border-radius:18px;padding:12px 14px;box-shadow:var(--pm-shadow,none)}
+.gcard.gc-m{border-color:rgba(241,178,74,.6)}
+.gc-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.gc-plate{font-size:19px;font-weight:800;letter-spacing:.02em;color:var(--pm-t0,#eaf1ff)}
+.gc-time{font-size:13px;font-weight:700;color:var(--pm-t1,#b3c3e2);white-space:nowrap}
+.gc-dx{margin:4px 0 6px;font-size:13.5px;color:var(--pm-t1,#b3c3e2)}
+.gc-ft{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12.5px;color:var(--pm-t2,#8294b8)}
+.gc-ft .gc-d{font-weight:700;color:var(--pm-t0,#eaf1ff);margin-right:auto}
+.gc-more{text-align:center;padding:10px;color:var(--pm-t1,#b3c3e2)}
+body.role-staff .gc-del,body.role-staff .gc-more .btn.danger{display:none!important}
+/* ---- XODIM: faqat GPS ko'rish ---- */
+body.role-staff nav.tabs .tab:not([data-t="gps"]):not([data-t="tashrif"]):not([data-t="texnika"]){display:none!important}
+body.role-staff #p-gps>.card:first-child,body.role-staff #geoUnmapCard,body.role-staff #clearGpsDistrictBtn,body.role-staff #clearGpsDistrictBtn+span,body.role-staff #gpsDistMsg,body.role-staff #gpsDayNotice{display:none!important}
+body.role-staff .toolbar .btn:not(.sm),body.role-staff #undoBtn,body.role-staff #mTbToggle,body.role-staff #pmRecBtn,body.role-staff #pmRecCard,body.role-staff #pmGapBar,body.role-staff #sbSave,body.role-staff #fbNow,body.role-staff #gpsTbl th:last-child,body.role-staff #gpsTbl td:last-child,body.role-staff #topStats{display:none!important}
+body.role-staff #mBot [data-b]:not([data-b="home"]):not([data-b="texnika"]){display:none!important}
+body.role-staff .mh-tile:not([data-go="gps"]):not([data-go="tashrif"]):not([data-go="texnika"]):not(#mOut){display:none!important}
+}
+@media (max-width:800px){
+ #gpsTbl{display:none!important}
+ #gpsCards{display:grid;gap:10px;margin:8px 0 14px}
+ .gps-tools{position:sticky;top:0;z-index:5;padding:8px 0;background:var(--pm-s0,transparent)}
+ body.role-staff .toolbar{margin-bottom:6px}
+}
+@media screen{.gps-kpi{display:none}}
+@media (max-width:800px){
+ .gps-kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:6px 0 10px}
+ .gps-kpi .gk{border:1px solid var(--pm-bord,rgba(150,185,255,.18));background:var(--pm-surface,rgba(255,255,255,.04));border-radius:16px;padding:10px 8px;text-align:center}
+ .gps-kpi .gk b{display:block;font-size:24px;font-weight:800;color:var(--pm-t0,#eaf1ff);line-height:1.1}
+ .gps-kpi .gk span{font-size:11.5px;color:var(--pm-t2,#8294b8);font-weight:700}
+ .gps-kpi .gk-ok{border-color:rgba(25,211,193,.6)}.gps-kpi .gk-w{border-color:rgba(241,178,74,.55)}
+ .gps-kpi .gk-sc{grid-column:1/-1;text-align:center;font-size:12px;color:var(--pm-t1,#b3c3e2);font-weight:700}
+ #p-gps #gpsTitle{display:none}
+ #p-gps #gpsChips .hint,#p-gps #gpsDayNotice,#p-gps h3 .hint{display:none!important}
+ #p-gps #gpsChips{display:flex!important;flex-wrap:nowrap!important;gap:6px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding-bottom:8px;scrollbar-width:none}
+ #p-gps #gpsChips::-webkit-scrollbar{display:none}
+ #p-gps #gpsChips>*{flex:0 0 auto!important}
+ #p-gps #gpsChips>.row{display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:6px;margin:0!important;white-space:nowrap}
+ #p-gps #gpsChips .chip{font-size:12.5px;padding:6px 10px}
+ body.role-staff .toolbar{display:flex!important;flex-wrap:nowrap!important;align-items:center;gap:6px!important;padding:8px!important}
+ body.role-staff .toolbar>label,body.role-staff .toolbar>#dayList,body.role-staff .toolbar>#dayMode,body.role-staff .toolbar>#autoHint,body.role-staff .toolbar>.spacer{display:none!important}
+ body.role-staff .toolbar .btn.sm{flex:0 0 auto!important;width:auto!important;min-width:44px;padding:11px 12px!important;font-size:14px}
+ body.role-staff .toolbar #curDate{flex:1 1 auto!important;min-width:0;width:auto!important}
+ body.role-staff #gpsMonthBox{display:none!important}
+ body.role-staff #pmThemeFab{bottom:calc(16px + env(safe-area-inset-bottom))!important}
+}
+
+/* ---- XODIM v2: faqat ko'rish (GPS, Tashriflar, Texnikalar); tahrir, yuklash, Excel yo'q; faqat PDF ---- */
+body.role-staff .pm-owner-only,body.role-staff #p-tashrif input[type=file],body.role-staff #p-tashrif label:has(input[type=file]),body.role-staff #vrPaste,body.role-staff #p-tashrif .row:has(#vrPaste),body.role-staff #p-tashrif [onclick*="visitLoadPaste"],body.role-staff #p-tashrif [onclick*="visitDeleteFiltered"],body.role-staff #p-tashrif [onclick*="visitDeleteDate"],body.role-staff #p-tashrif .row:has(#vrDeleteDate),body.role-staff #vrDeleteDate,body.role-staff [onclick*="visitExportExcel"],body.role-staff #p-tashrif [onclick*="Solishtirish"],body.role-staff #p-tashrif button[onclick*="data-t=solishtirish"]{display:none!important}
+body.role-staff #vrGap{pointer-events:none;opacity:.55}
+body.role-staff,body.role-staff *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important}
+body.role-staff input,body.role-staff textarea{-webkit-user-select:text!important;user-select:text!important}
+body.role-staff.pg-blur #app,body.role-staff.pg-blur main,body.role-staff.pg-blur nav.tabs,body.role-staff.pg-blur .toolbar,body.role-staff.pg-blur .letterhead{filter:blur(22px)!important}
+body.role-staff.pg-blur::after{content:"🔒 Ekran yashirildi — oynaga qayting";position:fixed;inset:0;z-index:2147483600;display:grid;place-items:center;background:rgba(0,0,0,.55);color:#fff;font:700 20px system-ui,sans-serif;text-align:center;padding:20px}
+@media print{
+ body.role-staff>*:not(#__vrDirectPrint){display:none!important}
+ body.role-staff::before{content:"Chop etish faqat dasturdagi «PDF» tugmalari orqali mumkin";display:block;font:700 18px sans-serif;padding:30px;color:#000}
+}
+#pgWm{position:fixed;inset:0;z-index:2147483000;pointer-events:none}
+body.role-staff #mHome .ts-strip,body.role-staff #mHome #mAlert,body.role-staff #topStats{display:none!important}

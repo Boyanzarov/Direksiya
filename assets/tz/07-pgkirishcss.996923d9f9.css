@@ -1,0 +1,42 @@
+
+html.pgk body #lockOverlay,html.pgk body #lockOverlay .lp{background:#f1f4fa!important}
+html.pgk body #lockOverlay .lp>*:not(.lp-pin){display:none!important}
+html.pgk body .lp-pin{display:flex!important;background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;align-items:center!important;justify-content:center!important;padding:16px;overflow:auto}
+html.pgk body .lp-pin-card{width:min(980px,96vw)!important;padding:0!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-radius:18px!important;box-shadow:0 20px 60px rgba(16,36,77,.16)!important;text-align:left!important;animation:none!important;align-content:start}
+html.pgk body .lp-pin-card::before{display:none!important}
+html.pgk body .lp-pin-card>*:not(.kr-side){grid-column:1;padding-left:38px!important;padding-right:38px!important;margin-left:0!important;margin-right:0!important}
+html.pgk body .lp-pin-card .kr-side{grid-column:2;grid-row:1/span 12;background:#0a1733 url(/icons/login_side.png) center/cover no-repeat;min-height:560px;border-radius:0 18px 18px 0}
+html.pgk body .lp-pin-card .kr-brand{display:flex;align-items:center;gap:12px;padding-top:34px!important;padding-bottom:10px!important;font:800 24px/1.1 system-ui,"Segoe UI",sans-serif;color:#0a1733}
+html.pgk body .lp-pin-card .kr-brand img{width:54px;height:54px;border-radius:14px}
+html.pgk body .lp-pin-card .kr-brand small{display:block;font:600 11px system-ui,sans-serif;color:#6b7794;letter-spacing:.4px;margin-top:3px}
+html.pgk body .lp-pin-card .kr-hi{font:600 14px system-ui,sans-serif;color:#2c3a5c;padding-top:14px!important;padding-bottom:0!important}
+html.pgk body .lp-pin-card h3{text-align:left!important;font-size:26px!important;color:#0a1733!important;margin:4px 0 4px!important}
+html.pgk body .lp-pin-card p{text-align:left!important;margin-bottom:14px!important}
+html.pgk body .lp-pin-card .lp-in,html.pgk body .lp-pin-card #plBox input{height:52px!important;border-radius:10px!important;background-color:#fff!important;border:1px solid #d6dde9!important}
+html.pgk body .lp-pin-card .lp-enter,html.pgk body .lp-pin-card .pl-btn{height:50px!important;border-radius:8px!important;background:#0a5bff!important;box-shadow:none!important;letter-spacing:.02em!important;font-size:15px!important}
+html.pgk body #plWrap .pl-or{display:none!important}
+html.pgk body #plWrap .pl-open{display:block;width:100%;height:50px;border-radius:8px!important;border:0!important;background:#0d0a3f!important;color:#fff!important;font:700 15px system-ui,sans-serif;cursor:pointer;margin-top:4px}
+html.pgk body .lp-pin-card .lp-pin-cancel{display:block;margin:10px auto 18px!important;text-transform:none;letter-spacing:0;font-weight:700!important;color:#2b6cff!important}
+html.pgk body .lp-pin-card .lp-ico{display:none!important}
+html.pgk body .lp-pin-card #lgChoose .lg-opt{border-radius:10px!important;min-height:64px}
+html.pgk body .lp-pin-card form{padding-bottom:4px}
+@media(max-width:780px){html.pgk body .lp-pin-card{grid-template-columns:1fr}html.pgk body .lp-pin-card>*:not(.kr-side){grid-column:1}html.pgk body .lp-pin-card .kr-side{grid-column:1;grid-row:auto;min-height:300px;border-radius:0 0 18px 18px;background-position:center 20%;background-size:cover;order:99}}
+
+html.pgk body .lp-pin-card{background:#fff!important;color:#0a1733!important}
+html.pgk body .lp-pin-card h3{color:#0a1733!important}
+html.pgk body .lp-pin-card p,html.pgk body .lp-pin-card .pl-lbl,html.pgk body .lp-pin-card .lp-rem{color:#4b5878!important}
+html.pgk body .lp-pin-card .kr-hi{color:#2c3a5c!important}
+html.pgk body #lgChoose .lg-opt{background:#fff!important;border:1.5px solid #d6dde9!important}
+html.pgk body #lgChoose .lg-tx b{color:#0a1733!important}html.pgk body #lgChoose .lg-tx small{color:#6b7794!important}
+html.pgk body .lp-pin-card .lp-in,html.pgk body .lp-pin-card #plBox input{color:#0a1733!important;background-color:#fff!important}
+html.pgk body .lp-pin-card .lg-back{color:#2b6cff!important}
+html.pgk body .lp-pin-card .kr-brand{align-items:center;gap:14px}
+html.pgk body .lp-pin-card .kr-brand img{width:72px;height:72px;border-radius:16px;flex:none}
+html.pgk body .lp-pin-card .kr-brand .ko{display:flex;flex-direction:column;gap:3px;min-width:0}
+html.pgk body .lp-pin-card .kr-brand .ko b{font:800 15px/1.2 Georgia,"Times New Roman",serif;color:#0a1733}
+html.pgk body .lp-pin-card .kr-brand .ko i{font:800 14px Georgia,serif;font-style:normal;color:#b8921f;letter-spacing:.6px}
+html.pgk body .lp-pin-card .kr-brand .ko span{font:700 11px system-ui,sans-serif;color:#44506f;letter-spacing:.3px}
+html.pgk body .lp-pin-card .kr-brand{flex-direction:column;text-align:center;gap:10px}html.pgk body .lp-pin-card .kr-brand .ko{align-items:center;text-align:center}html.pgk body .lp-pin-card .kr-brand .ko b{font-size:17px}html.pgk body .lp-pin-card .kr-brand img{width:84px;height:84px}
+@media(max-width:780px){html.pgk body .lp-pin-card .kr-side{display:none!important}html.pgk body .lp-pin-card{border-radius:18px!important}}
+.pg-sitelink{position:absolute;right:14px;top:12px;z-index:5;background:#eaf0ff;color:#1f4fd1;font:700 12.5px system-ui,sans-serif;padding:7px 12px;border-radius:999px;text-decoration:none;border:1px solid #c9d8ff}
+.letterhead{position:relative}

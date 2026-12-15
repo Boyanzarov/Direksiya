@@ -1,0 +1,56 @@
+
+@media screen and (max-width:800px){
+  /* ===== 1) Tepa panel: ixcham (◀ sana ▶ Bugun / kun ro'yxati + Amallar), fayl tugmalari «Amallar» ichida ===== */
+  .toolbar .btn{display:none!important}
+  .toolbar #mTbToggle,.toolbar .btn:nth-of-type(-n+3){display:inline-flex!important}
+  .toolbar.tb-open .btn{display:inline-flex!important}
+  .toolbar{display:flex!important;flex-wrap:wrap;align-items:center;gap:6px!important}
+  .toolbar > label,.toolbar #dayMode,.toolbar #autoHint,.toolbar .spacer{display:none!important}
+  .toolbar > .btn.sm{min-width:44px;justify-content:center;padding-left:10px;padding-right:10px}
+  .toolbar #curDate{flex:1 1 118px;min-width:0}
+  .toolbar #dayList{flex:1 1 150px;min-width:0;font-size:13px;height:40px}
+  .toolbar #mTbToggle{flex:0 0 auto}
+  .toolbar > .btn.sm{flex:0 0 auto!important}
+  .toolbar #mTbToggle{flex:0 0 auto!important}
+  .toolbar.tb-open .btn:not(.sm):not(#mTbToggle){flex:1 1 44%!important;justify-content:center}
+  .gscope{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+  .gscope .chip,.gscope button{padding:6px 10px!important;font-size:12.5px!important}
+  /* ===== 2) Tuman/hisob «chip» lari bitta qatorda yon tomonga suriladi (7 qator o'rniga) ===== */
+  .chips{gap:6px!important}
+  .chips .chip{padding:7px 12px;font-size:13px}
+  .pm-chips-hidden > .chip{display:none!important}
+  .pm-pick-wrap{margin:6px 0}
+  .pm-pick{width:100%;display:flex;align-items:center;gap:8px;padding:10px 14px;min-height:48px;border-radius:14px;border:1px solid rgba(120,170,255,.4);background:rgba(120,170,255,.08);color:inherit;font:inherit;font-weight:700;font-size:14.5px;text-align:left;cursor:pointer}
+  .pm-pick-l{opacity:.75;font-weight:600;white-space:nowrap}
+  .pm-pick-v{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .pm-pick-c{opacity:.7}
+  #pmSheet{position:fixed;inset:0;z-index:2147483000}
+  #pmSheet .pm-sh-bg{position:absolute;inset:0;background:rgba(0,0,0,.6)}
+  #pmSheet .pm-sh{position:absolute;left:0;right:0;bottom:0;max-height:84vh;overflow:auto;border-radius:22px 22px 0 0;border-top:1px solid rgba(120,170,255,.4);padding:14px 14px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px rgba(0,0,0,.45);animation:pmUp .2s ease-out}
+  @keyframes pmUp{from{transform:translateY(40px);opacity:.4}to{transform:none;opacity:1}}
+  #pmSheet .pm-sh-h{display:flex;align-items:center;justify-content:space-between;margin:0 0 10px;font-size:16px}
+  #pmSheet .pm-sh-x{min-width:44px;min-height:40px;border-radius:12px;border:1px solid rgba(120,170,255,.4);background:transparent;color:inherit;font-size:16px}
+  #pmSheet .pm-sh-g{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  #pmSheet .pm-sh-i{min-height:52px;text-align:left;padding:8px 12px;border-radius:14px;border:1px solid rgba(120,170,255,.35);background:rgba(120,170,255,.08);color:inherit;font:inherit;font-weight:700;font-size:14px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;cursor:pointer}
+  #pmSheet .pm-sh-i.on{background:linear-gradient(90deg,#19d3c1,#4d8dff);color:#04122a;border-color:transparent}
+  #pmSheet .pm-sh-i .pm-nm{flex:1 1 100%;line-height:1.2}
+  #pmSheet .pm-sh-i .pm-rw{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  #pmSheet .pm-sh-i .pm-ct{font-size:20px;line-height:1}
+  #pmSheet .pm-sh-i .pm-lb{font-size:11.5px;opacity:.75;font-weight:600}
+  #pmSheet .pm-sh-i .pm-sb{font-size:11px;opacity:.6;font-weight:600}
+  .toolbar #dayList{font-size:13.5px;padding-left:10px;padding-right:24px}
+  #gpsTools{display:flex!important;flex-wrap:nowrap!important;gap:8px;align-items:center}
+  #gpsTools input{min-width:0;flex:1 1 0}
+  #gpsTools .btn{flex:0 0 auto}
+  /* ===== 3) GPS bo'limi: avval ma'lumot (KPI → chip → qidiruv → QATORLAR), asboblar eng pastda ===== */
+  #p-gps.active{display:flex;flex-direction:column}
+  #p-gps > .card:nth-child(3){order:1;display:flex;flex-direction:column}
+  #p-gps > #geoUnmapCard{order:2}
+  #p-gps > #pmGpsTools{order:98;margin:10px 8px 24px}
+  #p-gps > .card:nth-child(1){order:90;display:none}
+  #p-gps.pm-tools > .card:nth-child(1){display:block}
+  #p-gps > .card:nth-child(3) > *{order:8}
+  #p-gps > .card:nth-child(3) > .pm-pick-wrap{order:2}
+  #p-gps #gpsKpi{order:1}#p-gps #gpsChips{order:2}#p-gps #gpsTools{order:3}#p-gps #gpsCards{order:4}#p-gps #gpsDxsh{order:5}#p-gps #gpsMonthBox{order:6}#p-gps #gpsDayNotice{order:0}
+  #p-gps #gpsTitle{display:none}
+}

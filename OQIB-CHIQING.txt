@@ -1,3 +1,23 @@
+8.2-versiya (16.12.2026)
+- Sayt yana Netlify'da: manzil hamma joyda https://direksiya.netlify.app.
+- Telefonda pastki menyu (bosh sahifada va tizimda) pastdan biroz yuqoriga surildi, Netlify belgisi
+  endi hech bir tugmani yopmaydi. Belgi yashirilmaydi.
+- _headers Netlify va Cloudflare'da bir xil ishlaydigan qilib soddalashtirildi.
+
+8-versiya (16.12.2026)
+- DXSH tekshiruvi: faqat GPS'da chiqqan mashinani endi o'chirish mumkin:
+  «🗑 GPSni o'chirish» (bitta sana), «🗑 Davrdagi barcha GPSni o'chirish» va
+  «🚫 Bu tumanga tegishli emas» (keyin kelgan GPS ham shu tumanga qo'shilmaydi; pastdagi ro'yxatdan
+  «↩ Belgini olib tashlash» bilan qaytariladi). Har biri tasdiq so'raydi, Ctrl+Z bilan qaytadi.
+- Qizil endi faqat haqiqiy xato: DXSH aniqlanmagan yoki boshqa tumanniki va daftar/GPS bir tomonda yo'q.
+  Bir necha tumanda ishlaydigan DXSH kulrang «Bir necha tumanda ishlaydi · asosiy: …» bo'lib ko'rinadi.
+  «1 ta mashina» ogohlantirishi olib tashlandi.
+- Tezlik: tashrif, tahlil, oylik svod hisobi va Excel tezlashdi; oylik svodda DXSH tanlash darhol ochiladi.
+- tizim.html bo'lindi: 2,48 MB o'rniga 0,48 MB + assets/tz/ ichida 47 ta fayl. Bu fayllar brauzerda
+  saqlanib qoladi, keyingi yangilanishda faqat o'zgargani qayta yuklanadi. Hamma narsa avvalgidek ishlaydi.
+  «Saqlash (dastur+ma'lumot)» fayli avvalgidek bitta to'liq fayl bo'lib chiqadi.
+- Yuklash: butun papkani (assets/ bilan) GitHub'ga yuklang; icons/ papkangiz joyida qolsin.
+
 7.4-versiya (16.12.2026)
 - Tuzatildi: chop etishdagi «DXSH kesimida» va «Solishtirish» varaqlari DXSHni endi kunlik daftar
   QATORIDA tanlangan DXSHdan oladi (daftar ekranidagi bilan bir xil). Avval faqat texnikalar
@@ -46,7 +66,7 @@ O'zgargan fayllar: tizim.html, version.json (qolganlari 5-versiya bilan bir xil)
 - Telegram xabari o'zgartirilmadi.
 
 6-versiyadagi o'zgarishlar:
-Netlify'ga butun papkani tashlang; icons/ papkangizni joyida qoldiring.
+Netlify'ga (GitHub orqali) butun papkani yuklang; icons/ papkangizni joyida qoldiring.
 
 Tezlik (katta baza sinovida: 395 kun, kuniga 540 GPS, 1100 mashina; sekin kompyuter sharoitida):
 - Kunlik daftarga mashina qo'shish: 0.8–1.1 s -> 0.17–0.2 s

@@ -1,0 +1,186 @@
+
+/* ==========================================================================
+   YAGONA DIZAYN TIZIMI — logotip (indigo / ko'k qalqon + yashil markaz) ranglari asosida.
+   Faqat EKRAN uchun: chop etish / PDF ko'rinishi alohida @media print qoidalari bilan qoladi.
+   ========================================================================== */
+@media screen{
+:root{
+  --ink:#1c2340; --ink2:#55607a; --paper:#f2f5f9; --card:#ffffff; --line:#d5dce8;
+  --brand:#2f3190; --brand-dk:#23276f; --blue:#1f78ad; --blue-dk:#175f8a;
+  --green:#3f8f1f; --green-dk:#2f6f16; --lime:#a7d94a; --gold:#b7791f;
+  --amber:#c77c0a; --amber-dk:#9f6208; --teal:#0e7490; --teal-dk:#0b5b72; --emerald:#0b7a55; --emerald-dk:#085e42;
+  --ok:#2f7d1a; --okbg:#e8f3e2; --warn:#a86a00; --warnbg:#fdf1d8; --bad:#b83a30; --badbg:#fbe8e5;
+  --focus:#1f78ad}
+body{background:var(--paper);color:var(--ink);font-family:-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;font-size:14.5px;line-height:1.4}
+
+/* ---- Sarlavha (letterhead) ---- */
+.letterhead{background:#23276f;color:#fff;padding:12px 22px;display:flex;align-items:center;gap:16px;border:0;box-shadow:none}
+.letterhead img{width:auto;height:62px;max-width:52px;object-fit:contain;border:0;border-radius:0;box-shadow:none;background:transparent;flex:none}
+.lh-text{flex:1;min-width:0}
+.lh-org{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:clamp(13px,1.5vw,16.5px);letter-spacing:.3px;line-height:1.3;text-transform:uppercase;color:var(--pm-fg,#fff);text-shadow:none;overflow-wrap:anywhere}
+.lh-sub{font-size:12px;color:var(--pm-t0,#cfd6f3);margin-top:3px;letter-spacing:.5px}
+.lh-rule{height:5px;background:linear-gradient(90deg,#2f3190 0 34%,#1f78ad 34% 68%,#3f8f1f 68% 100%)}
+
+/* ---- Asboblar paneli ---- */
+.toolbar{background:#fff;border-bottom:1px solid var(--line);box-shadow:0 1px 4px rgba(28,35,64,.06);backdrop-filter:none;padding:9px 18px;gap:8px}
+.toolbar label{color:var(--ink2)}
+#autoHint{max-width:520px;line-height:1.25}
+
+/* ---- Maydonlar ---- */
+input[type=date],select,input[type=text],input[type=number],input[type=time],textarea{background:#fff;color:var(--ink);border:1.5px solid #c5cedd;border-radius:8px;font-family:inherit;font-size:14px;padding:7px 10px;min-height:36px}
+textarea{font-family:ui-monospace,Consolas,monospace;font-size:13px}
+input:hover,select:hover,textarea:hover{border-color:#98a6c0}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--focus);box-shadow:0 0 0 3px rgba(31,120,173,.18)}
+#quickEntryCard #qPlate{font-family:ui-monospace,Consolas,'Courier New',monospace;font-size:17px;font-weight:800;letter-spacing:1px;text-transform:uppercase;border-color:var(--brand);min-height:42px}
+#quickEntryCard #qPlate:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,49,144,.18)}
+
+/* ---- TUGMALAR: har bir vazifa o'z rangida ---- */
+.btn{border:1.5px solid transparent;border-radius:8px;padding:8px 14px;min-height:36px;font-family:inherit;font-size:13.5px;font-weight:700;letter-spacing:.1px;display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;color:#fff;background:var(--brand);box-shadow:0 1px 2px rgba(28,35,64,.18);transition:background-color .12s,border-color .12s,box-shadow .12s,transform .06s;position:static;overflow:visible;filter:none;text-shadow:none}
+.btn::before{display:none !important;content:none !important}
+.btn:hover{background:var(--brand-dk);transform:none;filter:none;box-shadow:0 2px 6px rgba(28,35,64,.25)}
+.btn:active{transform:translateY(1px);box-shadow:none}
+.btn:focus-visible,.chip:focus-visible,.tab:focus-visible,.bigbtn:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.btn:disabled,.btn[disabled]{opacity:.5;cursor:not-allowed;box-shadow:none;transform:none}
+.btn.sm{padding:4px 10px;min-height:28px;font-size:12.5px;border-radius:7px}
+/* Bekor qilish / yopish / neytral */
+.btn.ghost{background:#fff;color:#33405f;border-color:#c5cedd;box-shadow:none}
+.btn.ghost:hover{background:#eef2f8;border-color:#98a6c0;color:var(--brand-dk);box-shadow:none}
+/* Hisobot / chop etish — rasmiy ko'k */
+.btn.gold,.btn[onclick*="print" i],.btn[onclick*="pdf" i]{background:var(--blue);color:#fff;border-color:transparent}
+.btn.gold:hover,.btn[onclick*="print" i]:hover,.btn[onclick*="pdf" i]:hover{background:var(--blue-dk)}
+/* Eksport / yuklab olish — oq fon, zangori kontur */
+.btn.blue,.btn[onclick*="export" i],.btn[onclick*="xlsx" i],.btn[onclick*="download" i]{background:#fff;color:var(--teal);border-color:var(--teal);box-shadow:none}
+.btn.blue:hover,.btn[onclick*="export" i]:hover,.btn[onclick*="xlsx" i]:hover,.btn[onclick*="download" i]:hover{background:var(--teal);color:#fff;box-shadow:none}
+/* Saqlash — zumrad yashil */
+.btn[onclick*="save" i]:not(.ghost){background:var(--emerald);color:#fff;border-color:transparent}
+.btn[onclick*="save" i]:not(.ghost):hover{background:var(--emerald-dk)}
+/* Qo'shish — tabiiy yashil */
+.btn[onclick*="add" i]:not(.ghost):not(.danger),.btn[onclick*="quickAdd" i],.btn[onclick*="paste" i]{background:var(--green);color:#fff;border-color:transparent}
+.btn[onclick*="add" i]:not(.ghost):not(.danger):hover,.btn[onclick*="quickAdd" i]:hover,.btn[onclick*="paste" i]:hover{background:var(--green-dk)}
+/* Tahrirlash — amber */
+.btn[onclick*="edit" i]:not(.ghost):not(.danger){background:var(--amber);color:#fff;border-color:transparent}
+.btn[onclick*="edit" i]:not(.ghost):not(.danger):hover{background:var(--amber-dk)}
+/* O'chirish — aniq, lekin yumshoq qizil */
+.btn.danger,.btn[onclick*="del" i],.btn[onclick*="clear" i],.btn[onclick*="reset" i]{background:var(--bad);color:#fff;border-color:transparent}
+.btn.danger:hover,.btn[onclick*="del" i]:hover,.btn[onclick*="clear" i]:hover,.btn[onclick*="reset" i]:hover{background:#96291f}
+.btn.confirm-pending{background:#96291f;animation:none;outline:3px solid rgba(184,58,48,.35)}
+.bigbtn{background:var(--brand);color:#fff;border:0;border-radius:12px;box-shadow:0 2px 6px rgba(28,35,64,.2);transition:background-color .12s}
+.bigbtn:hover{background:var(--brand-dk);transform:none;box-shadow:0 3px 10px rgba(28,35,64,.28)}
+
+/* ---- Tablar va chiplar ---- */
+.tabs{background:#fff;border-bottom:1px solid var(--line);padding:8px 18px 0;gap:2px;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin}
+.tab{padding:10px 15px;border-radius:8px 8px 0 0;color:var(--ink2);font-weight:600;font-size:14px;white-space:nowrap;border:1px solid transparent;border-bottom:3px solid transparent;text-shadow:none;transition:color .12s,background-color .12s}
+.tab:hover{color:var(--brand);background:#f0f3fa;text-shadow:none}
+.tab.active{background:var(--paper);color:var(--brand-dk);border-color:var(--line);border-bottom-color:var(--brand);font-weight:800}
+.tab.active::after{display:none}
+.chip{background:#fff;color:#33405f;border:1.5px solid #c5cedd;border-radius:999px;padding:6px 14px;font-weight:600;font-size:13px;transform:none;box-shadow:none;transition:background-color .12s,border-color .12s}
+.chip:hover{border-color:var(--brand);background:#f0f3fa;transform:none;box-shadow:none}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:none}
+.chip .cnt{background:rgba(28,35,64,.1)}
+
+/* ---- Kartalar va ko'rsatkichlar ---- */
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 1px 3px rgba(28,35,64,.06)}
+.card h3{color:var(--brand-dk)}
+.kpi{background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);border-radius:10px;animation:none;transition:none;transform:none}
+.kpi:hover{transform:none;box-shadow:0 2px 8px rgba(28,35,64,.12)}
+.kpi .v{font-family:inherit;color:var(--brand-dk);text-shadow:none}
+.kpi .l{color:var(--ink2)}
+.kpi.blue{border-left-color:var(--blue)} .kpi.blue .v{color:var(--blue-dk);text-shadow:none}
+.kpi.warn{border-left-color:var(--amber)} .kpi.warn .v{color:var(--warn);text-shadow:none}
+.kpi.bad{border-left-color:var(--bad)} .kpi.bad .v{color:var(--bad);text-shadow:none}
+.vchip{animation:none;background:#fff;border:1.5px solid #c5cedd;color:var(--ink)}
+.vchip:hover{background:#f0f3fa;border-color:var(--brand);box-shadow:none}
+.hint{color:var(--ink2)}
+.msg.ok{background:var(--okbg);color:#22530f} .msg.err{background:var(--badbg);color:#8a2a22} .msg.info{background:#e6f0f8;color:var(--blue-dk)}
+
+/* ---- Jadvallar ---- */
+table.data{background:#fff;color:var(--ink);font-size:13.5px;border-collapse:separate;border-spacing:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table.data th{background:#e9edf7;color:var(--brand-dk);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.4px;padding:9px 8px;border:0;border-bottom:2px solid #c5cedd;border-right:1px solid #d5dce8;text-align:left;position:sticky;top:0;z-index:1}
+table.data td{padding:6px 8px;border:0;border-bottom:1px solid #e6ebf3;border-right:1px solid #eef1f7;vertical-align:middle}
+table.data tr:nth-child(even) td{background:#fafbfe}
+table.data tr:hover td{background:#eef3fb}
+table.data input{background:#fff;color:var(--ink);border:1px solid #d5dce8;border-radius:6px;padding:5px 7px;min-height:32px;font-size:14px}
+table.data td:nth-child(2) input{font-family:ui-monospace,Consolas,'Courier New',monospace;font-weight:800;letter-spacing:.6px}
+table.data input:focus{border-color:var(--focus);background:#fff;box-shadow:0 0 0 3px rgba(31,120,173,.16)}
+table.data .btn.sm{min-width:30px}
+tr.r-ok td{background:var(--okbg) !important} tr.r-warn td{background:var(--warnbg) !important} tr.r-bad td{background:var(--badbg) !important}
+.s-ok{background:var(--okbg);color:var(--ok)} .s-warn{background:var(--warnbg);color:var(--warn)} .s-bad{background:var(--badbg);color:var(--bad)}
+.plate-chip{font-family:ui-monospace,Consolas,'Courier New',monospace;font-weight:800;letter-spacing:1px;background:#fff;color:var(--brand-dk);border:1.5px solid var(--brand);border-radius:6px;box-shadow:none;padding:2px 8px}
+.dxsh-badge{background:#e9f3e3;color:#2a5f12;border:1px solid #b9d8a6}
+.dxsh-badge.dxsh-2l{display:inline-flex;flex-direction:row;align-items:center;gap:6px;white-space:nowrap;border-radius:10px;line-height:1.25;padding:3px 10px;max-width:none;font-family:'Segoe UI',system-ui,-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif}
+.dxsh-badge.dxsh-2l b{font-weight:800}
+.dxsh-badge.dxsh-2l small{font-size:10.5px;font-weight:600;opacity:.85}
+.table-scroll,div[style*="overflow:auto"]{-webkit-overflow-scrolling:touch}
+
+/* ---- Rasmiy hisobotlar (ekranda ham oq hujjat) ---- */
+.report{background:#fff;border:1px solid var(--line);color:#000;box-shadow:0 1px 4px rgba(28,35,64,.08)}
+.rep-head{border-bottom:3px double #23276f}
+.rep-head img{height:52px;width:auto;object-fit:contain}
+.rep-org{color:#111;text-shadow:none}
+.rep-title{color:#000;text-shadow:none}
+table.official{background:#fff;color:#000}
+table.official th,table.official td{border-color:var(--pm-s0,#000)}
+table.official th{background:#e9edf7;color:#000}
+table.official tr.total td{background:#f3efdc !important;color:#000}
+.rep-sign,.svod-sign{color:#000}
+#svodNote{color:var(--blue-dk)}
+
+/* ---- Modal oynalar ---- */
+.overlay{background:rgba(28,35,64,.55)}
+.modal{background:#fff;color:var(--ink);border:0;box-shadow:0 18px 50px rgba(28,35,64,.35);border-radius:14px;max-width:min(900px,100%)}
+.modal h3{color:var(--brand-dk)}
+
+/* ---- PIN kirish oynasi ---- */
+#lockOverlay{background:linear-gradient(135deg,#23276f 0%,#1f78ad 100%)}
+.lock-card{background:#fff;border-radius:16px;box-shadow:0 20px 60px rgba(var(--pm-k,0,0,0),.4)}
+.lock-card img{width:auto;height:88px;max-width:74px;object-fit:contain;border-radius:0;box-shadow:none}
+.lock-org{color:#23276f;line-height:1.35}
+.lock-title{color:var(--green-dk)}
+.lock-pins input{border-color:#c5cedd}
+.lock-pins input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,49,144,.18)}
+
+/* ---- Yengil skrollbar ---- */
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:#eef1f7}
+::-webkit-scrollbar-thumb{background:#b5c0d6;border-radius:6px;border:2px solid #eef1f7}
+::-webkit-scrollbar-thumb:hover{background:#8a99b8}
+
+/* ---- Moslashuvchan (mobil / planshet) ---- */
+@media(max-width:900px){
+  main{padding:12px 10px 50px}
+  .toolbar{padding:8px 10px}
+  .toolbar .spacer{flex-basis:100%;height:0}
+  #autoHint{max-width:100%}
+}
+@media(max-width:700px){
+  .letterhead{padding:10px 12px;gap:10px}
+  .letterhead img{height:48px;max-width:40px}
+  .lh-sub{font-size:11px;letter-spacing:.2px}
+  .btn{min-height:40px;padding:8px 12px}
+  .btn.sm{min-height:34px}
+  input[type=date],select,input[type=text],input[type=number],input[type=time]{min-height:40px;font-size:16px;max-width:100%}
+  #quickEntryCard #qPlate,#quickEntryCard select,#quickEntryCard input{width:100% !important;min-width:0 !important}
+  .row{gap:6px}
+  .card{padding:12px 10px}
+  .modal{padding:14px;max-height:92vh}
+  table.data{font-size:12.5px}
+}
+}
+@media print{
+  body.print-svod #p-jamlanma{display:none !important}
+  body.print-svod #p-oyliksvod{display:block !important}
+  body.print-svod #p-oyliksvod>*:not(#svodPrintArea):not(:has(#svodPrintArea)){display:none !important}
+  body.print-svod #svodPrintArea{display:block !important}
+}
+
+.gscope{width:100%;margin:0 0 8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.chip .gsub{font-size:10.5px;opacity:.7;margin-left:6px;font-weight:500}
+.chip.chip-city{border-style:dashed;opacity:.85}
+.chip small{opacity:.75;font-weight:500}
+
+.gps-month{margin:10px 0 14px;padding:10px 12px;border:1px solid rgba(var(--pm-w,255,255,255),.12);border-radius:12px;background:rgba(var(--pm-w,255,255,255),.03)}
+.gps-month summary{cursor:pointer;font-size:15px}
+.gm-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:8px 0}
+.gm-kpi>div{border:1px solid rgba(var(--pm-w,255,255,255),.14);border-radius:12px;padding:8px 12px;display:flex;flex-direction:column}
+.gm-kpi b{font-size:20px}.gm-kpi span{font-size:11.5px;opacity:.75}
+.gm-kpi .mn b{color:var(--pm-hy,#e0bd6e)}.gm-kpi .ok b{color:var(--pm-hg,#9be07a)}.gm-kpi .ct b{color:var(--pm-hb,#6fb3ff)}

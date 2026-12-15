@@ -1,0 +1,58 @@
+
+/* ===== «Aurora» dizayni: qorong'i-yashil fon, shisha kartochkalar, yorug' nur (faqat qorong'i rejimda; Sozlamalar → Dizayn dan o'chiriladi) ===== */
+html[data-theme="dark"] body.aurora{background:radial-gradient(1100px 650px at 78% -6%,rgba(24,128,118,.30),transparent 62%),radial-gradient(900px 600px at 4% 98%,rgba(96,66,190,.20),transparent 62%),radial-gradient(700px 500px at 50% 50%,rgba(10,40,44,.55),transparent 70%),#020a0b!important}
+html[data-theme="dark"] body.aurora::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(rgba(150,235,222,.11) 1px,transparent 1.2px);background-size:30px 30px;-webkit-mask-image:radial-gradient(circle at 60% 30%,#000 0%,transparent 78%);mask-image:radial-gradient(circle at 60% 30%,#000 0%,transparent 78%)}
+html[data-theme="dark"] body.aurora .card,html[data-theme="dark"] body.aurora .toolbar,html[data-theme="dark"] body.aurora nav.tabs,html[data-theme="dark"] body.aurora .dx-card,html[data-theme="dark"] body.aurora .dx-hero,html[data-theme="dark"] body.aurora .gps-kpi > div,html[data-theme="dark"] body.aurora .ts-strip .ts,html[data-theme="dark"] body.aurora .mh-tile,html[data-theme="dark"] body.aurora #mAlert{background:linear-gradient(150deg,rgba(26,78,72,.34),rgba(6,22,24,.66))!important;border:1px solid rgba(120,232,216,.17)!important;box-shadow:0 14px 42px rgba(0,0,0,.50),inset 0 1px 0 rgba(255,255,255,.07)!important}
+html[data-theme="dark"] body.aurora .tab.active{background:linear-gradient(135deg,rgba(46,230,214,.26),rgba(150,120,255,.20))!important;border:1px solid rgba(120,232,216,.45)!important}
+html[data-theme="dark"] body.aurora .btn:not(.ghost):not(.sm){background:linear-gradient(135deg,#19c9b8,#2f8fe6)!important;box-shadow:0 8px 24px rgba(30,200,185,.25)!important}
+html[data-theme="dark"] body.aurora .btn.ghost{background:rgba(120,232,216,.06)!important;border:1px solid rgba(120,232,216,.22)!important}
+html[data-theme="dark"] body.aurora .chip.active,html[data-theme="dark"] body.aurora .tab.active:hover{background:linear-gradient(135deg,#19c9b8,#8d6cf0)!important}
+html[data-theme="dark"] body.aurora h1,html[data-theme="dark"] body.aurora h2,html[data-theme="dark"] body.aurora h3,html[data-theme="dark"] body.aurora .dx-card b,html[data-theme="dark"] body.aurora .gps-kpi b,html[data-theme="dark"] body.aurora .ts b{font-family:"Roboto Condensed","Arial Narrow","Segoe UI",system-ui,sans-serif;letter-spacing:.2px}
+html[data-theme="dark"] body.aurora input,html[data-theme="dark"] body.aurora select,html[data-theme="dark"] body.aurora textarea{border-color:rgba(120,232,216,.22)!important;background-color:rgba(4,18,20,.7)!important}
+html[data-theme="dark"] body.aurora #mBot{background:linear-gradient(180deg,rgba(6,22,24,.86),rgba(2,10,11,.96))!important;border-top:1px solid rgba(120,232,216,.22)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+/* ===== Bosh sahifa «sfera»: bugungi qatnovlar soatlar bo'yicha ===== */
+.pmh{display:none}
+html[data-theme="dark"] body.aurora .pmh{display:flex;gap:22px;align-items:center;flex-wrap:wrap;padding:20px 22px;margin:0 0 16px;border-radius:26px;background:linear-gradient(150deg,rgba(26,86,80,.38),rgba(5,18,20,.74));border:1px solid rgba(120,232,216,.2);box-shadow:0 18px 60px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);position:relative;overflow:hidden}
+html[data-theme="dark"] body.aurora .pmh::after{content:"";position:absolute;right:-90px;top:-90px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(46,230,214,.16),transparent 65%);pointer-events:none}
+html[data-theme="dark"] body.aurora .pmh .pmh-o{flex:0 0 auto;width:300px;max-width:100%;position:relative}
+html[data-theme="dark"] body.aurora .pmh .pmh-o svg{width:100%;height:auto;display:block;overflow:visible}
+html[data-theme="dark"] body.aurora .pmh .pmh-n{position:absolute;left:0;right:0;top:50%;transform:translateY(-52%);text-align:center;pointer-events:none}
+html[data-theme="dark"] body.aurora .pmh .pmh-n b{display:block;font-size:46px;line-height:1;font-weight:800;font-family:"Roboto Condensed","Arial Narrow","Segoe UI",sans-serif;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+html[data-theme="dark"] body.aurora .pmh .pmh-n span{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-top:4px}
+html[data-theme="dark"] body.aurora .pmh .pmh-r{flex:1 1 320px;min-width:0}
+html[data-theme="dark"] body.aurora .pmh .pmh-t{font-size:12px;letter-spacing:.2em;font-weight:800;color:#5ff0de;text-transform:uppercase}
+html[data-theme="dark"] body.aurora .pmh .pmh-h{font-size:22px;font-weight:800;margin:4px 0 12px;font-family:"Roboto Condensed","Arial Narrow","Segoe UI",sans-serif}
+html[data-theme="dark"] body.aurora .pmh .pmh-k{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+html[data-theme="dark"] body.aurora .pmh .pmh-k div{border-radius:16px;padding:10px 12px;background:rgba(2,12,14,.55);border:1px solid rgba(120,232,216,.16)}
+html[data-theme="dark"] body.aurora .pmh .pmh-k b{display:block;font-size:24px;line-height:1.1;font-family:"Roboto Condensed","Arial Narrow","Segoe UI",sans-serif}
+html[data-theme="dark"] body.aurora .pmh .pmh-k span{font-size:11px;opacity:.75}
+html[data-theme="dark"] body.aurora .pmh .pmh-d{display:grid;gap:7px;margin-bottom:12px}
+html[data-theme="dark"] body.aurora .pmh .pmh-d div{display:grid;grid-template-columns:118px 1fr 46px;gap:8px;align-items:center;font-size:12.5px;cursor:default}
+html[data-theme="dark"] body.aurora .pmh .pmh-d i{display:block;height:8px;border-radius:6px;background:rgba(120,232,216,.12);overflow:hidden}
+html[data-theme="dark"] body.aurora .pmh .pmh-d i u{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,#2ee6d6,#9b7bff);text-decoration:none}
+html[data-theme="dark"] body.aurora .pmh .pmh-d em{font-style:normal;text-align:right;font-weight:800}
+html[data-theme="dark"] body.aurora .pmh .pmh-s{display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:12.5px}
+html[data-theme="dark"] body.aurora .pmh .pmh-s .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#3dffb0;box-shadow:0 0 12px #3dffb0;margin-right:6px}
+html[data-theme="dark"] body.aurora .pmh .pmh-s .dot.off{background:#ff8a8a;box-shadow:0 0 12px #ff8a8a}
+html[data-theme="dark"] body.aurora .pmh .pmh-s button{border-radius:12px;border:1px solid rgba(120,232,216,.3);background:rgba(120,232,216,.07);color:inherit;padding:7px 12px;font-weight:700;font-size:12.5px;cursor:pointer}
+html[data-theme="dark"] body.aurora .pmh .pmh-sp{transform-box:fill-box;transform-origin:center;animation:pmhSpin 70s linear infinite}
+html[data-theme="dark"] body.aurora .pmh .pmh-pl{animation:pmhPulse 3.2s ease-in-out infinite}
+@keyframes pmhSpin{to{transform:rotate(360deg)}}
+@keyframes pmhPulse{0%,100%{opacity:.7}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){html[data-theme="dark"] body.aurora .pmh .pmh-sp,html[data-theme="dark"] body.aurora .pmh .pmh-pl{animation:none}}
+html[data-theme="dark"] body.aurora.aurora-lite .pmh{-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-theme="dark"] body.aurora.aurora-lite .pmh .pmh-sp,html[data-theme="dark"] body.aurora.aurora-lite .pmh .pmh-pl{animation:none}
+html[data-theme="dark"] body.aurora.aurora-lite::before{display:none}
+@media (max-width:800px){
+  html[data-theme="dark"] body.aurora .pmh{padding:14px 12px;gap:10px;margin:8px 8px 12px;border-radius:22px;justify-content:center}
+  html[data-theme="dark"] body.aurora .pmh .pmh-o{width:min(228px,68vw)}
+  html[data-theme="dark"] body.aurora .pmh .pmh-n b{font-size:40px}
+  html[data-theme="dark"] body.aurora .pmh .pmh-k{grid-template-columns:repeat(4,1fr);gap:6px}
+  html[data-theme="dark"] body.aurora .pmh .pmh-k div{padding:8px 4px;text-align:center;border-radius:12px}
+  html[data-theme="dark"] body.aurora .pmh .pmh-k b{font-size:19px}
+  html[data-theme="dark"] body.aurora .pmh .pmh-k span{font-size:10px}
+  html[data-theme="dark"] body.aurora .pmh .pmh-d div:nth-child(n+5){display:none}
+  html[data-theme="dark"] body.aurora .pmh .pmh-d div{grid-template-columns:96px 1fr 40px}
+  html[data-theme="dark"] body.aurora .pmh .pmh-h{font-size:19px}
+  html[data-theme="dark"] body.aurora .card,html[data-theme="dark"] body.aurora .toolbar,html[data-theme="dark"] body.aurora nav.tabs{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+}

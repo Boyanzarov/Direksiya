@@ -1,10 +1,22 @@
 /* Poligon nazorati — xizmat oqimi (service worker): ilova kabi o'rnatish va internet uzilganda oxirgi nusxani ochish.
    Firebase, Worker va boshqa tashqi so'rovlarga TEGMAYDI (ma'lumot har doim yangi). Sayt yangilansa, hamma narsa o'zi yangilanadi. */
-const V = 'pg-shell-v2';
+const V = 'pg-shell-v3';
+const ASSETS_RE = /\/assets\/[A-Za-z0-9._\/-]+\.(?:js|css)/g;
 const SHELL = ['/tizim', 'icons/icon-192.png', 'icons/icon-512.png', 'manifest.webmanifest'];
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL).catch(() => {})).then(() => self.skipWaiting()));
+  // v8: dastur fayllari (CSS/JS) alohida — sahifa bilan birga oldindan keshga olinadi (internet uzilsa ham ochiladi)
+  e.waitUntil(caches.open(V).then((c) => c.addAll(SHELL).catch(() => {}).then(() => precacheAssets(c))).then(() => self.skipWaiting()));
 });
+async function precacheAssets(c, html) {
+  try {
+    if (!html) { const r = await c.match('/tizim'); html = r ? await r.text() : ''; }
+    const want = Array.from(new Set(html.match(ASSETS_RE) || []));
+    await Promise.all(want.map((u) => c.match(u).then((m) => m || fetch(u).then((fr) => { if (fr.ok) return c.put(u, fr); }).catch(() => {}))));
+    // eski versiya fayllari keshdan tozalanadi
+    const ks = await c.keys();
+    await Promise.all(ks.filter((k) => /\/assets\//.test(new URL(k.url).pathname) && !want.includes(new URL(k.url).pathname)).map((k) => c.delete(k)));
+  } catch (err) {}
+}
 self.addEventListener('activate', (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== V).map((k) => caches.delete(k)))).then(() => self.clients.claim()));
 });
@@ -20,7 +32,7 @@ self.addEventListener('fetch', (e) => {
     e.respondWith((async () => {
       try {
         const fr = await Promise.race([fetch(r), new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 7000))]);
-        if (fr && fr.ok) { const c = await caches.open(V); c.put('/tizim', fr.clone()); }
+        if (fr && fr.ok) { const c = await caches.open(V); const cp = fr.clone(); c.put('/tizim', fr.clone()); cp.text().then((h) => precacheAssets(c, h)).catch(() => {}); }
         return fr;
       } catch (err) {
         const c = await caches.open(V);
@@ -29,7 +41,7 @@ self.addEventListener('fetch', (e) => {
     })());
     return;
   }
-  if (/^\/lib\//.test(u.pathname)) {                     // tizim kutubxonalari (Excel, PDF, rasm): nomi o'zgarmaydi — bir marta yuklanadi
+  if (/^\/(lib|assets)\//.test(u.pathname)) {                     // tizim kutubxonalari (Excel, PDF, rasm): nomi o'zgarmaydi — bir marta yuklanadi
     e.respondWith(caches.match(r).then((m) => m || fetch(r).then((fr) => { if (fr.ok) { const cp = fr.clone(); caches.open(V).then((c) => c.put(r, cp)); } return fr; })));
     return;
   }
