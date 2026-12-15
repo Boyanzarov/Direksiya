@@ -1,10 +1,54 @@
-5-versiya (16.12.2026)
-O'zgargan fayllar: tizim.html, version.json (qolganlari 4-versiya bilan bir xil).
+7.3-versiya (16.12.2026)
+- Oylik svod, «Barcha tumanlar» tanlanganda: chop etishga kiradigan tumanlarni belgilash (Hammasi / Hech biri).
+  Belgilanmagan tumanlar jami, tumanlar jadvali va DXSH kesimiga kirmaydi; sarlavhada qaysi tumanlar ekani yoziladi.
+  Uchala ko'rinishda (to'liq, Daftar bo'yicha, GPS bo'yicha) hamda «Barcha tumanlar (bitta varaq)»,
+  «Har biri alohida A4» va «DXSH kesimida» tugmalarida ishlaydi. Tanlov eslab qolinadi.
+- DXSH kesimi hech qachon kesilmaydi: oyda ishlagan hamma DXSHlar chiqadi. 1-varaqqa sig'masa — 2-varaqda,
+  1-varaqda tumanlar jami qoladi.
+
+7.2-versiya (16.12.2026)
+- Barcha tumanlar tanlanganda chop etishda kunlar jadvali yo'q: faqat davr jami — tumanlar bo'yicha va
+  DXSH kesimida (bitta varaq). To'liq, «Daftar bo'yicha» va «GPS bo'yicha» — uchalasida ham.
+- Bitta tuman: kunlar jadvali, tagida DXSH jadvali — ikkalasi ham to'liq kenglikda, varaq to'ldiriladi
+  (joy bo'lsa yozuv kattalashadi, sig'masa kichrayadi).
+- Telegram xabari o'zgartirilmadi.
+
+7.1-versiya (16.12.2026)
+- Oylik svod «Chop etish / PDF» (to'liq ko'rinish): «Yozilmagan m³» qo'shildi — tepada, kunlar jadvalida,
+  tumanlar va DXSH jadvalida. Tepada: Yozilmagan reys, Yozilmagan m³, Yozilmagan mashina (turli).
+- «Yozilmagan mashina» endi bir xil sanaladi: kunlik ustunda — o'sha kun nechta mashina, JAMI va tepada —
+  davr ichida kamida bir marta yozilmagan turli mashinalar soni (izoh bilan).
+
+7-versiya (16.12.2026)
+O'zgargan fayllar: tizim.html, version.json (qolganlari 5-versiya bilan bir xil).
+
+7-versiyada yangi:
+- Oylik svod «Chop etish / PDF»: bitta tuman tanlansa, A4 da faqat shu tuman — kunlar jadvali va
+  shu tumanning DXSHlari (boshqa tumanlar qo'shilmaydi). Barcha tumanlar — alohida tugmada.
+- Oylik svod: 2 xil ko'rinish, tanlangan tuman yoki «Barcha tumanlar» uchun:
+  «1) Daftar bo'yicha» — faqat daftar reys va m³ (kunlar + DXSH/tumanlar);
+  «2) GPS bo'yicha (real holat)» — daftarsiz, faqat GPS reys va mashinalar m³ (kunlar + DXSH/tumanlar).
+- Solishtirish: «Chop etish / PDF (tanlangan kun va tuman)» tugmasi. Bitta A4: GPS reys va m³,
+  daftar reys va m³, yozilmagan reys va m³, DXSH kesimi, daftarga yozilmagan mashinalar ro'yxati.
+  «Hammasi» tanlangan bo'lsa — har tuman alohida A4.
+- Telegram xabari o'zgartirilmadi.
+
+6-versiyadagi o'zgarishlar:
 Netlify'ga butun papkani tashlang; icons/ papkangizni joyida qoldiring.
 
-Tuzatildi:
-- Kunlik daftar «Qatnov qo'shish»: siz tanlagan DXSH doim yoziladi. Mashina ro'yxatda boshqa DXSHda
-  turgan bo'lsa, «ro'yxatni ham o'zgartiraymi?» deb so'raladi (OK — ro'yxat ham, Bekor — faqat shu qatnov).
-- Qisqa raqam (masalan 682) endi boshqa DXSHning mashinasiga taxmin qilib ulanmaydi.
-- Daftar jadvalidagi DXSH yorlig'ini bossangiz, shu qatorning DXSHini o'zgartirsa bo'ladi.
-- Texnikalar ro'yxati tepasida «Daftardan qo'shilgan mashinalar»: DXSHini o'zgartirish yoki o'chirish.
+Tezlik (katta baza sinovida: 395 kun, kuniga 540 GPS, 1100 mashina; sekin kompyuter sharoitida):
+- Kunlik daftarga mashina qo'shish: 0.8–1.1 s -> 0.17–0.2 s
+- GPS bo'limini ochish: 1.7 s -> 0.55 s
+- Texnikalar ro'yxati: 0.33 s -> 0.18 s
+- Saqlash (har o'zgarishda): 0.2 s -> 0.02 s
+- Ko'rinmay turgan bloklar hisoblanmaydi, ochilganda chiziladi. Hamma hisob-kitob natijasi avvalgidek.
+- Kirish tez bo'lishi uchun: kirishda «Bu qurilmada eslab qolish» belgisini qo'ying (aks holda chiqishda
+  ma'lumot o'chiriladi va keyingi kirishda hammasi qaytadan yuklanadi).
+
+Oylik svod:
+- Tuman almashtirilsa hisobot darhol shu tumanga o'tadi. Sabab: «Gacha» maydonida 31.11 kabi mavjud
+  bo'lmagan sana turgan edi va hisobot to'xtab qolardi. Endi bunday sana bo'lsa oy oxiri olinadi va ogohlantiriladi.
+- Tumanlar jadvaliga «GPS m³» ustuni qo'shildi (Excelga ham).
+- «Chop etish / PDF»: bitta to'liq A4 varaq — logo, tashkilot nomi, tanlangan davr (kun yoki oy),
+  jami ko'rsatkichlar, kunlar va tumanlar jadvali, imzo. Chop etish oynasida «Сохранить как PDF» ni tanlasangiz PDF bo'ladi.
+- Yangi tugmalar: «Barcha tumanlar (bitta varaq)», «Hamma tumanlar (har biri alohida A4)», «DXSH kesimida».

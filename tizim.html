@@ -4,7 +4,7 @@
 window.setInterval=function(fn,ms){var a=[].slice.call(arguments,2);
 if(typeof fn!=='function'||!(ms>=300&&ms<=3000))return oi.apply(window,arguments);
 var skip=0;return oi(function(){if(document.hidden&&skip<20){skip++;return;}
-if(performance.now()-last<1000&&skip<5){skip++;return;}skip=0;return fn.apply(this,a);},ms);};})();</script><script id="pgSkipLp-early">try{if(sessionStorage.getItem("pgEntered")==="1"){var s=document.createElement("style");s.id="pgSkipLp";s.textContent="#lockOverlay{display:none!important}";document.head.appendChild(s);}}catch(e){}</script><style id="pm-pre-css">html.pm-pre #p-gps>*:not(.pm-soff),html.pm-pre #p-tashrif>*:not(.pm-soff),html.pm-pre #dayList{display:none!important}html.pm-pre body::before{content:"⏳ Yuklanmoqda…";position:fixed;inset:0;z-index:50000;display:flex;align-items:center;justify-content:center;background:#eef6f1;color:#1d6b4a;font:600 18px system-ui,sans-serif}</style><script id="pm-pre-js">try{if(localStorage.getItem("pgWasStaff")==="1")document.documentElement.classList.add("pm-pre");setTimeout(function(){document.documentElement.classList.remove("pm-pre");},20000);}catch(e){}</script><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#071226"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Poligon"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-icon" href="/icons/icon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/icons/icon-96.png"><link rel="shortcut icon" href="/icons/icon-96.png"><script id="shadow-open">(function(){try{var as=Element.prototype.attachShadow;Element.prototype.attachShadow=function(o){o=Object.assign({},o||{});o.mode="open";return as.call(this,o);};}catch(e){}})();</script><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!--PGHEAD--><link rel="preconnect" href="https://www.gstatic.com" crossorigin><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js"><script>(function(){var B="2026-12-16.100";window.__PG_BUILD=B;
+if(performance.now()-last<1000&&skip<5){skip++;return;}skip=0;return fn.apply(this,a);},ms);};})();</script><script id="pgSkipLp-early">try{if(sessionStorage.getItem("pgEntered")==="1"){var s=document.createElement("style");s.id="pgSkipLp";s.textContent="#lockOverlay{display:none!important}";document.head.appendChild(s);}}catch(e){}</script><style id="pm-pre-css">html.pm-pre #p-gps>*:not(.pm-soff),html.pm-pre #p-tashrif>*:not(.pm-soff),html.pm-pre #dayList{display:none!important}html.pm-pre body::before{content:"⏳ Yuklanmoqda…";position:fixed;inset:0;z-index:50000;display:flex;align-items:center;justify-content:center;background:#eef6f1;color:#1d6b4a;font:600 18px system-ui,sans-serif}</style><script id="pm-pre-js">try{if(localStorage.getItem("pgWasStaff")==="1")document.documentElement.classList.add("pm-pre");setTimeout(function(){document.documentElement.classList.remove("pm-pre");},20000);}catch(e){}</script><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#071226"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Poligon"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-icon" href="/icons/icon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/icons/icon-96.png"><link rel="shortcut icon" href="/icons/icon-96.png"><script id="shadow-open">(function(){try{var as=Element.prototype.attachShadow;Element.prototype.attachShadow=function(o){o=Object.assign({},o||{});o.mode="open";return as.call(this,o);};}catch(e){}})();</script><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!--PGHEAD--><link rel="preconnect" href="https://www.gstatic.com" crossorigin><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js"><script>(function(){var B="2026-12-16.330";window.__PG_BUILD=B;
 try{if(localStorage.getItem("pg_build")!==B){(function(){try{if("serviceWorker" in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister();});}).catch(function(){});}
 if(window.caches&&caches.keys){caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k);});}).catch(function(){});}}catch(e){}
 })();}}catch(e){}
@@ -3269,7 +3269,7 @@ function updSaveHint(){
 // OCHILGANI ZAHOTI (hali hech narsa tahrirlanmasidan) haqiqiy holatni ko'rsatadi.
 autosave();
 updSaveHint();
-function dirty(){CUR.unsaved=true;window.__dbRev=(window.__dbRev||0)+1;try{__mergedGpsCache=null;}catch(e){}try{clearGeoCache();}catch(e){}try{__mchjIndex=null;}catch(e){}try{__ownDistCache={ref:null,rev:null,byCkey:null};__ownDistsCache.clear();}catch(e){}autosave()}
+function dirty(){CUR.unsaved=true;window.__dbRev=(window.__dbRev||0)+1;try{(window.__pgJrTouched||(window.__pgJrTouched=new Set())).add(CUR.date);}catch(e){}try{__mergedGpsCache=null;}catch(e){}try{clearGeoCache();}catch(e){}try{__mchjIndex=null;}catch(e){}try{__ownDistCache={ref:null,rev:null,byCkey:null};__ownDistsCache.clear();}catch(e){}autosave()}
 let UNDO=[];
 function snap(desc,scope){ // har bir o'zgarishdan OLDIN holatni eslab qoladi
   // TEZLIK: kunlik daftar amallari ('day') uchun butun baza (bir necha MB) emas, faqat shu kunning
@@ -4793,10 +4793,23 @@ function buildOwnershipIndex(){
     }
     gc.acc.forEach((a,np)=>{ const e=ensure(a.ck,np,a.plate); a.m.forEach((n,d)=>e.gps.set(d,(e.gps.get(d)||0)+n)); });
   }
-  Object.keys(DB.journal||{}).forEach(dt=>{ const day=DB.journal[dt]||{}; Object.keys(day).forEach(dist=>{ (day[dist]||[]).forEach(r=>{
-    const p=r&&r.plate; if(!p||!/[A-Za-z]{2,}/.test(p)) return;
-    const e=ensure(ckey(p),normPlate(p),p); e.jr.set(dist,(e.jr.get(dist)||0)+1);
-  }); }); });
+  /* v6 TEZLIK: daftar tarixi (395+ kun) har qo'shishda qayta sanalmaydi. Har bir kunning hissasi alohida
+     keshlanadi (kalit: kun qatorlari soni); ochiq kun va o'zgargan kunlar qayta sanaladi. Natija bir xil. */
+  { const jc=window.__ownJrCache&&window.__ownJrCache.ref===DB.journal?window.__ownJrCache:(window.__ownJrCache={ref:DB.journal,days:new Map()});
+    const cur=(typeof CUR!=='undefined'&&CUR)?CUR.date:'';
+    const add=(acc,p,dist)=>{ const np=normPlate(p); let a=acc.get(np); if(!a){ a={plate:p,ck:ckey(p),m:new Map()}; acc.set(np,a); } a.m.set(dist,(a.m.get(dist)||0)+1); };
+    const seen=new Set(); let osig=''; let changed=false; let curC=null;
+    Object.keys(DB.journal||{}).forEach(dt=>{ seen.add(dt); const day=DB.journal[dt]||{}; let sig=''; for(const dist in day) sig+=dist+':'+((day[dist]||[]).length)+',';
+      let c=jc.days.get(dt);
+      if(!c||c.sig!==sig||dt===cur||c.day!==day){ const acc=new Map(); Object.keys(day).forEach(dist=>{ (day[dist]||[]).forEach(r=>{ const p=r&&r.plate; if(!p||!/[A-Za-z]{2,}/.test(p)) return; add(acc,p,dist); }); }); c={sig:sig,day:day,acc:acc}; jc.days.set(dt,c); if(dt!==cur) changed=true; }
+      if(dt===cur){ curC=c; } else osig+=dt+'='+sig+';';
+    });
+    jc.days.forEach((v,k)=>{ if(!seen.has(k)) jc.days.delete(k); });
+    /* eski kunlar yig'indisi bitta keshda; faqat ochiq kun alohida qo'shiladi */
+    if(changed||!jc.old||jc.osig!==osig||jc.ocur!==cur){ const oa=new Map(); jc.days.forEach((c,dt)=>{ if(dt===cur) return; c.acc.forEach((a,np)=>{ let o=oa.get(np); if(!o){ o={plate:a.plate,ck:a.ck,m:new Map()}; oa.set(np,o); } a.m.forEach((n,d)=>o.m.set(d,(o.m.get(d)||0)+n)); }); }); jc.old=oa; jc.osig=osig; jc.ocur=cur; }
+    jc.old.forEach((a,np)=>{ const e=ensure(a.ck,np,a.plate); a.m.forEach((n,d)=>e.jr.set(d,(e.jr.get(d)||0)+n)); });
+    if(curC) curC.acc.forEach((a,np)=>{ const e=ensure(a.ck,np,a.plate); a.m.forEach((n,d)=>e.jr.set(d,(e.jr.get(d)||0)+n)); });
+  }
   Object.keys(DB.vehicles||{}).forEach(p=>{ if(!/[A-Za-z]{2,}/.test(p)) return; const v=DB.vehicles[p]||{}; const e=ensure(ckey(p),normPlate(p),p); if(v.homeDist) e.veh.add(v.homeDist); });
   const byNp=new Map(); byCkey.forEach(m=>m.forEach((e,np)=>byNp.set(np,e)));
   __ownDistCache={ref:DB,rev:rev,byCkey:byCkey,byNp:byNp};
@@ -8083,6 +8096,20 @@ function compareDataForDate(date,distFilter,lite){
   return res.sort((a,b)=>a.dist.localeCompare(b.dist)||(a.status==='bad'?-1:1));
 }
 function compareData(){ return compareDataForDate(CUR.date, CUR.sDist); }
+/* v6 TEZLIK: bir xil kun/tuman uchun solishtirish (lite) qayta-qayta hisoblanmaydi — Oylik svod, Solishtirish,
+   GPS «Oylik» va jami bloklari bitta natijadan foydalanadi. Biror narsa o'zgarsa (dirty) kesh tozalanadi. */
+(function(){
+  var orig=compareDataForDate,C={k:'',m:new Map()};
+  compareDataForDate=function(date,dist,lite){
+    if(!lite) return orig.apply(this,arguments);
+    var mt=DB.meta||{},k=(window.__dbRev||0)+'|'+(window.__gpsRev||0)+'|'+mt.gpsMergeGap+'|'+Object.keys(mt.geoMap||{}).length+'|'+((DB.districts||[]).length);
+    if(C.k!==k){C.k=k;C.m=new Map();}
+    var jd=(DB.journal||{})[date],js='';if(jd)for(var q in jd)js+=q+(jd[q]||[]).length;
+    var kk=date+'|'+dist+'|'+((DB.gps||{})[date]||[]).length+'|'+js;
+    var hit=C.m.get(kk);if(hit&&hit.g===(DB.gps||{})[date]&&hit.j===jd)return hit.r;
+    var r=orig.apply(this,arguments);C.m.set(kk,{r:r,g:(DB.gps||{})[date],j:jd});return r;
+  };
+})();
 function plateDetailRows(distId,plateDisp){
   // shu tuman + shu mashina uchun daftardagi va GPSdagi XOM yozuvlarni qaytaradi — kamomadni ko'z bilan tekshirish uchun
   const key=ckey(plateDisp);
@@ -10275,10 +10302,12 @@ function __svodComputeRaw(from,to,dist){
     const rows=(hasJ||(DB.gps[date]||[]).length)?compareDataForDate(date,dist,true):[];
     const d={date,g:0,gM3:0,j:0,jM3:0,miss:0,extra:0,badM:0,warnM:0};
     rows.forEach(r=>{
-      d.g+=r.gCnt; d.j+=r.jCnt; d.jM3+=r.jM3; d.gM3+=r.gCnt*m3of(r.plate);
-      const bd=R.byDist[r.dist]||(R.byDist[r.dist]={g:0,j:0,jM3:0,miss:0,extra:0});
-      bd.g+=r.gCnt; bd.j+=r.jCnt; bd.jM3+=r.jM3;
-      if(r.status==='bad'){ d.miss+=r.gCnt-r.jCnt; d.badM++; bd.miss+=r.gCnt-r.jCnt; }
+      const gm=r.gCnt*m3of(r.plate);
+      d.g+=r.gCnt; d.j+=r.jCnt; d.jM3+=r.jM3; d.gM3+=gm;
+      const bd=R.byDist[r.dist]||(R.byDist[r.dist]={g:0,gM3:0,j:0,jM3:0,miss:0,extra:0});
+      bd.g+=r.gCnt; bd.gM3+=gm; bd.j+=r.jCnt; bd.jM3+=r.jM3;
+      if(r.status==='bad'){ d.miss+=r.gCnt-r.jCnt; d.badM++; bd.miss+=r.gCnt-r.jCnt;
+        const mm=(r.gCnt-r.jCnt)*m3of(r.plate); d.missM3=(d.missM3||0)+mm; bd.missM3=(bd.missM3||0)+mm; bd.badM=(bd.badM||0)+1; (R.missPl||(R.missPl=new Set())).add(normPlate(r.plate)); (bd.missPl||(bd.missPl=new Set())).add(normPlate(r.plate)); }
       else if(r.status==='warn'){ d.extra+=r.jCnt-r.gCnt; d.warnM++; bd.extra+=r.jCnt-r.gCnt; }
       const pk=normPlate(r.plate);
       let p=R.plates.get(pk); if(!p){ p={plate:r.plate,g:0,j:0}; R.plates.set(pk,p); }
@@ -10286,7 +10315,7 @@ function __svodComputeRaw(from,to,dist){
     });
     d.diff=d.extra-d.miss;
     R.days.push(d);
-    const t=R.tot; t.g+=d.g; t.gM3+=d.gM3; t.j+=d.j; t.jM3+=d.jM3; t.miss+=d.miss; t.extra+=d.extra;
+    const t=R.tot; t.g+=d.g; t.gM3+=d.gM3; t.j+=d.j; t.jM3+=d.jM3; t.miss+=d.miss; t.missM3=(t.missM3||0)+(d.missM3||0); t.extra+=d.extra;
   });
   R.tot.diff=R.tot.extra-R.tot.miss;
   const all=[...R.plates.values()];
@@ -10295,10 +10324,22 @@ function __svodComputeRaw(from,to,dist){
   return R;
 }
 let __svodLast=null;
+/* v6: sana maydoni chala yoki noto'g'ri (masalan 31.11 — bunday kun yo'q) bo'lsa brauzer bo'sh qiymat beradi.
+   Avval hisobot shu yerda to'xtab qolardi va tuman almashtirilsa ham eski tuman ko'rinib turardi.
+   Endi bo'sh «Gacha» — «Dan» oyining oxiri, bo'sh «Dan» — «Gacha» oyining boshi deb olinadi. */
+function svodRange(){
+  let from=$('svodFrom')?$('svodFrom').value:'', to=$('svodTo')?$('svodTo').value:'', fix='';
+  const ms=x=>x.slice(0,8)+'01', me=x=>isoLocal(new Date(+x.slice(0,4),+x.slice(5,7),0));
+  if(!from&&!to){ from=ms(TODAY); to=me(TODAY); fix='Sana tanlanmagan — joriy oy olindi.'; }
+  else if(!to){ to=me(from); fix='«Gacha» sanasi chala yoki noto\'g\'ri — '+fmtD(to)+' (oy oxiri) olindi.'; }
+  else if(!from){ from=ms(to); fix='«Dan» sanasi chala yoki noto\'g\'ri — '+fmtD(from)+' (oy boshi) olindi.'; }
+  if(from>to){ const t=from; from=to; to=t; fix='«Dan» «Gacha»dan keyin edi — sanalar almashtirildi.'; }
+  return {from,to,fix};
+}
+window.svodRange=svodRange;
 function renderOylikSvod(){
-  const from=$('svodFrom')?$('svodFrom').value:'', to=$('svodTo')?$('svodTo').value:'';
+  const RG=svodRange(), from=RG.from, to=RG.to;
   const dist=($('svodDist')&&$('svodDist').value)||'all';
-  if(!from||!to||from>to){ if($('svodDayTbl')) $('svodDayTbl').innerHTML='<tr><td>Sana oralig\'ini to\'g\'ri tanlang.</td></tr>'; return; }
   const R=svodCompute(from,to,dist); __svodLast=R;
   const dn=dist==='all'?'Barcha tumanlar':distName(dist);
   const period=`${fmtD(from)} – ${fmtD(to)}`;
@@ -10321,16 +10362,16 @@ function renderOylikSvod(){
     h+=`<tr><td>${i+1}</td><td>${fmtD(d.date)}</td><td class="num">${d.g}</td><td class="num">${d.gM3}</td><td class="num">${d.j}</td><td class="num">${d.jM3}</td><td class="num" title="${tip}" style="font-weight:700;${clr(d.diff)}">${d.diff===0?'0':sgn(d.diff)}</td><td class="num" title="${tip}">${link(d.badM,'bad')}</td><td class="num" title="${tip}">${link(d.warnM,'warn')}</td></tr>`;
   });
   if($('svodDayTbl')) $('svodDayTbl').innerHTML=h;
-  let dh='<tr><th>№</th><th>Tuman</th><th>GPS reys</th><th>Reys (daftar)</th><th>m³ (daftar)</th><th>Farq (Daftar−GPS)</th></tr>';
+  let dh='<tr><th>№</th><th>Tuman</th><th>GPS reys</th><th>GPS m³</th><th>Reys (daftar)</th><th>m³ (daftar)</th><th>Farq (Daftar−GPS)</th></tr>';
   const ids=Object.keys(R.byDist).sort((a,b)=>distName(a).localeCompare(distName(b)));
   ids.forEach((id,i)=>{ const b=R.byDist[id], df=b.extra-b.miss;
-    dh+=`<tr><td>${i+1}</td><td>${esc(distName(id))}</td><td class="num">${b.g}</td><td class="num">${b.j}</td><td class="num">${b.jM3}</td><td class="num" title="${esc(`GPSda bor-u daftarga yozilmagan: ${b.miss} ta · Daftarda bor-u GPS tasdiqlamagan: ${b.extra} ta`)}" style="${clr(df)}">${df===0?'0':sgn(df)}</td></tr>`; });
-  if(ids.length>1) dh+=`<tr class="total"><td></td><td>JAMI</td><td class="num">${T.g}</td><td class="num">${T.j}</td><td class="num">${T.jM3}</td><td class="num">${T.diff===0?'0':sgn(T.diff)}</td></tr>`;
+    dh+=`<tr><td>${i+1}</td><td>${esc(distName(id))}</td><td class="num">${b.g}</td><td class="num">${b.gM3||0}</td><td class="num">${b.j}</td><td class="num">${b.jM3}</td><td class="num" title="${esc(`GPSda bor-u daftarga yozilmagan: ${b.miss} ta · Daftarda bor-u GPS tasdiqlamagan: ${b.extra} ta`)}" style="${clr(df)}">${df===0?'0':sgn(df)}</td></tr>`; });
+  if(ids.length>1) dh+=`<tr class="total"><td></td><td>JAMI</td><td class="num">${T.g}</td><td class="num">${T.gM3}</td><td class="num">${T.j}</td><td class="num">${T.jM3}</td><td class="num">${T.diff===0?'0':sgn(T.diff)}</td></tr>`;
   if($('svodDistTbl')) $('svodDistTbl').innerHTML=dh;
   const note=$('svodNote');
   if(note){
     note.className='msg info show no-print';
-    note.innerHTML=`📌 Tanlangan tuman: <b>${esc(dn)}</b> · Davr: <b>${period}</b><br>Hisobotning asosiy raqami: <b>GPS — ${T.g} reys / ${T.gM3} m³</b> (bir xil mashina/geozonada yaqin signallar birlashtirilgan holda). Daftar nazorat uchun yonma-yon ko'rsatildi. <b>«Daftar−GPS»</b> ustuni «⚖️ Solishtirish» jadvalidagi AYNAN o'sha mashina+tuman hisob-kitobidan olinadi: manfiy — GPSda bor-u daftarga yozilmagan qatnovlar, musbat — daftarda bor-u GPS tasdiqlamagan (ortiqcha) yozuvlar.<br>🔄 <b>Yozilmagan mashina: ${R.unrecorded.length} ta</b> · <b>Ortiqcha mashina: ${R.surplus.length} ta</b> (ustiga sichqonchani olib borsangiz ro'yxati ko'rinadi).`;
+    note.innerHTML=(RG.fix?`<b style="color:var(--warn)">⚠️ ${esc(RG.fix)}</b><br>`:'')+`📌 Tanlangan tuman: <b>${esc(dn)}</b> · Davr: <b>${period}</b><br>Hisobotning asosiy raqami: <b>GPS — ${T.g} reys / ${T.gM3} m³</b> (bir xil mashina/geozonada yaqin signallar birlashtirilgan holda). Daftar nazorat uchun yonma-yon ko'rsatildi. <b>«Daftar−GPS»</b> ustuni «⚖️ Solishtirish» jadvalidagi AYNAN o'sha mashina+tuman hisob-kitobidan olinadi: manfiy — GPSda bor-u daftarga yozilmagan qatnovlar, musbat — daftarda bor-u GPS tasdiqlamagan (ortiqcha) yozuvlar.<br>🔄 <b>Yozilmagan mashina: ${R.unrecorded.length} ta</b> · <b>Ortiqcha mashina: ${R.surplus.length} ta</b> (ustiga sichqonchani olib borsangiz ro'yxati ko'rinadi).`;
   }
 }
 function svodSetCurrentMonth(){
@@ -10369,15 +10410,16 @@ function printOylikSvod(){ __printActivePanel('oyliksvod','p-oyliksvod','svodPri
 function printPDF(){ __printActivePanel('jamlanma','p-jamlanma','reportArea','print-report'); }
 function exportOylikSvodExcel(){
   if(!__libXlsx()){ toast('topMsg','Excel kutubxonasi yuklanmadi (internet kerak).','err'); return; }
-  const from=$('svodFrom').value, to=$('svodTo').value, dist=$('svodDist').value||'all';
+  const RG=svodRange(), from=RG.from, to=RG.to, dist=$('svodDist').value||'all';
   const R=svodCompute(from,to,dist);
   const wb=XLSX.utils.book_new();
   const a=[['Oylik svod hisoboti',dist==='all'?'Barcha tumanlar':distName(dist)],['Davr',`${fmtD(from)} – ${fmtD(to)}`],[],['№','Sana','GPS reys','GPS m³','Daftar reys','Daftar m³','Daftar−GPS','Yozilmagan (mashina)','Ortiqcha (mashina)']];
   R.days.forEach((d,i)=>a.push([i+1,fmtD(d.date),d.g,d.gM3,d.j,d.jM3,d.diff,d.badM,d.warnM]));
   a.push(['','JAMI',R.tot.g,R.tot.gM3,R.tot.j,R.tot.jM3,R.tot.diff,R.unrecorded.length,R.surplus.length]);
   XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(a),'Kunlar');
-  const b=[['№','Tuman','GPS reys','Reys (daftar)','m³ (daftar)','Farq (Daftar−GPS)']];
-  Object.keys(R.byDist).forEach((id,i)=>{ const x=R.byDist[id]; b.push([i+1,distName(id),x.g,x.j,x.jM3,x.extra-x.miss]); });
+  const b=[['№','Tuman','GPS reys','GPS m³','Reys (daftar)','m³ (daftar)','Farq (Daftar−GPS)']];
+  Object.keys(R.byDist).forEach((id,i)=>{ const x=R.byDist[id]; b.push([i+1,distName(id),x.g,x.gM3||0,x.j,x.jM3,x.extra-x.miss]); });
+  b.push(['','JAMI',R.tot.g,R.tot.gM3,R.tot.j,R.tot.jM3,R.tot.diff]);
   XLSX.utils.book_append_sheet(wb,XLSX.utils.aoa_to_sheet(b),'Tumanlar');
   const c=[['Davlat raqami','GPS reys','Daftar reys','Farq']];
   [...R.plates.values()].sort((p,q)=>p.plate.localeCompare(q.plate)).forEach(p=>c.push([p.plate,p.g,p.j,p.j-p.g]));
@@ -10691,15 +10733,26 @@ var CORE_SKIP={journal:1,gps:1,visits:1,staffPhoto:1};
 function makeChunks(db,prev){
   var m=new Map(),core={};
   for(var k in db) if(!CORE_SKIP[k]&&k!=='__ids') core[k]=db[k];
-  for(var d in (db.journal||{})) m.set('journal/'+d,JSON.stringify(db.journal[d])); for(var ph in (db.staffPhoto||{})) m.set('photos/'+ph,JSON.stringify(db.staffPhoto[ph]));
+  /* v6 TEZLIK: daftar kunlari matni keshlanadi; ochiq kun, oxirgi 3 kun va qatorlar soni o'zgargan kunlar qayta yoziladi.
+     To'liq saqlash (har 10 daqiqada) hammasini qayta yozadi. */
+  var JC=window.__pgJrStr&&window.__pgJrStr.ref===db.journal?window.__pgJrStr:(window.__pgJrStr={ref:db.journal,m:new Map()});
+  var jcut=(function(){var dd=new Date(Date.now()-3*864e5);return dd.getFullYear()+'-'+String(dd.getMonth()+1).padStart(2,'0')+'-'+String(dd.getDate()).padStart(2,'0');})();
+  var jcur=(typeof CUR!=='undefined'&&CUR)?CUR.date:'',jtouch=window.__pgJrTouched||(window.__pgJrTouched=new Set());
+  var jfp=function(L){var h=L.length,i,r,pl,dx;for(i=0;i<L.length;i++){r=L[i];if(!r)continue;pl=r.plate==null?'':String(r.plate);dx=r.dxshId?String(r.dxshId):'';h=(h*31+pl.length*7+(pl.length?pl.charCodeAt(pl.length-1)+pl.charCodeAt(0)*3:0)+(+r.m3||0)*11+dx.length*13+(dx.length?dx.charCodeAt(dx.length-1):0)+(r.nv?17:0)+(r.dxU?19:0)+(r.time?String(r.time).length:0)+(r.driver?String(r.driver).length*5:0))%2147483647;}return h;};
+  for(var d in (db.journal||{})){var jday=db.journal[d]||{},jsig='';for(var jk in jday)jsig+=jk+':'+jfp(jday[jk]||[])+',';
+    var jc=JC.m.get(d);
+    if(!prev||!jc||jc.sig!==jsig||jc.day!==jday||d>=jcut||d===jcur||jtouch.has(d)){jc={sig:jsig,day:jday,s:JSON.stringify(jday)};JC.m.set(d,jc);}
+    m.set('journal/'+d,jc.s);}
+  jtouch.clear(); for(var ph in (db.staffPhoto||{})) m.set('photos/'+ph,JSON.stringify(db.staffPhoto[ph]));
   if(prev){/*__FIX54__*/
     prev.forEach(function(v,k){if(k.indexOf('gps/')===0||k.indexOf('visits/')===0)m.set(k,v);});
-    var cnt=function(str){return str?(str.split('"plate"').length-1):0;};
+    var GC=window.__pgGpsCnt||(window.__pgGpsCnt=new Map());
+    var cnt=function(str,key){if(!str)return 0;var c=key?GC.get(key):null;if(c&&c.s===str)return c.n;var n=str.split('"plate"').length-1;if(key)GC.set(key,{s:str,n:n});return n;};
     var dd=new Date(Date.now()-3*864e5),cut=dd.getFullYear()+'-'+String(dd.getMonth()+1).padStart(2,'0')+'-'+String(dd.getDate()).padStart(2,'0');
     for(var g2 in (db.gps||{})){var a2=db.gps[g2]||[],k2='gps/'+g2,pv=m.get(k2);
-      if(pv===undefined?a2.length>0:(g2>=cut||cnt(pv)!==a2.length))m.set(k2,JSON.stringify(a2));}
+      if(pv===undefined?a2.length>0:(g2>=cut||cnt(pv,k2)!==a2.length))m.set(k2,JSON.stringify(a2));}
     for(var s2 in (db.visits||{})){var arr2=db.visits[s2]||[],ks2=[],c2=0,pre='visits/'+s2+'__';
-      m.forEach(function(v,k){if(k.indexOf(pre)===0){ks2.push(k);c2+=cnt(v);}});
+      m.forEach(function(v,k){if(k.indexOf(pre)===0){ks2.push(k);c2+=cnt(v,k);}});
       if(c2!==arr2.length||(!ks2.length&&arr2.length)){
         ks2.forEach(function(k){m.delete(k);});
         var part2=[],size2=0,i2=0;
@@ -12938,6 +12991,7 @@ function qrInject(root,mid){
   });
 }
 function qrRestore(){QRS.orig.forEach(function(sp){if(sp.parentNode&&sp.getAttribute('data-qr')!=null){sp.innerHTML=sp.getAttribute('data-qr');sp.removeAttribute('data-qr');}});QRS.orig=[];window.__qrMid=null;}
+window.__pgQrGet=function(m){return qrGet(m);};
 async function qrGet(meta){
   try{var B=window.__pgB;if(!B||!B.qrSign)return null;
     var qr=await Promise.race([B.qrSign(meta),new Promise(function(r){setTimeout(function(){r(null);},7000);})]);
@@ -17276,6 +17330,8 @@ if(typeof ra==='function'&&!ra.__wl){var w=function(){var r=ra.apply(this,argume
       var pn=document.getElementById('p-daftar');if(pn&&pn.offsetParent===null)return;
       var card=tt.closest('.card');if(!card)return;
       var box=document.getElementById('dfSum');
+      var __so=(function(){var pp=document.getElementById('p-daftar');var on=pp&&pp.getAttribute('data-pmseg-on');if(!on){try{on=localStorage.getItem('pgSeg_p-daftar');}catch(e){}}if(!on)on='daftar';return on!=='hisob';})();if(__so){if(box)box.dataset.stale='1';else window.__dfsStale=1;return;}   /* v6: «Hisob» bo'limi yopiq — keyin */
+      if(box)box.dataset.stale='';
       if(!box){box=document.createElement('div');box.id='dfSum';box.className='card';box.style.marginBottom='14px';card.parentNode.appendChild(box);}
       var host=card.parentNode;if(host.lastElementChild!==box)host.appendChild(box);   /* hisob paneli sahifaning OXIRIDA: daftar jadvali tepada qoladi */
       var C=compute(),A=C.A,date=CUR.date;
@@ -17326,6 +17382,7 @@ if(typeof ra==='function'&&!ra.__wl){var w=function(){var r=ra.apply(this,argume
     }catch(e){try{console.warn('dfSum',e);}catch(x){}}
   }
   var pend=false;function sched(){if(pend)return;pend=true;setTimeout(function(){pend=false;paint();},30);}
+  document.addEventListener('click',function(){setTimeout(function(){var b=document.getElementById('dfSum');if((b&&b.dataset.stale==='1')||window.__dfsStale){window.__dfsStale=0;paint();}},60);},true);
   function wrap(n){var f=window[n];if(typeof f==='function'&&!f.__dfw){var w=function(){if(n==='renderDaftar'){try{var sd=window.__pmSeedTezkor&&window.__pmSeedTezkor();var fs2=window.__pmFixSeedRows&&window.__pmFixSeedRows(CUR.date);var fx=(window.__fixOwnShortRows&&window.__fixOwnShortRows(CUR.date))+(fs2||0);if(fx){try{dirty();}catch(e){}try{toast('topMsg','🔧 '+fx+' ta qatorda qisqa raqam shu tumanning o\'z mashinasiga almashtirildi.','ok');}catch(e){}}}catch(e){}}var r=f.apply(this,arguments);sched();return r;};w.__dfw=1;window[n]=w;}}
   function hook(){['renderDaftar','daftarChipCounts','daftarAfterAdd','daftarUpdateRow'].forEach(wrap);}
   function wrapAll(){var f=window.renderAll;if(typeof f==='function'&&!f.__sdw){var w=function(){try{window.__pmSeedTezkor&&window.__pmSeedTezkor();}catch(e){}return f.apply(this,arguments);};w.__sdw=1;window.renderAll=w;}}
@@ -20196,6 +20253,349 @@ html[data-theme="dark"] .pgt-chip{background:rgba(255,255,255,.06);border-color:
 #journalTbl td.pg-dxc{cursor:pointer}
 #journalTbl td.pg-dxc:hover .stat{outline:2px dashed rgba(201,162,39,.7);outline-offset:2px}
 </style>
+<script id="pg-svp-js">
+/* v6: Oylik svod — chop etish / PDF (bitta to'liq A4), barcha tumanlar, DXSH kesimi.
+   Hisobot alohida yashirin ramkada (iframe) o'z uslubi bilan tuziladi, shuning uchun sayt dizayni
+   chop etishga aralashmaydi (avval 2 ta bo'sh varaq chiqardi). */
+(function(){
+'use strict';
+var $=function(i){return document.getElementById(i);};
+function E(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function L(h){try{return window.__pgCyrHtml?window.__pgCyrHtml(h):h;}catch(e){return h;}}
+function N(v){v=+v||0;var r=Math.round(v*10)/10,neg=r<0,a=Math.abs(r),i=Math.floor(a),d=Math.round((a-i)*10);
+  var s=String(i).replace(/\B(?=(\d{3})+(?!\d))/g,' ');return (neg?'−':'')+s+(d?','+d:'');}
+function S(v){v=+v||0;return v>0?'+'+N(v):(v===0?'0':N(v));}
+function fd(x){try{return fmtD(x);}catch(e){return x;}}
+function dn(id){try{return distName(id);}catch(e){return id;}}
+var MON=['yanvar','fevral','mart','aprel','may','iyun','iyul','avgust','sentabr','oktabr','noyabr','dekabr'];
+function period(from,to){
+  if(from===to)return fd(from)+' (1 kun)';
+  var last=isoLocal(new Date(+from.slice(0,4),+from.slice(5,7),0));
+  if(from.slice(8)==='01'&&to===last)return from.slice(0,4)+' yil '+MON[+from.slice(5,7)-1]+' oyi ('+fd(from)+' – '+fd(to)+')';
+  return fd(from)+' – '+fd(to);
+}
+function logo(){var i=document.querySelector('.letterhead img')||document.querySelector('.rep-head img[src^="data:"]')||document.querySelector('#lockLogo');return i&&i.src?i.src:'';}
+function range(){return window.svodRange?window.svodRange():{from:$('svodFrom').value,to:$('svodTo').value,fix:''};}
+function curDist(){return ($('svodDist')&&$('svodDist').value)||'all';}
+function actDists(){return (DB.districts||[]).filter(function(d){return d.active!==false;});}
+/* Barcha tumanlar chop etishi uchun tuman tanlovi (belgilanmaganlari chiqmaydi) */
+function offIds(){try{return JSON.parse(localStorage.getItem('pgSvodOff')||'[]')||[];}catch(e){return [];}}
+function selIds(){var off=offIds();return actDists().map(function(d){return d.id;}).filter(function(id){return off.indexOf(id)<0;});}
+function selLine(){var all=actDists(),s=selIds();if(s.length===all.length)return '';
+  var off=all.filter(function(d){return s.indexOf(d.id)<0;}).map(function(d){return d.name;});
+  var t=s.length<=off.length||s.length<=3?'Tanlangan tumanlar: '+s.map(dn).join(', '):'Barcha tumanlar, quyidagilardan tashqari: '+off.join(', ');
+  return '<div class="per" style="margin-top:-2mm;font-weight:400">'+E(t)+'</div>';}
+function selName(){var a=actDists().length,s=selIds();return s.length===a?'Barcha tumanlar':(s.length===1?dn(s[0]):'Tanlangan tumanlar');}
+function filtR(R){var ids=selIds(),bd={},t={g:0,gM3:0,j:0,jM3:0,miss:0,missM3:0,extra:0},pl=new Set();
+  ids.forEach(function(id){var b=R.byDist[id];if(!b)return;bd[id]=b;for(var k in t)t[k]+=b[k]||0;if(b.missPl)b.missPl.forEach(function(x){pl.add(x);});});
+  t.diff=t.extra-t.miss;return {days:R.days,tot:t,byDist:bd,missPl:pl};}
+function filtX(X){var ids=selIds(),o={};ids.forEach(function(id){if(X[id])o[id]=X[id];});return o;}
+function dxRows(X,c){var n=0;Object.keys(X).forEach(function(id){var k=Object.keys(X[id]).filter(function(m){var x=X[id][m];return c?(x[c[0]]||x[c[1]]):1;}).length;if(k)n+=k+2;});return n+2;}
+
+
+var CSS='@page{size:A4 portrait;margin:11mm 10mm 10mm 12mm}'+
+'*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}'+
+'html,body{margin:0;padding:0;background:#fff;color:#000}'+
+'body{font-family:"Times New Roman",Times,serif;font-size:11pt}'+
+'.page{width:188mm;margin:0 auto;break-after:page;page-break-after:always}.page:last-child{break-after:auto;page-break-after:auto}'+
+'.hd{display:flex;align-items:center;gap:4mm;border-bottom:1.6pt solid #1f5a2b;padding-bottom:2.5mm}'+
+'.hd img{width:19mm;height:auto;image-rendering:auto;flex:none}'+
+'.org{font-weight:700;font-size:11.5pt;line-height:1.3;text-transform:uppercase}.org small{display:block;font-size:10pt;font-weight:700}'+
+'h1{font-size:14pt;text-align:center;margin:4mm 0 1mm;text-transform:uppercase;letter-spacing:.2px}'+
+'.per{text-align:center;font-size:11.5pt;font-weight:700;margin-bottom:3mm}'+
+'.sub{font-size:10.5pt;font-weight:700;margin:3.5mm 0 1.2mm}'+
+'table{width:100%;border-collapse:collapse;margin:0 0 1mm}'+
+'th,td{border:.6pt solid #000;padding:var(--pd,1.3mm) 1.6mm;font-size:var(--fs,9.5pt);line-height:1.15;vertical-align:middle}'+
+'th{background:#e4eee5;font-weight:700;text-align:center}'+
+'td.n{text-align:right;white-space:nowrap}td.c{text-align:center}'+
+'thead{display:table-header-group}tr{break-inside:avoid;page-break-inside:avoid}tr.tot td{font-weight:700;background:#f3efe2}tr.grp td{font-weight:700;background:#eef3f8}tr.st td{font-weight:700;background:#f7f7f7}'+
+'.kp td{text-align:center}.kp b{display:block;font-size:12.5pt}.kp span{font-size:8.5pt}'+
+'.neg{color:#b23a2a}.pos{color:#8a5a00}'+
+'.note{font-size:8.5pt;color:#333;margin-top:1.5mm}'+
+'.sign{display:flex;align-items:center;justify-content:center;gap:9mm;margin-top:7mm;font-weight:700;font-size:11pt}'+
+'.sign .q{min-width:32mm;text-align:center}.sign .q img{width:22mm;height:22mm;display:block;margin:0 auto}'+
+'.stamp{font-size:8pt;color:#555;text-align:right;margin-top:3mm}';
+
+function head(title,from,to){
+  var lg=logo();
+  return '<div class="hd">'+(lg?'<img src="'+lg+'" alt="">':'')+'<div class="org">"Chiqindi poligonlarini boshqarish direksiyasi" davlat muassasasi<small>Andijon viloyati hududiy boshqarmasi</small></div></div>'+
+    '<h1>'+E(title)+'</h1><div class="per">'+E(period(from,to))+'</div>';
+}
+function sign(){return '<div class="sign"><span>Poligonlar bo\'yicha texnik</span><span class="q">_______________</span><span>R.Boynazarov</span></div>';}
+function stamp(){var d=new Date();return '<div class="stamp">Chop etildi: '+fd(isoLocal(d))+' '+('0'+d.getHours()).slice(-2)+':'+('0'+d.getMinutes()).slice(-2)+' · «Poligon nazorat» tizimi</div>';}
+function cls(v){return v<0?' neg':(v>0?' pos':'');}
+function kpis(T,R){
+  var nb=R&&R.missPl?R.missPl.size:0;
+  return '<table class="kp"><tr>'+
+    '<td><span>GPS reys</span><b>'+N(T.g)+'</b></td><td><span>GPS m³</span><b>'+N(T.gM3)+'</b></td>'+
+    '<td><span>Daftar reys</span><b>'+N(T.j)+'</b></td><td><span>Daftar m³</span><b>'+N(T.jM3)+'</b></td>'+
+    '<td><span>Yozilmagan reys</span><b class="neg">'+N(T.miss)+'</b></td><td><span>Yozilmagan m³</span><b class="neg">'+N(T.missM3)+'</b></td>'+
+    '<td><span>Yozilmagan mashina (turli)</span><b class="neg">'+N(nb)+'</b></td>'+
+    '</tr></table>';
+}
+function dayTable(R){
+  var h='<table><tr><th>№</th><th>Sana</th><th>GPS reys</th><th>GPS m³</th><th>Daftar reys</th><th>Daftar m³</th><th>Yozilmagan reys</th><th>Yozilmagan m³</th><th>Yozilmagan mashina</th><th>Ortiqcha reys</th></tr>';
+  R.days.forEach(function(d,i){
+    h+='<tr><td class="c">'+(i+1)+'</td><td class="c">'+fd(d.date)+'</td><td class="n">'+N(d.g)+'</td><td class="n">'+N(d.gM3)+'</td><td class="n">'+N(d.j)+'</td><td class="n">'+N(d.jM3)+'</td><td class="n'+(d.miss?' neg':'')+'">'+N(d.miss)+'</td><td class="n'+(d.miss?' neg':'')+'">'+N(d.missM3)+'</td><td class="n">'+N(d.badM)+'</td><td class="n">'+N(d.extra)+'</td></tr>';});
+  var T=R.tot;
+  h+='<tr class="tot"><td></td><td>JAMI</td><td class="n">'+N(T.g)+'</td><td class="n">'+N(T.gM3)+'</td><td class="n">'+N(T.j)+'</td><td class="n">'+N(T.jM3)+'</td><td class="n neg">'+N(T.miss)+'</td><td class="n neg">'+N(T.missM3)+'</td><td class="n">'+N(R.missPl?R.missPl.size:0)+'*</td><td class="n">'+N(T.extra)+'</td></tr>';
+  return h+'</table><div class="note">* JAMI qatoridagi «Yozilmagan mashina» — davr ichida kamida bir marta yozilmagan turli mashinalar soni (har kuni qayta sanalmaydi). «Ortiqcha reys» — daftarda bor-u GPS tasdiqlamagan reyslar.</div>';
+}
+function distTable(R,all){
+  var ids=all?selIds():Object.keys(R.byDist);
+  if(!all)Object.keys(R.byDist).forEach(function(id){if(ids.indexOf(id)<0)ids.push(id);});
+  ids.sort(function(a,b){return dn(a).localeCompare(dn(b));});
+  var h='<table><tr><th>№</th><th>Tuman</th><th>GPS reys</th><th>GPS m³</th><th>Daftar reys</th><th>Daftar m³</th><th>Yozilmagan reys</th><th>Yozilmagan m³</th><th>Ortiqcha reys</th><th>Daftar − GPS</th></tr>';
+  var t={g:0,gM3:0,j:0,jM3:0,miss:0,missM3:0,extra:0};
+  ids.forEach(function(id,i){var b=R.byDist[id]||{g:0,gM3:0,j:0,jM3:0,miss:0,missM3:0,extra:0},df=b.extra-b.miss;
+    for(var k in t)t[k]+=b[k]||0;
+    h+='<tr><td class="c">'+(i+1)+'</td><td>'+E(dn(id))+'</td><td class="n">'+N(b.g)+'</td><td class="n">'+N(b.gM3)+'</td><td class="n">'+N(b.j)+'</td><td class="n">'+N(b.jM3)+'</td><td class="n">'+N(b.miss)+'</td><td class="n">'+N(b.missM3)+'</td><td class="n">'+N(b.extra)+'</td><td class="n'+cls(df)+'">'+S(df)+'</td></tr>';});
+  if(ids.length>1)h+='<tr class="tot"><td></td><td>JAMI</td><td class="n">'+N(t.g)+'</td><td class="n">'+N(t.gM3)+'</td><td class="n">'+N(t.j)+'</td><td class="n">'+N(t.jM3)+'</td><td class="n">'+N(t.miss)+'</td><td class="n">'+N(t.missM3)+'</td><td class="n">'+N(t.extra)+'</td><td class="n'+cls(t.extra-t.miss)+'">'+S(t.extra-t.miss)+'</td></tr>';
+  return h+'</table>';
+}
+
+/* DXSH kesimi: har bir solishtirish qatori (mashina+tuman) o'z DXSHsiga qo'shiladi */
+var DXC={k:'',v:null};
+function dxCompute(from,to,dist){
+  var key=(window.__dbRev||0)+'|'+from+'|'+to+'|'+dist;if(DXC.k===key)return DXC.v;
+  var m3of=svodM3Index(),G={};
+  svodDates(from,to).forEach(function(date){
+    var jd=DB.journal[date],hasJ=!!jd&&Object.keys(jd).some(function(k){return (jd[k]||[]).length;});
+    if(!hasJ&&!(DB.gps[date]||[]).length)return;
+    compareDataForDate(date,dist,true).forEach(function(r){
+      var inf=null;try{inf=mchjInfo(r.plate,null,r.dist);}catch(e){}
+      var nm=inf&&inf.name?inf.name:'';
+      var D=G[r.dist]||(G[r.dist]={});var x=D[nm]||(D[nm]={name:nm,pl:{},pG:{},pJ:{},g:0,gM3:0,j:0,jM3:0,miss:0,missM3:0,extra:0});
+      x.pl[normPlate(r.plate)]=1;if(r.gCnt)x.pG[normPlate(r.plate)]=1;if(r.jCnt)x.pJ[normPlate(r.plate)]=1;x.g+=r.gCnt;x.gM3+=r.gCnt*m3of(r.plate);x.j+=r.jCnt;x.jM3+=r.jM3;
+      if(r.status==='bad'){x.miss+=r.gCnt-r.jCnt;x.missM3+=(r.gCnt-r.jCnt)*m3of(r.plate);}else if(r.status==='warn')x.extra+=r.jCnt-r.gCnt;
+    });
+  });
+  DXC.k=key;DXC.v=G;return G;
+}
+window.svodDxCompute=dxCompute;
+function dxTable(G){
+  var h='<table><thead><tr><th>№</th><th>DXSH nomi</th><th>Mashina</th><th>GPS reys</th><th>GPS m³</th><th>Daftar reys</th><th>Daftar m³</th><th>Yozilmagan reys</th><th>Yozilmagan m³</th></tr></thead>';
+  var T={n:0,g:0,gM3:0,j:0,jM3:0,miss:0,missM3:0,extra:0},ids=Object.keys(G).sort(function(a,b){return dn(a).localeCompare(dn(b));}),many=ids.length>1;
+  var row=function(c1,c2,x,cl){var df=x.extra-x.miss;return '<tr'+(cl?' class="'+cl+'"':'')+'><td class="c">'+c1+'</td><td>'+c2+'</td><td class="n">'+N(x.n)+'</td><td class="n">'+N(x.g)+'</td><td class="n">'+N(x.gM3)+'</td><td class="n">'+N(x.j)+'</td><td class="n">'+N(x.jM3)+'</td><td class="n'+(x.miss?' neg':'')+'">'+N(x.miss)+'</td><td class="n'+(x.miss?' neg':'')+'">'+N(x.missM3)+'</td></tr>';};
+  ids.forEach(function(id){
+    var D=G[id],list=Object.keys(D).map(function(k){var x=D[k];x.n=Object.keys(x.pl).length;return x;})
+      .sort(function(a,b){return (!a.name)-(!b.name)||b.g-a.g||b.j-a.j||a.name.localeCompare(b.name);});
+    var st={n:0,g:0,gM3:0,j:0,jM3:0,miss:0,missM3:0,extra:0};
+    if(many)h+='<tr class="grp"><td colspan="9">'+E(dn(id))+'</td></tr>';
+    list.forEach(function(x,i){for(var k in st)st[k]+=x[k]||0;h+=row(i+1,x.name?E(x.name):'<i>DXSH aniqlanmagan</i>',x);});
+    if(many)h+=row('',E(dn(id))+' bo\'yicha',st,'st');
+    for(var k in T)T[k]+=st[k];
+  });
+  if(!ids.length)h+='<tr><td colspan="9" class="c">Bu davrda ma\'lumot yo\'q</td></tr>';
+  else h+=row('','JAMI',T,'tot');
+  return h+'</table>';
+}
+
+/* Ramkada chop etish: har bir varaq A4 ga sig'guncha kichraytiriladi */
+var PAGE_H=1030; // ≈ 277 mm (A4 balandligi − chetlar), 96 dpi
+function doPrint(title,pages,meta){
+  var go=function(qr){
+    var old=$('pgSvpFrame');if(old)old.remove();
+    var f=document.createElement('iframe');f.id='pgSvpFrame';f.setAttribute('aria-hidden','true');f.title='print';
+    f.style.cssText='position:fixed;left:-12000px;top:0;width:794px;height:1123px;border:0;opacity:0;pointer-events:none';
+    document.body.appendChild(f);
+    var body=pages.map(function(p){var f=/^<!--flow-->/.test(p);return '<div class="page"'+(f?' data-flow="1"':'')+'>'+p+'</div>';}).join('');
+    body=L(body);
+    if(qr)body=body.replace(/<span class="q">_+<\/span>/g,'<span class="q">'+qr+'</span>');
+    var d=f.contentDocument;d.open();
+    d.write('<!doctype html><html lang="uz"><head><meta charset="utf-8"><title>'+E(title)+'</title><style>'+CSS+'</style></head><body>'+body+'</body></html>');
+    d.close();
+    var w=f.contentWindow,done=false;
+    var fire=function(){if(done)return;done=true;
+      /* varaqqa sig'dirish: avval katak ichki chegarasi va yozuv kichrayadi (kenglik to'liq qoladi), oxirida masshtab */
+      var LV=[[11,2.2],[10.5,1.9],[10,1.6],[9.5,1.3],[9,1],[8.5,.8],[8,.6],[7.6,.45],[7.2,.3],[6.8,.2]];
+      try{[].forEach.call(d.querySelectorAll('.page'),function(pg){pg.style.zoom='';
+        var fl=pg.getAttribute('data-flow')==='1',ok=false;for(var i=0;i<LV.length;i++){pg.style.setProperty('--fs',LV[i][0]+'pt');pg.style.setProperty('--pd',LV[i][1]+'mm');if(pg.scrollHeight<=PAGE_H){ok=true;break;}}
+        if(fl&&!ok){var hh=pg.scrollHeight;if(PAGE_H/hh>=.85){pg.style.zoom=String(Math.floor(PAGE_H/hh*1000)/1000);return;}pg.style.setProperty('--fs','8.5pt');pg.style.setProperty('--pd','.8mm');return;}
+        var h=pg.scrollHeight;if(h>PAGE_H)pg.style.zoom=String(Math.max(.5,Math.floor(PAGE_H/h*1000)/1000));});}catch(e){}
+      if(window.__pgSvpHold){window.__pgSvpDoc=d.documentElement.outerHTML;return;}
+      var rm=function(){try{f.remove();}catch(e){}};
+      try{w.addEventListener('afterprint',function(){setTimeout(rm,400);});}catch(e){}
+      setTimeout(function(){try{w.focus();w.print();}catch(e){rm();try{printBlockedMsg();}catch(_){}}},60);
+    };
+    var imgs=[].slice.call(d.images),left=imgs.length;
+    if(!left)fire();else{imgs.forEach(function(im){if(im.complete)--left;else{im.onload=im.onerror=function(){if(--left<=0)fire();};}});if(left<=0)fire();setTimeout(fire,2500);}
+    window.__pgSvpLast={title:title,html:body};
+  };
+  var q=window.__pgQrGet;
+  if(typeof q==='function'&&meta){
+    try{toast('topMsg','🖨 Hisobot tayyorlanmoqda…','info');}catch(e){}
+    q(meta).then(function(g){go(g&&g.mid?g.mid:'');},function(){go('');});
+  }else go('');
+}
+function meta(title,from,to,cols,rows){return {kind:'hisobot',title:String(title).slice(0,140),date:from===to?fd(from):fd(from)+' – '+fd(to),note:'Chop etilgan hisobot — «Poligon nazorat» tizimidan.',cols:cols,rows:rows};}
+function rowsOf(html){try{var t=document.createElement('table');t.innerHTML=html.replace(/^<table>|<\/table>$/g,'');var r=[].slice.call(t.rows);var c=[].map.call(r[0].cells,function(x){return x.textContent.trim();});return {cols:c,rows:r.slice(1,81).filter(function(x){return x.cells.length===c.length;}).map(function(x){return [].map.call(x.cells,function(y){return y.textContent.trim();});})};}catch(e){return {};}}
+
+function allPages(p1,xt,title,from,to,src,rows){
+  var dxh='<div class="sub">DXSH kesimida (davr jami)</div>'+xt;
+  if(rows<=44)return [p1+dxh+sign()+stamp()];
+  return [p1+'<div class="note">DXSH kesimi — keyingi varaqda.</div>'+sign()+stamp(),'<!--flow-->'+head(title+' — DXSH kesimida',from,to)+(src?'<div class="per" style="margin-top:-2mm">Manba: '+src+'</div>':'')+selLine()+xt+sign()+stamp()];
+}
+/* 1) Tanlangan tuman — bitta A4 */
+function printOne(){
+  var RG=range(),from=RG.from,to=RG.to,dist=curDist(),R=svodCompute(from,to,dist);
+  var nm=dist==='all'?'Barcha tumanlar':dn(dist),title=nm+' — '+(from===to?'kunlik':'oylik')+' svod hisoboti';
+  if(dist==='all'){R=filtR(R);nm=selName();title=nm+' — '+(from===to?'kunlik':'oylik')+' svod hisoboti';
+    var X=filtX(dxCompute(from,to,'all')),d1=distTable(R,true),p1=head(title,from,to)+selLine()+kpis(R.tot,R)+'<div class="sub">Tumanlar bo\'yicha (davr jami)</div>'+d1,xt=dxTable(X);
+    var x0=rowsOf(d1),pgs=allPages(p1,xt,title,from,to,'',selIds().length+2+dxRows(X));doPrint(title,pgs,meta(title,from,to,x0.cols,x0.rows));return;}
+  var dt,p=head(title,from,to)+kpis(R.tot,R);
+  if(false){}
+  else{dt=dayTable(R);p+='<div class="sub">Kunlar bo\'yicha</div>'+dt;
+  if(Object.keys(R.byDist).length>1)p+='<div class="sub">Tumanlar bo\'yicha</div>'+distTable(R,false);
+  else p+='<div class="sub">DXSH kesimida ('+E(nm)+')</div>'+dxTable(dxCompute(from,to,dist));}
+  p+=sign()+stamp();
+  var x=rowsOf(dt);doPrint(title,[p],meta(title,from,to,x.cols,x.rows));
+}
+/* 2) Barcha tumanlar — bitta varaqda umumiy jadval */
+function printDistAll(){
+  var RG=range(),from=RG.from,to=RG.to,R=filtR(svodCompute(from,to,'all')),title=selName()+' kesimida svod hisoboti';
+  var dt=distTable(R,true),p=head(title,from,to)+selLine()+kpis(R.tot,R)+'<div class="sub">Tumanlar bo\'yicha</div>'+dt+
+    '<div class="note">Daftar − GPS: manfiy — GPSda bor-u daftarga yozilmagan reyslar, musbat — daftarda bor-u GPS tasdiqlamagan reyslar.</div>'+sign()+stamp();
+  var x=rowsOf(dt);doPrint(title,[p],meta(title,from,to,x.cols,x.rows));
+}
+/* 3) Har tuman alohida A4 */
+function printEach(){
+  var RG=range(),from=RG.from,to=RG.to,pages=[];
+  actDists().filter(function(d){return selIds().indexOf(d.id)>=0;}).forEach(function(d){
+    var R=svodCompute(from,to,d.id),title=d.name+' — '+(from===to?'kunlik':'oylik')+' svod hisoboti';
+    pages.push(head(title,from,to)+kpis(R.tot,R)+'<div class="sub">Kunlar bo\'yicha</div>'+dayTable(R)+sign()+stamp());
+  });
+  doPrint('Oylik svod — har tuman alohida',pages,meta('Oylik svod hisoboti — barcha tumanlar (har biri alohida varaq)',from,to));
+}
+/* 4) DXSH kesimida */
+function printDx(){
+  var RG=range(),from=RG.from,to=RG.to,dist=curDist(),G=dxCompute(from,to,dist);if(dist==='all')G=filtX(G);
+  var nm=dist==='all'?selName():dn(dist),title=nm+' — DXSH kesimida svod hisoboti';
+  var dt=dxTable(G),p=(dist==='all'&&dxRows(G)>44?'<!--flow-->':'')+head(title,from,to)+(dist==='all'?selLine():'')+dt+'<div class="note">Mashina — davr ichida GPS yoki daftarda uchragan mashinalar soni. DXSH mashinaning biriktirilgan DXSHsi bo\'yicha olinadi.</div>'+sign()+stamp();
+  var x=rowsOf(dt);doPrint(title,[p],meta(title,from,to,x.cols,x.rows));
+}
+
+/* ---- Solishtirish: tanlangan kun va tuman — bitta A4 ---- */
+function solData(date,dist){
+  var m3of=svodM3Index(),rows=compareDataForDate(date,dist,true),T={g:0,gM3:0,j:0,jM3:0,u:0,uM3:0,n:0,nb:0},DX={},bad=[],sur=[];
+  rows.forEach(function(r){
+    var m3=m3of(r.plate),inf=null;try{inf=mchjInfo(r.plate,null,r.dist);}catch(e){}
+    var nm=inf&&inf.name?inf.name:'',u=r.status==='bad'?Math.max(0,r.gCnt-r.jCnt):0;
+    var x=DX[nm]||(DX[nm]={name:nm,n:0,nb:0,g:0,gM3:0,j:0,jM3:0,u:0,uM3:0});
+    x.n++;x.g+=r.gCnt;x.gM3+=r.gCnt*m3;x.j+=r.jCnt;x.jM3+=r.jM3;x.u+=u;x.uM3+=u*m3;if(u)x.nb++;
+    T.n++;T.g+=r.gCnt;T.gM3+=r.gCnt*m3;T.j+=r.jCnt;T.jM3+=r.jM3;T.u+=u;T.uM3+=u*m3;if(u)T.nb++;
+    if(u)bad.push({plate:r.plate,dist:r.dist,dx:nm,g:r.gCnt,j:r.jCnt,u:u,m3:m3,uM3:u*m3,full:r.jCnt===0});
+    if(r.status==='warn'&&r.gCnt===0)sur.push({plate:r.plate,dx:nm,j:r.jCnt,jM3:r.jM3});
+  });
+  var dxs=Object.keys(DX).map(function(k){return DX[k];}).sort(function(a,b){return (!a.name)-(!b.name)||b.u-a.u||b.g-a.g||a.name.localeCompare(b.name);});
+  var ord={};dxs.forEach(function(x,i){ord[x.name]=i;});
+  bad.sort(function(a,b){return ord[a.dx]-ord[b.dx]||b.u-a.u||a.plate.localeCompare(b.plate);});
+  return {T:T,dxs:dxs,bad:bad,sur:sur};
+}
+window.__pgSolData=solData;
+function solPage(date,dist){
+  var D=solData(date,dist),T=D.T,nm=dist==='all'?'Barcha tumanlar':dn(dist),title=nm+' — GPS va daftar solishtirish hisoboti';
+  var dxn=function(n){return n?E(n):'<i>DXSH aniqlanmagan</i>';};
+  var p=head(title,date,date)+
+    '<table class="kp"><tr><td><span>GPS reys</span><b>'+N(T.g)+'</b></td><td><span>GPS m³</span><b>'+N(T.gM3)+'</b></td><td><span>Daftar reys</span><b>'+N(T.j)+'</b></td><td><span>Daftar m³</span><b>'+N(T.jM3)+'</b></td>'+
+    '<td><span>Yozilmagan reys</span><b class="neg">'+N(T.u)+'</b></td><td><span>Yozilmagan m³</span><b class="neg">'+N(T.uM3)+'</b></td><td><span>Yozilmagan mashina</span><b class="neg">'+N(T.nb)+'</b></td></tr></table>';
+  p+='<div class="sub">DXSH kesimida</div><table><tr><th>№</th><th>DXSH nomi</th><th>Mashina</th><th>GPS reys</th><th>GPS m³</th><th>Daftar reys</th><th>Daftar m³</th><th>Yozilmagan reys</th><th>Yozilmagan m³</th></tr>';
+  D.dxs.forEach(function(x,i){p+='<tr><td class="c">'+(i+1)+'</td><td>'+dxn(x.name)+'</td><td class="n">'+N(x.n)+'</td><td class="n">'+N(x.g)+'</td><td class="n">'+N(x.gM3)+'</td><td class="n">'+N(x.j)+'</td><td class="n">'+N(x.jM3)+'</td><td class="n'+(x.u?' neg':'')+'">'+N(x.u)+'</td><td class="n'+(x.u?' neg':'')+'">'+N(x.uM3)+'</td></tr>';});
+  if(!D.dxs.length)p+='<tr><td colspan="9" class="c">Bu kunda maʼlumot yoʻq</td></tr>';
+  else p+='<tr class="tot"><td></td><td>JAMI</td><td class="n">'+N(T.n)+'</td><td class="n">'+N(T.g)+'</td><td class="n">'+N(T.gM3)+'</td><td class="n">'+N(T.j)+'</td><td class="n">'+N(T.jM3)+'</td><td class="n">'+N(T.u)+'</td><td class="n">'+N(T.uM3)+'</td></tr>';
+  p+='</table>';
+  p+='<div class="sub">GPSda bor, daftarga yozilmagan mashinalar ('+N(D.bad.length)+' ta)</div>';
+  if(D.bad.length){
+    p+='<table><tr><th>№</th><th>Davlat raqami</th><th>DXSH</th>'+(dist==='all'?'<th>Tuman</th>':'')+'<th>GPS reys</th><th>Daftar reys</th><th>Yozilmagan reys</th><th>1 reys m³</th><th>Yozilmagan m³</th></tr>';
+    D.bad.forEach(function(b,i){p+='<tr><td class="c">'+(i+1)+'</td><td><b>'+E(b.plate)+'</b>'+(b.full?' <span class="neg">· daftarda yoʻq</span>':'')+'</td><td>'+dxn(b.dx)+'</td>'+(dist==='all'?'<td>'+E(dn(b.dist))+'</td>':'')+'<td class="n">'+N(b.g)+'</td><td class="n">'+N(b.j)+'</td><td class="n neg">'+N(b.u)+'</td><td class="n">'+(b.m3?N(b.m3):'—')+'</td><td class="n neg">'+N(b.uM3)+'</td></tr>';});
+    p+='</table>';
+  }else p+='<div class="note">✅ Barcha GPS qatnovlari daftarga yozilgan.</div>';
+  if(D.sur.length){p+='<div class="sub">Daftarda bor, GPSda yoʻq mashinalar ('+N(D.sur.length)+' ta)</div><table><tr><th>№</th><th>Davlat raqami</th><th>DXSH</th><th>Daftar reys</th><th>Daftar m³</th></tr>';
+    D.sur.forEach(function(b,i){p+='<tr><td class="c">'+(i+1)+'</td><td>'+E(b.plate)+'</td><td>'+dxn(b.dx)+'</td><td class="n">'+N(b.j)+'</td><td class="n">'+N(b.jM3)+'</td></tr>';});p+='</table>';}
+  p+='<div class="note">m³ — texnikalar roʻyxatidagi hajm boʻyicha. «1 reys m³» boʻsh boʻlsa, mashina hajmi roʻyxatda yoʻq.</div>'+sign()+stamp();
+  return {p:p,title:title};
+}
+function printSol(){
+  var date=(typeof CUR!=='undefined'&&CUR.date)||isoLocal(new Date()),dist=(typeof CUR!=='undefined'&&CUR.sDist)||'all',pages=[],t;
+  if(dist==='all'){actDists().filter(function(d){return !/^andijon shahar/i.test(d.name);}).forEach(function(d){var x=solPage(date,d.id);if(x)pages.push(x.p);});t='Solishtirish — barcha tumanlar (har biri alohida A4)';}
+  else{var x=solPage(date,dist);pages.push(x.p);t=x.title;}
+  doPrint(t,pages,meta(t,date,date));
+}
+window.printSolishtirish=printSol;
+
+/* ---- Oylik svod: 2 xil ko'rinish — 1) Daftar bo'yicha, 2) GPS bo'yicha (real holat) ---- */
+function printView(kind){
+  var G=kind==='gps',RG=range(),from=RG.from,to=RG.to,dist=curDist(),R=svodCompute(from,to,dist),X=dxCompute(from,to,dist);
+  if(dist==='all'){R=filtR(R);X=filtX(X);}
+  var nm=dist==='all'?selName():dn(dist),src=G?'GPS bo\'yicha (real holat)':'Kunlik daftar bo\'yicha';
+  var title=nm+' — '+(from===to?'kunlik':'oylik')+' svod hisoboti';
+  var c=G?['g','gM3','pG']:['j','jM3','pJ'],cn=G?['GPS reys','GPS m³']:['Daftar reys','Daftar m³'];
+  var veh={};Object.keys(X).forEach(function(id){Object.keys(X[id]).forEach(function(k){Object.keys(X[id][k][c[2]]).forEach(function(pp){veh[pp]=1;});});});
+  var T=R.tot,p=head(title,from,to)+'<div class="per" style="margin-top:-2mm">Manba: '+src+'</div>'+(dist==='all'?selLine():'')+
+    '<table class="kp"><tr><td><span>'+cn[0]+'</span><b>'+N(T[c[0]])+'</b></td><td><span>'+cn[1]+'</span><b>'+N(T[c[1]])+'</b></td><td><span>Mashina</span><b>'+N(Object.keys(veh).length)+'</b></td>'+(dist==='all'?'':'<td><span>Kunlar</span><b>'+N(R.days.filter(function(d){return d[c[0]];}).length)+' / '+R.days.length+'</b></td>')+'</tr></table>';
+  var dt='<table><tr><th>№</th><th>Sana</th><th>'+cn[0]+'</th><th>'+cn[1]+'</th></tr>';
+  R.days.forEach(function(d,i){dt+='<tr><td class="c">'+(i+1)+'</td><td class="c">'+fd(d.date)+'</td><td class="n">'+N(d[c[0]])+'</td><td class="n">'+N(d[c[1]])+'</td></tr>';});
+  dt+='<tr class="tot"><td></td><td>JAMI</td><td class="n">'+N(T[c[0]])+'</td><td class="n">'+N(T[c[1]])+'</td></tr></table>';
+  var ids=Object.keys(X).sort(function(a,b){return dn(a).localeCompare(dn(b));}),many=ids.length>1;
+  var xt='<table><thead><tr><th>№</th><th>DXSH nomi</th><th>Mashina</th><th>'+cn[0]+'</th><th>'+cn[1]+'</th></tr></thead>',TT={n:0,a:0,b:0};
+  ids.forEach(function(id){var D=X[id],st={n:0,a:0,b:0};
+    var list=Object.keys(D).map(function(k){return D[k];}).filter(function(x){return x[c[0]]||x[c[1]];}).sort(function(a,b){return (!a.name)-(!b.name)||b[c[0]]-a[c[0]]||a.name.localeCompare(b.name);});
+    if(!list.length)return;
+    if(many)xt+='<tr class="grp"><td colspan="5">'+E(dn(id))+'</td></tr>';
+    list.forEach(function(x,i){var n=Object.keys(x[c[2]]).length;st.n+=n;st.a+=x[c[0]];st.b+=x[c[1]];
+      xt+='<tr><td class="c">'+(i+1)+'</td><td>'+(x.name?E(x.name):'<i>DXSH aniqlanmagan</i>')+'</td><td class="n">'+N(n)+'</td><td class="n">'+N(x[c[0]])+'</td><td class="n">'+N(x[c[1]])+'</td></tr>';});
+    if(many)xt+='<tr class="st"><td></td><td>'+E(dn(id))+' bo\'yicha</td><td class="n">'+N(st.n)+'</td><td class="n">'+N(st.a)+'</td><td class="n">'+N(st.b)+'</td></tr>';
+    TT.n+=st.n;TT.a+=st.a;TT.b+=st.b;});
+  xt+='<tr class="tot"><td></td><td>JAMI</td><td class="n">'+N(TT.n)+'</td><td class="n">'+N(TT.a)+'</td><td class="n">'+N(TT.b)+'</td></tr></table>';
+  var pages=[];
+  if(dist==='all'){
+    var di='<table><tr><th>№</th><th>Tuman</th><th>'+cn[0]+'</th><th>'+cn[1]+'</th></tr>',dl=selIds();dl.sort(function(a,b){return dn(a).localeCompare(dn(b));});
+    dl.forEach(function(id,i){var b=R.byDist[id]||{};di+='<tr><td class="c">'+(i+1)+'</td><td>'+E(dn(id))+'</td><td class="n">'+N(b[c[0]])+'</td><td class="n">'+N(b[c[1]])+'</td></tr>';});
+    di+='<tr class="tot"><td></td><td>JAMI</td><td class="n">'+N(T[c[0]])+'</td><td class="n">'+N(T[c[1]])+'</td></tr></table>';
+    pages=allPages(p+'<div class="sub">Tumanlar bo\'yicha (davr jami)</div>'+di,xt,title,from,to,src,dl.length+2+dxRows(X,c));dt=di;
+  }else{
+    pages.push(p+'<div class="sub">Kunlar bo\'yicha</div>'+dt+'<div class="sub">DXSH kesimida ('+E(nm)+')</div>'+xt+sign()+stamp());
+  }
+  var x=rowsOf(dt);doPrint(title+' — '+src,pages,meta(title+' — '+src,from,to,x.cols,x.rows));
+}
+window.printSvodDaftar=function(){printView('daftar');};window.printSvodGps=function(){printView('gps');};
+window.printOylikSvod=printOne;window.printSvodDistAll=printDistAll;window.printSvodAll=printEach;window.printSvodDx=printDx;
+window.__pgSvp={sol:printSol,solPage:solPage,one:printOne,distAll:printDistAll,each:printEach,dx:printDx,dx2:dxCompute};
+
+/* tugmalar */
+function btn(id,txt,fn,after){var b=$(id);if(!b){b=document.createElement('button');b.id=id;b.type='button';b.className='btn';b.textContent=txt;after.insertAdjacentElement('afterend',b);}b.onclick=fn;return b;}
+function hook(){
+  var sc0=$('solChips');if(sc0&&!$('solPrintBtn')){var sb=document.createElement('button');sb.id='solPrintBtn';sb.type='button';sb.className='btn gold';sb.style.marginTop='10px';sb.textContent='🖨 Chop etish / PDF (tanlangan kun va tuman)';sb.onclick=printSol;sc0.insertAdjacentElement('afterend',sb);}
+  var p=$('p-oyliksvod');if(!p)return;
+  var main=p.querySelector('button[onclick="printOylikSvod()"]');if(!main)return;
+  var v1=btn('svodV1Btn','🖨 1) Daftar bo\'yicha',window.printSvodDaftar,main);v1.className='btn gold';
+  var v2=btn('svodV2Btn','🖨 2) GPS bo\'yicha (real holat)',window.printSvodGps,v1);v2.className='btn gold';
+  var a=btn('svodDistAllBtn','🖨 Barcha tumanlar (bitta varaq)',printDistAll,v2);
+  var e=$('svodAllBtn');if(e){e.onclick=printEach;}else e=btn('svodAllBtn','🖨 Hamma tumanlar (har biri alohida A4)',printEach,a);
+  btn('svodDxBtn','🖨 DXSH kesimida',printDx,e);
+  var sc=$('solChips');if(sc&&!$('solPrintBtn')){var sb=document.createElement('button');sb.id='solPrintBtn';sb.type='button';sb.className='btn gold';sb.style.marginTop='10px';sb.textContent='🖨 Chop etish / PDF (tanlangan kun va tuman)';sb.onclick=printSol;sc.insertAdjacentElement('afterend',sb);}
+  ['svodFrom','svodTo'].forEach(function(id){var i=$(id);if(i&&!i.__svpB){i.__svpB=1;i.addEventListener('blur',function(){if(!i.value){var r=range();i.value=id==='svodFrom'?r.from:r.to;try{renderOylikSvod();}catch(_){}}});}});
+}
+function picker(){
+  var p=$('p-oyliksvod'),row=p&&p.querySelector('.row.no-print');if(!row)return;
+  var box=$('svodPick');
+  if(!box){box=document.createElement('div');box.id='svodPick';box.className='card no-print';box.style.cssText='padding:10px 14px;margin:8px 0';row.insertAdjacentElement('afterend',box);
+    box.addEventListener('change',function(e){var t=e.target;if(!t||!t.dataset.id)return;var off=offIds().filter(function(x){return x!==t.dataset.id;});if(!t.checked)off.push(t.dataset.id);localStorage.setItem('pgSvodOff',JSON.stringify(off));cnt();});
+    box.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button[data-a]');if(!b)return;var a=b.getAttribute('data-a');
+      localStorage.setItem('pgSvodOff',JSON.stringify(a==='none'?actDists().map(function(d){return d.id;}):[]));draw();});}
+  function cnt(){var c=box.querySelector('.cnt');if(c)c.textContent=selIds().length+' / '+actDists().length+' ta tuman tanlangan';}
+  function draw(){var off=offIds();
+    box.innerHTML='<div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px"><b>🖨 Chop etishga kiradigan tumanlar:</b><button type="button" class="btn ghost sm" data-a="all">Hammasi</button><button type="button" class="btn ghost sm" data-a="none">Hech biri</button><span class="hint cnt" style="display:inline"></span></div><div style="display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px">'+
+      actDists().map(function(d){return '<label style="display:inline-flex;gap:6px;align-items:center;cursor:pointer;white-space:nowrap"><input type="checkbox" data-id="'+E(d.id)+'"'+(off.indexOf(d.id)<0?' checked':'')+'>'+E(d.name)+'</label>';}).join('')+'</div>';cnt();}
+  var sig=actDists().map(function(d){return d.id;}).join(',');if(box.__sig!==sig){box.__sig=sig;draw();}
+  box.style.display=curDist()==='all'?'':'none';
+}
+window.addEventListener('change',function(e){if(e.target&&e.target.id==='svodDist')picker();},true);
+setInterval(function(){try{if($('p-oyliksvod')&&$('p-oyliksvod').classList.contains('active'))picker();}catch(e){}},1500);
+hook();document.addEventListener('DOMContentLoaded',hook);window.addEventListener('load',function(){hook();setTimeout(hook,1500);});
+var tries=0,iv=setInterval(function(){hook();if(++tries>20||$('svodDxBtn')&&$('solPrintBtn')&&$('svodAllBtn')&&$('svodAllBtn').onclick===printEach)clearInterval(iv);},1000);
+})();
+</script>
 <script id="pg-tot-js">
 (function(){
 'use strict';
@@ -20207,7 +20607,9 @@ if(window.__pgTot) return;
 function $(id){return document.getElementById(id);}
 function E(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function nf(n){n=Math.round((+n||0)*10)/10;var p=String(Math.abs(n)).split('.');p[0]=p[0].replace(/\B(?=(\d{3})+(?!\d))/g,' ');return (n<0?'−':'')+p.join(',');}
-function rev(){return (window.__dbRev||0)+'|'+((DB.meta&&DB.meta.gpsMergeGap)!=null?DB.meta.gpsMergeGap:15)+'|'+Object.keys(DB.vehicles||{}).length+'|'+((DB.masterList||[]).length);}
+function segOff(pid,key){var p=$(pid);if(!p)return false;var on=p.getAttribute('data-pmseg-on');if(!on){try{on=localStorage.getItem('pgSeg_'+pid);}catch(e){}}if(!on)on=({'p-gps':'list','p-daftar':'daftar','p-sol':'xulosa'})[pid]||'';return !!on&&on!==key;}
+var RV={r:null,t:0,v:''};
+function rev(){var r=window.__dbRev||0,n=Date.now();if(RV.r===r&&n-RV.t<800)return RV.v;RV.r=r;RV.t=n;RV.v=r+'|'+((DB.meta&&DB.meta.gpsMergeGap)!=null?DB.meta.gpsMergeGap:15)+'|'+Object.keys(DB.vehicles||{}).length+'|'+((DB.masterList||[]).length);return RV.v;} /* v6: har qatorda qayta sanalmaydi */
 var M3={k:null,f:null};
 function m3of(p){
   var k=rev();
@@ -20367,6 +20769,8 @@ function gpsTotals(){
 /* ---------- 3) GPS → Oylik: oy bo'yicha GPS/daftar/yozilmagan ---------- */
 function gpsMonthTotals(){
   var box=$('gpsMonthBox');if(!box||typeof CUR==='undefined')return;
+  if(segOff('p-gps','month')){box.dataset.pgtStale='1';return;}   /* v6: «Oylik» bo'limi yopiq — ochilganda hisoblanadi */
+  box.dataset.pgtStale='';
   var ym=CUR.gMonth||monthOf(CUR.date);if(!/^\d{4}-\d{2}$/.test(ym))return;
   var rg=monthRange(ym),R=agg(rg[0],rg[1],'all'),sl='';try{sl=pmScopeLabel();}catch(e){}
   var t=aggTable(R,{scope:true,scopeLabel:sl});
@@ -20393,7 +20797,7 @@ function svodTotals(){
   var dt=$('svodDayTbl'),area=$('svodPrintArea');if(!dt||!area)return;
   var R=window.__svodLast||null;try{if(!R&&typeof __svodLast!=='undefined')R=__svodLast;}catch(e){}
   try{R=__svodLast;}catch(e){}
-  var from=$('svodFrom')&&$('svodFrom').value,to=$('svodTo')&&$('svodTo').value,dist=($('svodDist')&&$('svodDist').value)||'all';
+  var RG=window.svodRange?window.svodRange():{from:$("svodFrom")&&$("svodFrom").value,to:$("svodTo")&&$("svodTo").value},from=RG.from,to=RG.to,dist=($('svodDist')&&$('svodDist').value)||'all';
   if(!from||!to||from>to)return;
   var A=agg(from,to,dist);
   var old=dt.querySelector('tr.pgt-row');if(old)old.remove();
@@ -20433,12 +20837,13 @@ function visible(id){var e=$(id);return !!(e&&e.classList.contains('active'));}
 function refresh(){
   try{if(visible('p-daftar')){var tb=$('journalTbl');if(tb&&tb.rows.length>1&&!tb.querySelector('tfoot.pg-tot'))daftarFoot();}}catch(e){}
   try{if(visible('p-gps')&&!$('pgtGpsList'))gpsTotals();}catch(e){}
-  try{if(visible('p-gps')&&$('gpsMonthBox')&&$('gpsMonthBox').innerHTML&&!$('pgtGpsMon'))gpsMonthTotals();}catch(e){}
+  try{var gmb=$('gpsMonthBox');if(visible('p-gps')&&gmb&&gmb.innerHTML&&!segOff('p-gps','month')&&(!$('pgtGpsMon')||gmb.dataset.pgtStale==='1'))gpsMonthTotals();}catch(e){}
   try{if(visible('p-sol')&&!$('pgtSol'))solTotals();}catch(e){}
   try{if(visible('p-oyliksvod')&&$('svodDayTbl')&&$('svodDayTbl').rows.length>1&&!$('pgtSvod'))svodTotals();}catch(e){}
 }
 window.__pgTot={agg:agg,m3of:m3of,daftar:daftarFoot,gps:gpsTotals,gpsMonth:gpsMonthTotals,sol:solTotals,svod:svodTotals};
 hook();setInterval(function(){hook();refresh();},1500);
+document.addEventListener('click',function(){setTimeout(function(){try{var g=$('gpsMonthBox');if(g&&g.dataset.pgtStale==='1'&&!segOff('p-gps','month'))gpsMonthTotals();}catch(e){}},80);},true);
 })();
 </script>
 <script id="pg-dxfix-js">
@@ -20495,8 +20900,10 @@ function mismatches(){
   });
   return out;
 }
+var PS='';
 function paint(){
   var card=$('quickEntryCard');if(!card)return;
+  var ps=(window.__dbRev||0)+'|'+CUR.date+'|'+CUR.dDist;if(ps===PS&&(!$('pgDxMis')||$('pgDxMis').isConnected))return;PS=ps;   /* v6: o'zgarish bo'lmasa qayta tekshirilmaydi */
   var box=$('pgDxMis');
   var L=mismatches();
   if(!L.length){if(box)box.remove();return;}
@@ -20591,5 +20998,9 @@ window.__pgDxFix={paint:paint,onPlate:onPlate,mismatches:mismatches};
 setInterval(function(){try{wrapLookup();bind();var p=$('p-daftar');if(p&&p.classList.contains('active'))paint();var tx=$('p-texnika');if(tx&&tx.classList.contains('active'))texPanel();}catch(e){}},1200);
 bind();
 })();
+/* v6: dastur ochilgach bo'sh paytda qidiruv indekslari oldindan tayyorlanadi — birinchi qatnov qo'shish ham tez bo'ladi */
+(function(){function warm(){try{if(typeof buildOwnershipIndex==='function')buildOwnershipIndex();if(typeof allDatesGpsCkeyIndex==='function')allDatesGpsCkeyIndex();if(typeof buildMchjIndex==='function'&&typeof __mchjIndex!=='undefined'&&!__mchjIndex)__mchjIndex=buildMchjIndex();}catch(e){}}
+ var ric=window.requestIdleCallback||function(f){return setTimeout(f,200);};
+ setTimeout(function(){ric(warm,{timeout:4000});},2500);setTimeout(function(){ric(warm,{timeout:4000});},9000);})();
 </script>
 </body></html>
