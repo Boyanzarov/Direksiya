@@ -1,47 +1,34 @@
-DIREKSIYA SAYTI — YANGI DIZAYN (build 2026-12-15.190)
-====================================================
+DIREKSIYA SAYTI — 4-VERSIYA (15.12.2026)
+========================================
+O'zgargan fayllar: tizim.html, version.json (qolganlari 3-versiya bilan bir xil).
+Netlify'ga butun papkani tashlang. icons/ papkangiz o'zingizda qolsin (bu yerda yo'q).
 
-NIMA ÖZGARDI
-- index.html — yangi dizayn (binafşa-oq dashboard, yon menyu, qidiriş,
-  kunduzgi/tungi rejim, 4 til: UZ, ЎЗ, RU, EN).
-- eski.html — oldingi dizayn (saqlab qolindi).
-- "Eski dizayn" / "Yangi dizayn" tugmasi: telefon va kompyuterda işlaydi,
-  tanlov eslab qolinadi (keyingi safar şu dizayn oçiladi).
-- Lavozimlar bölimi (9 ta lavozim: vazifalari, talablar, masʼuliyati).
-- Asosiy vazifalar: direksiya nima, nima qiladi, kim bilan işlaydi,
-  poligonda bir kun; 9 ta vazifa.
-- site-data.js — vazifalar, lavozimlar, hujjatlar matni. Ikkala dizayn
-  şu fayldan oladi. Yangi lavozim qöşiş uçun LAV röyxatiga qöşiladi.
-- tizim.html — yengillaştirildi (2,0 MB → 0,86 MB siqilgan holda).
-  Excel, PDF, rasm kutubxonalari endi "lib" papkasida, kerak bölganda
-  yuklanadi va bir marta keşlanadi.
-- Telegram eslatmasi (Solişhtiriş > Telegram):
-  "Xabar yozuvi": yangi lotin yoki kirill.
-  "Xabar turi": Qisqa ogohlantiriş (standart) / Batafsil / Oldingi.
-  Muddat standart: "Bugunning özida". Rasmdagi qizil quti ham
-  xabarga mos (muddat + bildirgi).
+1) TIZIM — YANGI DIZAYN (videodagidek panel)
+   - To'q ko'k, oltin va yashil ranglar (tashkilot gerbiga mos).
+   - Salomlashish kartasi (sana, jonli soat, tezkor tugmalar) va «Texnika faolligi» o'lchagichi.
+   - Raqamlar sanab chiqadi, grafik ustunlari o'sib chiqadi.
+   - Chap menyu pastida «🕰 Eski dizayn» / «✨ Yangi dizayn» tugmasi (telefonda tepada).
+   - Qorong'i rejim va telefon ko'rinishi tekshirildi.
 
-MUHIM: "icons" papkasi bu yerda YÖQ
-   Netlify'ga papkani sudrab taşlaganda eski fayllar almaşadi.
-   icons papkasini albatta qöşing (icon-96.png, icon-192.png,
-   icon-512.png, banner.webp, login_side.webp va boşqalar).
-   Saytda .well-known yoki portal papkasi bölsa, ularni ham qöşing.
+2) JAMI QATNOV VA m³ (texnikalar ro'yxatidagi hajm bo'yicha)
+   - Kunlik daftar: jadval tagida JAMI qatnov, m³, mashina soni va DXSH kesimi.
+   - GPS → Ro'yxat: tagida jami qatnov / m³ / mashina, tuman kesimida.
+   - GPS → DXSH: har bir DXSH bo'yicha qatnov va m³, JAMI.
+   - GPS → Oylik: oy bo'yicha GPS / daftar / yozilmagan (qatnov va m³), tumanlar bo'yicha.
+   - Solishtirish → Xulosa: umumiy blok — GPS, daftar, yozilmagan (qatnov va m³);
+     «Tanlangan kun» va «Shu oy» tugmalari.
+   - Oylik svod: kunlar jadvaliga JAMI qatori + davr bo'yicha yozilmagan qatnov va m³ bloki.
+     Jami kunlar yig'indisi bilan solishtirib tekshiriladi (✅ belgisi chiqadi).
+   - Wialon → «Tuman va DXSH kesimi»: har bir qatorda m³, tuman ichida «jami» qatori, pastda Σ JAMI.
+   - Ro'yxatda hajmi yo'q mashina sanaladi, lekin «⚠️ hajmi noma'lum» deb alohida ko'rsatiladi.
 
-YUKLAŞ (Netlify)
-   1) Kompyuterdagi sayt papkasini oçing (icons turgan joy).
-   2) Şu zip içidagi hamma fayl va "lib" papkasini köçirib, eskilarini
-      almaştiring.
-   3) app.netlify.com → saytingiz → "Deploys".
-   4) Papkani "Drag and drop your site output folder here" joyiga
-      sudrab taşlang.
-   5) Tekşiring: direksiya.netlify.app (yangi dizayn), "Eski dizayn"
-      tugmasi, /tizim kiriş, Telegram böyiça bitta sinov xabari.
+3) KUNLIK DAFTAR — DXSH TUZATISHI
+   - DXSH tanlovi endi oldingi mashinadan yopishib qolmaydi.
+   - Raqam yozilishi bilan ro'yxatdagi mashinaning DXSHi va m³ o'zi qo'yiladi.
+   - Begona mashina: DXSH va m³ ni tanlasangiz, qatnov bilan birga texnikalar ro'yxatiga
+     o'zi qo'shiladi. Keyin «🚚 Texnikalar ro'yxati»da ✎ bilan o'zgartirasiz.
+   - DXSHi ro'yxatdagidan farq qiladigan eski qatorlar ko'rsatiladi va
+     «🔧 Ro'yxat bo'yicha tuzatish» tugmasi bilan bir bosishda tuzatiladi (Ortga qaytarsa bo'ladi).
+     Saqlangan qatorlar o'zi o'zgartirilmaydi.
 
-ESLATMA
-   - version.json yangilandi (2026-12-15.190): tizim bir marta özi
-     yangilanadi.
-   - Lavozim matnlari umumiy. Direksiyaning öz lavozim yöriqnomalari
-     bilan soliştirib çiqing.
-   - Maʼlumot sekin kelişining yana bir sababi — Cloudflare Worker'ning
-     bepul KV limiti. Avval berilgan worker v10.47 (KV tejash) örnatilmagan
-     bölsa, uni ham örnatish kerak.
+Eslatma: Worker faylida parol ochiq yozilgan — uni hech kimga bermang.

@@ -190,7 +190,9 @@ footer{margin-top:80px;background:var(--navy);color:#b9c8ea}footer .in{padding:2
 
 .card:focus-visible,.tkc:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .ci a.cx{color:var(--blue);font-weight:600}
-.dzp{position:fixed;right:16px;bottom:16px;z-index:50;border:0;cursor:pointer;font:700 14px system-ui,sans-serif;color:#fff;background:linear-gradient(135deg,#6d28d9,#a855f7);padding:12px 18px;border-radius:999px;box-shadow:0 12px 28px -10px #6d28d9}
+.lvx h4{margin-top:14px}.lva{display:grid;gap:3px;padding:10px 12px;border-radius:12px;background:#f5f0ff;margin-top:8px;font-size:13.5px}.lva b{font-weight:650}.lva span{color:#666}.lva a{color:#6d28d9;font-weight:600;justify-self:start}.lva.nf{background:transparent;border:1px dashed #999;color:#666}.lvc{margin-top:12px;font-size:12.5px;font-weight:700;color:#666;text-transform:uppercase}
+.dzn{border:0;cursor:pointer;margin-right:8px;font:700 13px system-ui,sans-serif;color:#0a1f44;background:linear-gradient(135deg,#f5d77a,#c8a24a);padding:9px 14px;border-radius:999px;white-space:nowrap;box-shadow:0 6px 16px -8px #c8a24a}@media(max-width:900px){.dzn{padding:9px 11px}.dzn .t{display:none}}
+.dzp{position:fixed;left:16px;bottom:16px;z-index:50;border:0;cursor:pointer;font:700 14px system-ui,sans-serif;color:#fff;background:linear-gradient(135deg,#6d28d9,#a855f7);padding:12px 18px;border-radius:999px;box-shadow:0 12px 28px -10px #6d28d9}
 .orgx{margin:0 0 22px}.orgb{background:#fff;border-radius:18px;padding:18px 20px;box-shadow:0 6px 20px rgba(10,23,51,.07);margin-bottom:14px}.orgb h3{margin-bottom:6px}.orgb p{color:#4a5672;margin-top:6px}
 .orgg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}.orgg>div{background:#fff;border-radius:16px;padding:14px 16px;box-shadow:0 6px 20px rgba(10,23,51,.06)}.orgg ul,.lvu{margin:8px 0 0 18px;color:#4a5672;font-size:14px}.orgg li,.lvu li{margin:3px 0}.lvn{margin-top:14px;font-size:13px;color:#6b7690}
 </style></head><body>
@@ -198,7 +200,7 @@ footer{margin-top:80px;background:var(--navy);color:#b9c8ea}footer .in{padding:2
   <a class="brand" href="#top"><img src="/icons/icon-96.png" width="34" height="34" alt="Çiqindi poligonlarini boşqariş direksiyasi"><div>Direksiya<small>Çiqindi poligonlari</small></div></a>
   <nav class="links" id="lk"></nav>
   <div class="lg" id="lg"></div>
-  <a class="cta" href="/tizim">🔐 <span class="t" id="loginT"></span></a><button class="burger" id="bg" aria-label="Menu">☰</button>
+  <button class="dzn" id="dzn" type="button"></button><a class="cta" href="/tizim">🔐 <span class="t" id="loginT"></span></a><button class="burger" id="bg" aria-label="Menu">☰</button>
 </div></header>
 <main>
 <div class="view on" id="v-home">
@@ -373,10 +375,10 @@ function renderStatic(){
   $('oX').innerHTML='<div class="orgb"><h3>'+E(X(ORG.what_h))+'</h3><p>'+E(X(ORG.what_p))+'</p><p>'+E(X(ORG.why_p))+'</p></div><div class="orgg">'+ORG['do'].map(function(g){return '<div><b>'+g[0]+' '+E(X(g[1]))+'</b><ul>'+g[2].map(function(b){return '<li>'+E(X(b))+'</li>'}).join('')+'</ul></div>'}).join('')+'</div>';
   $('lvH').textContent=t('nav_lav');$('lvS').textContent=t('lv_s');$('lvN').textContent=t('lv_note');
   $('lv').innerHTML=LAV.map(function(p,i){return '<div class="tkc" data-lv="'+i+'" role="button" tabindex="0" style="--c1:#7c3aed;--c2:#c4b5fd"><span class="no">'+(i+1)+'</span><div class="ic" style="font-size:30px;display:grid;place-items:center">'+p.ic+'</div><h3>'+E(X(p.t))+'</h3><p>'+E(X(p.s))+'</p><div class="bt"><span>'+E(X(p.b))+'</span><b>'+t('det')+'</b></div></div>'}).join('');
-  $('dzp').textContent=t('dz_new');
+  $('dzp').textContent=t('dz_new');$('dzn').innerHTML='✨<span class="t"> '+t('dz_new').replace('✨','').trim()+'</span>';
 }
 function openLav(i){var p=LAV[i];if(!p)return;function ul(a){return '<ul class="lvu">'+a.map(function(x){return '<li>'+E(X(x))+'</li>'}).join('')+'</ul>'}
-  $('tmb').innerHTML='<button class="x" id="tx" aria-label="'+E(t('a_close'))+'">✕</button><div class="in"><div class="meta"><span class="chip" style="background:#f1eafe;color:#6d28d9">'+p.ic+' '+t('nav_lav')+'</span></div><h3>'+E(X(p.t))+'</h3><div class="txt">'+E(X(p.s))+'\n\n'+t('lv_b')+': '+E(X(p.b))+'</div><div class="src"><h4>📋 '+t('lv_v')+'</h4>'+ul(p.v)+'<h4>🎓 '+t('lv_t')+'</h4>'+ul(p.tal)+'<h4>⚖️ '+t('lv_m')+'</h4>'+ul(p.mas)+'<p class="lvn">'+t('lv_note')+'</p></div></div>';
+  $('tmb').innerHTML='<button class="x" id="tx" aria-label="'+E(t('a_close'))+'">✕</button><div class="in"><div class="meta"><span class="chip" style="background:#f1eafe;color:#6d28d9">'+p.ic+' '+t('nav_lav')+'</span></div><h3>'+E(X(p.t))+'</h3><div class="txt">'+E(X(p.s))+'\n\n'+t('lv_b')+': '+E(X(p.b))+'</div><div class="src"><h4>📋 '+t('lv_v')+'</h4>'+ul(p.v)+'<h4>🎓 '+t('lv_t')+'</h4>'+ul(p.tal)+'<h4>⚖️ '+t('lv_m')+'</h4>'+ul(p.mas)+lavMore(p,X,E,ul)+'<p class="lvn">'+t('lv_note')+'</p></div></div>';
   $('tm').classList.add('on');document.body.style.overflow='hidden';$('tx').onclick=closeT}
 /* ---- yangiliklar ---- */
 var cnt=function(n){return n.n!=null?n.n:(n.img?1:0)};
@@ -531,7 +533,7 @@ $('cf').addEventListener('submit',function(e){e.preventDefault();var m=$('cm'),b
     if(x.ok){m.className='msg ok';m.textContent=t('ok_sent');$('ct').value=''}else{m.className='msg er';m.textContent='❌ '+(x.j.error||'')}
   }).catch(function(){m.className='msg er';m.textContent=t('e_net')}).then(function(){b.disabled=false;b.textContent=t('send')})});
 $('yr').textContent=new Date().getFullYear();
-$('dzp').onclick=function(){try{localStorage.setItem('pnDesign','new')}catch(e){}location.href='/'+(location.hash||'')};
+$('dzn').onclick=$('dzp').onclick=function(){try{localStorage.setItem('pnDesign','new')}catch(e){}location.href='/'+(location.hash||'')};
 })();
 
 </script></body></html>

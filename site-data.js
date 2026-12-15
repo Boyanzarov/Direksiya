@@ -164,6 +164,67 @@ var LAV=[
 "Сохранность материально-технических средств",
 "Safekeeping of equipment and materials"
 ]
+],
+"h": [
+[
+"Xodimlar va texnikaga iş yuzasidan topşiriq beriş",
+"Давать служебные поручения персоналу и технике",
+"To give work orders to staff and machinery"
+],
+[
+"Talabga javob bermagan çiqindi va transportni qabul qilmaslik",
+"Не принимать отходы и транспорт, не отвечающие требованиям",
+"To refuse waste and vehicles that do not meet requirements"
+],
+[
+"Intizomni buzgan xodim haqida rahbariyatga taklif kiritiş",
+"Вносить руководству предложения о нарушителях дисциплины",
+"To report staff who break discipline to management"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "Q362",
+"m": [
+"15-modda",
+"ст. 15",
+"Art. 15"
+]
+},
+{
+"k": "R3197",
+"m": [
+"79, 98-bandlar",
+"п. 79, 98",
+"items 79, 98"
+]
+},
+{
+"k": "YX",
+"m": [
+"12-modda",
+"ст. 12",
+"Art. 12"
+]
+},
+{
+"k": "MM",
+"m": [
+"23-modda",
+"ст. 23",
+"Art. 23"
+]
+}
 ]
 },
 {
@@ -244,6 +305,46 @@ var LAV=[
 "Безопасная эксплуатация сооружений и техники",
 "Safe operation of facilities and equipment"
 ]
+],
+"h": [
+[
+"Texnologik tartibni buzişni töxtatiş",
+"Останавливать нарушения технологического порядка",
+"To stop breaches of the technological procedure"
+],
+[
+"Iş xaritasi va joylaştiriş sxemasini tasdiqlaşga taklif qiliş",
+"Предлагать к утверждению карты и схемы размещения",
+"To propose work maps and placement schemes for approval"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "R3197",
+"m": [
+"64, 65, 68, 71, 72-bandlar",
+"п. 64, 65, 68, 71, 72",
+"items 64, 65, 68, 71, 72"
+]
+},
+{
+"k": "Q362",
+"m": [
+"15, 18-moddalar",
+"ст. 15, 18",
+"Arts. 15, 18"
+]
+}
 ]
 },
 {
@@ -334,6 +435,33 @@ var LAV=[
 "Порядок на территории полигона в течение смены",
 "Order on the landfill site during the shift"
 ]
+],
+"h": [
+[
+"Nosozlik va buzilişlarni darhol rahbarga yetkaziş",
+"Сразу сообщать руководителю о неисправностях и нарушениях",
+"To report faults and breaches to the manager at once"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "R3197",
+"m": [
+"65, 79-bandlar",
+"п. 65, 79",
+"items 65, 79"
+]
+}
 ]
 },
 {
@@ -409,6 +537,41 @@ var LAV=[
 "Сохранность журналов и документов",
 "Safekeeping of logs and documents"
 ]
+],
+"h": [
+[
+"Hujjati yoki yuki talabga mos kelmagan maşinani qabul qilmaslik",
+"Не принимать машину с несоответствующими документами или грузом",
+"To refuse a vehicle whose papers or load do not comply"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "R3197",
+"m": [
+"43-band",
+"п. 43",
+"item 43"
+]
+},
+{
+"k": "Q362",
+"m": [
+"15, 26-moddalar",
+"ст. 15, 26",
+"Arts. 15, 26"
+]
+}
 ]
 },
 {
@@ -474,7 +637,26 @@ var LAV=[
 "Своевременность и достоверность данных",
 "Timely and accurate data"
 ]
+],
+"h": [
+[
+"GPS va daftar maʼlumotlarini soliştirib, kamçilikni rahbarga yetkaziş",
+"Сверять данные GPS и журнала и сообщать руководителю о недочётах",
+"To compare GPS and logbook data and report gaps to the manager"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
 ]
+],
+"a": [],
+"nf": 1
 },
 {
 "ic": "🌿",
@@ -539,6 +721,46 @@ var LAV=[
 "Своевременное выявление и сообщение о нарушениях экологических требований",
 "Spotting and reporting environmental violations on time"
 ]
+],
+"h": [
+[
+"Ekologik talablar buzilganda işni töxtatişni talab qiliş",
+"Требовать остановки работ при нарушении экологических требований",
+"To demand that work stop when environmental rules are broken"
+],
+[
+"Bölinmalardan maʼlumot va hisobot söraş",
+"Запрашивать сведения и отчёты у подразделений",
+"To request information and reports from units"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "EN",
+"m": [
+"14, 19, 20-moddalar",
+"ст. 14, 19, 20",
+"Arts. 14, 19, 20"
+]
+},
+{
+"k": "Q362",
+"m": [
+"15, 22-moddalar",
+"ст. 15, 22",
+"Arts. 15, 22"
+]
+}
 ]
 },
 {
@@ -604,6 +826,46 @@ var LAV=[
 "Выполнение требований безопасности персонала",
 "Fulfilment of staff safety requirements"
 ]
+],
+"h": [
+[
+"Xavfli işni töxtatiş va xodimni işdan çetlatişni talab qiliş",
+"Останавливать опасные работы и требовать отстранения работника",
+"To stop dangerous work and require a worker's removal"
+],
+[
+"Yöriqnoma va bilim sinovlarini ötkaziş",
+"Проводить инструктажи и проверку знаний",
+"To run safety briefings and knowledge tests"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "MM",
+"m": [
+"12, 17, 23, 24-moddalar",
+"ст. 12, 17, 23, 24",
+"Arts. 12, 17, 23, 24"
+]
+},
+{
+"k": "YX",
+"m": [
+"10-modda",
+"ст. 10",
+"Art. 10"
+]
+}
 ]
 },
 {
@@ -679,6 +941,33 @@ var LAV=[
 "Качество выполненных работ",
 "Quality of work done"
 ]
+],
+"h": [
+[
+"Texnika nosoz bölsa işga çiqmaslik",
+"Не выходить на работу на неисправной технике",
+"To refuse to work on faulty machinery"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "R3197",
+"m": [
+"65, 68, 71, 72-bandlar",
+"п. 65, 68, 71, 72",
+"items 65, 68, 71, 72"
+]
+}
 ]
 },
 {
@@ -744,6 +1033,1131 @@ var LAV=[
 "Правильный расход запчастей",
 "Proper use of spare parts"
 ]
+],
+"h": [
+[
+"Taʼmir uçun zarur ehtiyot qism va asbobni talab qiliş",
+"Требовать необходимые запчасти и инструмент для ремонта",
+"To request the spare parts and tools needed for repairs"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "R3197",
+"m": [
+"65-band",
+"п. 65",
+"item 65"
+]
+},
+{
+"k": "MM",
+"m": [
+"23-modda",
+"ст. 23",
+"Art. 23"
 ]
 }
+]
+},
+{
+"ic": "🧭",
+"g": "naz",
+"t": [
+"Poligonning masʼul xizmatçisi (sanitariya zonasi nazoratçisi)",
+"Ответственный служащий полигона (контролёр санитарной зоны)",
+"Landfill duty officer (sanitary zone inspector)"
+],
+"s": [
+"Poligon atrofidagi sanitariya-himoya zonasini muntazam közdan keçiradi va kamçiliklarni bartaraf ettiradi.",
+"Регулярно осматривает санитарно-защитную зону полигона и обеспечивает устранение недостатков.",
+"Regularly inspects the landfill's sanitary protection zone and gets defects fixed."
+],
+"b": [
+"Poligon boşliğiga",
+"Начальнику полигона",
+"Landfill manager"
+],
+"v": [
+[
+"Sanitariya-himoya zonasini har ön kunda közdan keçiriş",
+"Осмотр санитарно-защитной зоны каждые десять дней",
+"Inspecting the sanitary protection zone every ten days"
+],
+[
+"Tarqalib ketgan çiqindini yiğiştirişni taşkil etiş",
+"Организация сбора разнесённых отходов",
+"Organizing clean-up of scattered waste"
+],
+[
+"Aniqlangan kamçiliklarni qayd qilib, bartaraf etilişini nazorat qiliş",
+"Фиксация выявленных недостатков и контроль их устранения",
+"Recording defects found and checking they are fixed"
+],
+[
+"Körik natijalarini rahbarga yozma maʼlum qiliş",
+"Письменный доклад руководителю о результатах осмотра",
+"Reporting inspection results to the manager in writing"
+]
+],
+"tal": [
+[
+"Örta maxsus maʼlumot",
+"Среднее специальное образование",
+"Specialized secondary education"
+],
+[
+"Poligon foydalaniş qoidalarini biliş",
+"Знание правил эксплуатации полигона",
+"Knowledge of landfill operating rules"
+]
+],
+"mas": [
+[
+"Sanitariya zonasining toza va tartibli holati",
+"Чистота и порядок в санитарной зоне",
+"A clean and orderly sanitary zone"
+],
+[
+"Körik yozuvlarining töğri va öz vaqtida yuritilişi",
+"Правильное и своевременное ведение записей осмотра",
+"Accurate and timely inspection records"
+]
+],
+"h": [
+[
+"Kamçilikni bartaraf etiş uçun xodim va texnika ajratişni söraş",
+"Запрашивать людей и технику для устранения недостатков",
+"To request staff and machinery to fix defects"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "R3197",
+"m": [
+"79-band",
+"п. 79",
+"item 79"
+]
+},
+{
+"k": "Q362",
+"m": [
+"15-modda",
+"ст. 15",
+"Art. 15"
+]
+}
+]
+},
+{
+"ic": "🚛",
+"g": "tex",
+"t": [
+"Maxsus avtotransport haydovçisi (çiqindi taşuvçi)",
+"Водитель спецавтотранспорта (мусоровоза)",
+"Special vehicle driver (waste truck)"
+],
+"s": [
+"Çiqindini belgilangan yönaliş böyiça poligonga taşiydi va tuşiriş maydonçasida böşatadi.",
+"Перевозит отходы по маршруту на полигон и разгружает на площадке разгрузки.",
+"Carries waste to the landfill on the set route and unloads it at the tipping area."
+],
+"b": [
+"Avtokolonna boşliğiga (mexanikka)",
+"Начальнику автоколонны (механику)",
+"Fleet head (mechanic)"
+],
+"v": [
+[
+"Reysdan oldin maşinaning texnik holatini tekşiriş",
+"Проверка технического состояния машины перед рейсом",
+"Checking the vehicle's condition before each trip"
+],
+[
+"Nazorat punkti va tarozidan ötib, qatnovni qayd ettiriş",
+"Проезд через КПП и весы с регистрацией рейса",
+"Passing the checkpoint and scales and getting the trip recorded"
+],
+[
+"Çiqindini faqat körsatilgan joyda tuşiriş",
+"Разгрузка отходов только в указанном месте",
+"Unloading waste only where directed"
+],
+[
+"Har bir qatnovni kunlik daftarga yoziş",
+"Запись каждого рейса в ежедневный журнал",
+"Writing every trip in the daily logbook"
+]
+],
+"tal": [
+[
+"Tegişli toifadagi haydovçilik guvohnomasi",
+"Водительское удостоверение нужной категории",
+"Driving licence of the right category"
+],
+[
+"Tibbiy körikdan ötganlik",
+"Прохождение медицинского осмотра",
+"Medical examination passed"
+]
+],
+"mas": [
+[
+"Yuk va maşinaning saqlanişi",
+"Сохранность груза и машины",
+"Safety of the load and vehicle"
+],
+[
+"Qatnovlarning daftarga töliq yozilişi",
+"Полная запись рейсов в журнал",
+"Every trip written in the logbook"
+]
+],
+"h": [
+[
+"Nosoz maşinada reysga çiqmaslik",
+"Не выезжать в рейс на неисправной машине",
+"To refuse a trip in a faulty vehicle"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "R3197",
+"m": [
+"64, 65, 66-bandlar",
+"п. 64, 65, 66",
+"items 64, 65, 66"
+]
+},
+{
+"k": "MK",
+"m": [
+"361-modda",
+"ст. 361",
+"Art. 361"
+]
+}
+]
+},
+{
+"ic": "🚧",
+"g": "naz",
+"t": [
+"Tuşiriş maydonçasi nazoratçisi (yönaltiruvçi)",
+"Контролёр площадки разгрузки (регулировщик)",
+"Tipping area controller (banksman)"
+],
+"s": [
+"Maşinalarni tuşiriş joyiga yönaltiradi va böşatiş tartibini kuzatadi.",
+"Направляет машины к месту разгрузки и следит за порядком выгрузки.",
+"Directs vehicles to the tipping point and watches the unloading order."
+],
+"b": [
+"Poligon boşliğiga",
+"Начальнику полигона",
+"Landfill manager"
+],
+"v": [
+[
+"Maşinalarni iş kartasi böyiça tuşiriş joyiga yönaltiriş",
+"Направление машин к месту разгрузки по рабочей карте",
+"Directing vehicles to the tipping point per the work map"
+],
+[
+"Tuşiriş va texnika işlaş zonasida xavfsizlikni taʼminlaş",
+"Обеспечение безопасности в зоне разгрузки и работы техники",
+"Keeping the tipping and machinery zone safe"
+],
+[
+"Taqiqlangan çiqindi kelsa, rahbarga darhol xabar beriş",
+"Немедленный доклад руководителю о запрещённых отходах",
+"Reporting prohibited waste to the manager at once"
+],
+[
+"Tuşirilgan maşinalar sonini qayd etiş",
+"Учёт количества разгрузившихся машин",
+"Counting the vehicles that unloaded"
+]
+],
+"tal": [
+[
+"Umumiy örta maʼlumot va yöriqnomadan ötganlik",
+"Общее среднее образование и пройденный инструктаж",
+"Secondary education and a completed safety briefing"
+]
+],
+"mas": [
+[
+"Tuşiriş zonasidagi tartib va xavfsizlik",
+"Порядок и безопасность в зоне разгрузки",
+"Order and safety in the tipping zone"
+]
+],
+"h": [
+[
+"Tartibni buzgan haydovçini tuşirişdan töxtatiş",
+"Останавливать разгрузку у нарушающего порядок водителя",
+"To stop a driver who breaks the rules from unloading"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "R3197",
+"m": [
+"64, 65, 66-bandlar",
+"п. 64, 65, 66",
+"items 64, 65, 66"
+]
+}
+]
+},
+{
+"ic": "🏗️",
+"g": "tex",
+"t": [
+"Ekskavator va yuklagiç maşinisti",
+"Машинист экскаватора и погрузчика",
+"Excavator and loader operator"
+],
+"s": [
+"Grunt qaziş, izolyatsiya qatlamini yotqiziş va yuklaş işlarini bajaradi.",
+"Выполняет выемку грунта, укладку изолирующего слоя и погрузочные работы.",
+"Digs soil, lays the covering layer and does loading work."
+],
+"b": [
+"Poligon boşliğiga",
+"Начальнику полигона",
+"Landfill manager"
+],
+"v": [
+[
+"Izolyatsiya uçun grunt qaziş va taşiş",
+"Выемка и перемещение грунта для изоляции",
+"Digging and moving soil for covering"
+],
+[
+"Çiqindi qatlamini grunt bilan yopiş",
+"Пересыпка слоя отходов грунтом",
+"Covering waste layers with soil"
+],
+[
+"Ariq, yöl va maydonçalarni tekislaş",
+"Планировка канав, дорог и площадок",
+"Grading ditches, roads and platforms"
+],
+[
+"Texnikaning kunlik körigi va tozaligi",
+"Ежедневный осмотр и чистота техники",
+"Daily checks and cleaning of the machine"
+]
+],
+"tal": [
+[
+"Maşinist guvohnomasi",
+"Удостоверение машиниста",
+"Operator's licence"
+],
+[
+"Tibbiy körikdan ötganlik",
+"Прохождение медицинского осмотра",
+"Medical examination passed"
+]
+],
+"mas": [
+[
+"Texnikaning soz holati va xavfsiz işlatilişi",
+"Исправность техники и безопасная работа",
+"Machine in working order and used safely"
+]
+],
+"h": [
+[
+"Xavfli şaroitda işni töxtatiş",
+"Прекращать работу в опасных условиях",
+"To stop work in dangerous conditions"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "R3197",
+"m": [
+"65, 68, 71, 72-bandlar",
+"п. 65, 68, 71, 72",
+"items 65, 68, 71, 72"
+]
+}
+]
+},
+{
+"ic": "♻️",
+"g": "tex",
+"t": [
+"Saralaş operatori",
+"Оператор сортировки",
+"Sorting operator"
+],
+"s": [
+"Kelgan çiqindidan qayta işlanadigan qismlarni ajratadi.",
+"Отделяет из поступающих отходов вторичное сырьё.",
+"Separates recyclable fractions from incoming waste."
+],
+"b": [
+"Poligon boşliğiga",
+"Начальнику полигона",
+"Landfill manager"
+],
+"v": [
+[
+"Plastmassa, qoğoz, metall va şişani alohida ajratiş",
+"Раздельный отбор пластика, бумаги, металла и стекла",
+"Sorting out plastic, paper, metal and glass"
+],
+[
+"Xavfli çiqindini aralaştirmay, alohida qöyiş",
+"Отдельное размещение опасных отходов без смешивания",
+"Keeping hazardous waste apart, unmixed"
+],
+[
+"Ajratilgan xom aşyo hajmini qayd etiş",
+"Учёт объёма отобранного сырья",
+"Recording the amount of material recovered"
+]
+],
+"tal": [
+[
+"Yöriqnomadan ötganlik, himoya vositalaridan foydalana oliş",
+"Пройденный инструктаж, умение пользоваться СИЗ",
+"Completed briefing, able to use PPE"
+]
+],
+"mas": [
+[
+"Saralaş sifati va hisob aniqligi",
+"Качество сортировки и точность учёта",
+"Sorting quality and accurate records"
+]
+],
+"h": [
+[
+"Himoya vositasi bölmasa işga kirişmaslik",
+"Не приступать к работе без СИЗ",
+"To refuse work without PPE"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "Q362",
+"m": [
+"15-modda",
+"ст. 15",
+"Art. 15"
+]
+}
+]
+},
+{
+"ic": "🧹",
+"g": "tex",
+"t": [
+"Hudud tozalovçi (sanitariya işçisi)",
+"Уборщик территории (санитарный рабочий)",
+"Site cleaner (sanitary worker)"
+],
+"s": [
+"Poligon hududi, yöllar va panjaralarni toza saqlaydi.",
+"Поддерживает чистоту территории, дорог и ограждения полигона.",
+"Keeps the landfill grounds, roads and fences clean."
+],
+"b": [
+"Poligon boşliğiga",
+"Начальнику полигона",
+"Landfill manager"
+],
+"v": [
+[
+"Şamol uçirgan çiqindini yiğiş",
+"Сбор разнесённого ветром мусора",
+"Picking up wind-blown litter"
+],
+[
+"Kiriş yöli va nazorat punkti atrofini tozalaş",
+"Уборка подъездной дороги и зоны КПП",
+"Cleaning the access road and checkpoint area"
+],
+[
+"Dezinfeksiya işlarida qatnaşiş",
+"Участие в дезинфекционных работах",
+"Helping with disinfection work"
+]
+],
+"tal": [
+[
+"Yöriqnomadan ötganlik",
+"Пройденный инструктаж",
+"Completed safety briefing"
+]
+],
+"mas": [
+[
+"Biriktirilgan hududning tozaligi",
+"Чистота закреплённого участка",
+"Cleanliness of the assigned area"
+]
+],
+"h": [
+[
+"Iş kiyimi va himoya vositalarini oliş",
+"Получать спецодежду и СИЗ",
+"To receive work clothes and PPE"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "R3197",
+"m": [
+"79-band",
+"п. 79",
+"item 79"
+]
+},
+{
+"k": "Q362",
+"m": [
+"15-modda",
+"ст. 15",
+"Art. 15"
+]
+}
+]
+},
+{
+"ic": "🛡️",
+"g": "naz",
+"t": [
+"Nazorat punkti qöriqçisi (qorovul)",
+"Охранник контрольно-пропускного пункта (сторож)",
+"Checkpoint guard (watchman)"
+],
+"s": [
+"Poligonga kiriş-çiqişni nazorat qiladi va mulkni qöriqlaydi.",
+"Контролирует въезд-выезд на полигон и охраняет имущество.",
+"Controls entry and exit and guards the property."
+],
+"b": [
+"Poligon boşliğiga",
+"Начальнику полигона",
+"Landfill manager"
+],
+"v": [
+[
+"Kirgan va çiqqan transportni qayd qiliş",
+"Регистрация въезжающего и выезжающего транспорта",
+"Logging vehicles coming in and out"
+],
+[
+"Begona şaxs va ruxsatsiz transportni kiritmaslik",
+"Недопуск посторонних лиц и транспорта",
+"Keeping out strangers and unauthorized vehicles"
+],
+[
+"Tunda hudud va texnikani qöriqlaş",
+"Ночная охрана территории и техники",
+"Guarding the site and machinery at night"
+],
+[
+"Yonğin yoki tutun sezilsa, darhol xabar beriş",
+"Немедленное оповещение при пожаре или дыме",
+"Raising the alarm at once on fire or smoke"
+]
+],
+"tal": [
+[
+"Umumiy örta maʼlumot",
+"Общее среднее образование",
+"Secondary education"
+]
+],
+"mas": [
+[
+"Kiriş-çiqiş jurnalining töğriligi",
+"Правильность журнала въезда-выезда",
+"An accurate entry and exit log"
+],
+[
+"Navbatçilik paytida mulkning butligi",
+"Сохранность имущества во время дежурства",
+"Property kept safe on shift"
+]
+],
+"h": [
+[
+"Hujjatsiz transportni töxtatiş",
+"Останавливать транспорт без документов",
+"To stop vehicles without papers"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "R3197",
+"m": [
+"43-band",
+"п. 43",
+"item 43"
+]
+},
+{
+"k": "YX",
+"m": [
+"11-modda",
+"ст. 11",
+"Art. 11"
+]
+}
+]
+},
+{
+"ic": "🧯",
+"g": "naz",
+"t": [
+"Yonğin xavfsizligi böyiça masʼul",
+"Ответственный за пожарную безопасность",
+"Fire safety officer"
+],
+"s": [
+"Poligonda yonğin oldini oliş çoralarini taşkil qiladi. Bu vazifa rahbar buyruği bilan biror xodimga yuklatiladi.",
+"Организует меры по предупреждению пожаров. Обязанность возлагается на работника приказом руководителя.",
+"Organizes fire prevention at the landfill. The duty is given to a staff member by the head's order."
+],
+"b": [
+"Poligon boşliğiga",
+"Начальнику полигона",
+"Landfill manager"
+],
+"v": [
+[
+"Birlamçi öt öçiriş vositalarini soz holda saqlaş",
+"Содержание первичных средств пожаротушения в исправности",
+"Keeping fire extinguishing equipment in working order"
+],
+[
+"Xodimlarga yonğin xavfsizligi böyiça örgatiş",
+"Обучение работников мерам пожарной безопасности",
+"Teaching staff fire safety measures"
+],
+[
+"Çiqindi yonişi va tutaşini muntazam tekşiriş",
+"Регулярная проверка на возгорание и тление отходов",
+"Checking regularly for burning or smouldering waste"
+],
+[
+"Yonğin bölsa, öt öçiriş xizmatiga darhol xabar beriş",
+"Немедленное сообщение в пожарную службу при пожаре",
+"Calling the fire service at once if a fire starts"
+]
+],
+"tal": [
+[
+"Yonğin-texnik minimumdan ötganlik",
+"Прохождение пожарно-технического минимума",
+"Completed fire safety training"
+]
+],
+"mas": [
+[
+"Öt öçiriş vositalarining sozligi va hisobga olinişi",
+"Исправность и учёт средств пожаротушения",
+"Fire equipment in order and accounted for"
+]
+],
+"h": [
+[
+"Yonğin xavfi bölsa, işni töxtatişni talab qiliş",
+"Требовать остановки работ при угрозе пожара",
+"To demand work stops when there is a fire risk"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "YX",
+"m": [
+"10, 11, 12-moddalar",
+"ст. 10, 11, 12",
+"Arts. 10, 11, 12"
+]
+}
+]
+},
+{
+"ic": "🧪",
+"g": "naz",
+"t": [
+"Laborant (ekologik monitoring)",
+"Лаборант (экологический мониторинг)",
+"Lab technician (environmental monitoring)"
+],
+"s": [
+"Poligon atrofida havo, suv va tuproq namunalarini olişda qatnaşadi.",
+"Участвует в отборе проб воздуха, воды и почвы вокруг полигона.",
+"Helps take air, water and soil samples around the landfill."
+],
+"b": [
+"Ekologga",
+"Экологу",
+"Ecologist"
+],
+"v": [
+[
+"Monitoring jadvali böyiça namuna oliş",
+"Отбор проб по графику мониторинга",
+"Taking samples on the monitoring schedule"
+],
+[
+"Namunalarni laboratoriyaga yetkaziş va natijalarni qayd etiş",
+"Доставка проб в лабораторию и учёт результатов",
+"Taking samples to the lab and recording results"
+],
+[
+"Meʼyordan oşiş holatlarini ekologga darhol yetkaziş",
+"Немедленный доклад экологу о превышениях норм",
+"Reporting limit exceedances to the ecologist at once"
+]
+],
+"tal": [
+[
+"Kimyo, biologiya yoki ekologiya böyiça örta maxsus maʼlumot",
+"Среднее специальное образование по химии, биологии или экологии",
+"Specialized secondary education in chemistry, biology or ecology"
+]
+],
+"mas": [
+[
+"Namuna oliş tartibiga rioya qiliş",
+"Соблюдение порядка отбора проб",
+"Following sampling procedure"
+],
+[
+"Natijalarning töğri qayd etilişi",
+"Правильный учёт результатов",
+"Accurate records of results"
+]
+],
+"h": [
+[
+"Namuna oliş uçun zarur jihozlarni talab qiliş",
+"Требовать оборудование для отбора проб",
+"To request sampling equipment"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "EN",
+"m": [
+"14, 20-moddalar",
+"ст. 14, 20",
+"Arts. 14, 20"
+]
+}
+]
+},
+{
+"ic": "⚡",
+"g": "tex",
+"t": [
+"Elektromontyor",
+"Электромонтёр",
+"Electrician"
+],
+"s": [
+"Poligondagi elektr tarmoqlari, yoritiş va tarozining elektr taʼminotini işlatadi.",
+"Обслуживает электросети, освещение и электропитание весов полигона.",
+"Maintains the site's power lines, lighting and the scales' power supply."
+],
+"b": [
+"Boş muhandisga",
+"Главному инженеру",
+"Chief engineer"
+],
+"v": [
+[
+"Yoritiş va elektr jihozlarini soz saqlaş",
+"Поддержание освещения и электрооборудования в исправности",
+"Keeping lighting and electrical equipment working"
+],
+[
+"Tarozi, kamera va nazorat punkti uzluksiz elektr bilan taʼminlanişi",
+"Бесперебойное электропитание весов, камер и КПП",
+"Uninterrupted power for scales, cameras and checkpoint"
+],
+[
+"Elektr xavfsizligi qoidalariga rioya qiliş",
+"Соблюдение правил электробезопасности",
+"Following electrical safety rules"
+]
+],
+"tal": [
+[
+"Elektr xavfsizligi böyiça ruxsat guruhi",
+"Группа допуска по электробезопасности",
+"Electrical safety clearance"
+],
+[
+"Örta maxsus texnik maʼlumot",
+"Среднее специальное техническое образование",
+"Specialized secondary technical education"
+]
+],
+"mas": [
+[
+"Elektr tarmoğining soz va xavfsiz holati",
+"Исправное и безопасное состояние электросети",
+"Power network in safe working order"
+]
+],
+"h": [
+[
+"Xavfli elektr jihozini öçirib qöyiş",
+"Отключать опасное электрооборудование",
+"To switch off dangerous electrical equipment"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [],
+"nf": 1
+},
+{
+"ic": "📊",
+"g": "boss",
+"t": [
+"Hisobçi (buxgalter)",
+"Бухгалтер",
+"Accountant"
+],
+"s": [
+"Moliya, iş haqi va moddiy boyliklar hisobini yuritadi.",
+"Ведёт учёт финансов, зарплаты и материальных ценностей.",
+"Keeps the accounts for finance, pay and material assets."
+],
+"b": [
+"Direksiya rahbariyatiga",
+"Руководству Дирекции",
+"Directorate management"
+],
+"v": [
+[
+"Iş haqi va tölovlarni hisoblaş",
+"Начисление зарплаты и выплат",
+"Calculating pay and payments"
+],
+[
+"Yoqilği va ehtiyot qismlar hisobini yuritiş",
+"Учёт топлива и запчастей",
+"Keeping fuel and spare-parts accounts"
+],
+[
+"Hisobotlarni muddatida topşiriş",
+"Своевременная сдача отчётности",
+"Filing reports on time"
+]
+],
+"tal": [
+[
+"Iqtisodiy yoki buxgalteriya böyiça oliy maʼlumot",
+"Высшее экономическое или бухгалтерское образование",
+"Higher education in economics or accounting"
+]
+],
+"mas": [
+[
+"Hisob va hisobotlarning töğriligi",
+"Правильность учёта и отчётности",
+"Accurate accounts and reports"
+]
+],
+"h": [
+[
+"Hisob uçun zarur hujjatlarni bölinmalardan talab qiliş",
+"Требовать от подразделений документы для учёта",
+"To request accounting documents from units"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [],
+"nf": 1
+},
+{
+"ic": "🗂️",
+"g": "boss",
+"t": [
+"Kadrlar böyiça inspektor",
+"Инспектор по кадрам",
+"HR officer"
+],
+"s": [
+"Xodimlarni işga qabul qiliş, köçiriş va böşatiş hujjatlarini yuritadi.",
+"Оформляет приём, перевод и увольнение работников.",
+"Handles hiring, transfer and dismissal papers."
+],
+"b": [
+"Direksiya rahbariyatiga",
+"Руководству Дирекции",
+"Directorate management"
+],
+"v": [
+[
+"Mehnat şartnomalari va buyruqlarni rasmiylaştiriş",
+"Оформление трудовых договоров и приказов",
+"Drawing up employment contracts and orders"
+],
+[
+"Xodimlarning şaxsiy işlari va taʼtillar jadvalini yuritiş",
+"Ведение личных дел и графика отпусков",
+"Keeping personnel files and the leave schedule"
+],
+[
+"Tibbiy körik va öqişlar muddatini kuzatiş",
+"Контроль сроков медосмотров и обучения",
+"Tracking medical check and training deadlines"
+]
+],
+"tal": [
+[
+"Oliy maʼlumot, mehnat qonunçiligini biliş",
+"Высшее образование, знание трудового законодательства",
+"Higher education, knowledge of labour law"
+]
+],
+"mas": [
+[
+"Kadrlar hujjatlarining töğri va maxfiy saqlanişi",
+"Правильное и конфиденциальное хранение кадровых документов",
+"Personnel records kept correctly and confidentially"
+]
+],
+"h": [
+[
+"Bölinmalardan kadrlar maʼlumotini söraş",
+"Запрашивать кадровые сведения у подразделений",
+"To request personnel information from units"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [
+{
+"k": "MK",
+"m": [
+"361-modda",
+"ст. 361",
+"Art. 361"
+]
+}
+],
+"nf": 1
+},
+{
+"ic": "⚖️",
+"g": "boss",
+"t": [
+"Yuriskonsult",
+"Юрисконсульт",
+"Legal adviser"
+],
+"s": [
+"Direksiya faoliyatining qonunga mosligini taʼminlaydi va şartnomalarni tayyorlaydi.",
+"Обеспечивает законность деятельности Дирекции и готовит договоры.",
+"Keeps the Directorate's work lawful and prepares contracts."
+],
+"b": [
+"Direksiya rahbariyatiga",
+"Руководству Дирекции",
+"Directorate management"
+],
+"v": [
+[
+"Şartnoma va buyruq loyihalarini huquqiy tekşiriş",
+"Правовая экспертиза проектов договоров и приказов",
+"Legal review of draft contracts and orders"
+],
+[
+"Talabnoma va daʼvo işlarini yuritiş",
+"Ведение претензионной и исковой работы",
+"Handling claims and lawsuits"
+],
+[
+"Xodimlarga qonunçilik özgarişlari haqida tuşuntiriş",
+"Разъяснение изменений законодательства работникам",
+"Explaining changes in the law to staff"
+]
+],
+"tal": [
+[
+"Oliy yuridik maʼlumot",
+"Высшее юридическое образование",
+"Higher legal education"
+]
+],
+"mas": [
+[
+"Huquqiy xulosalarning töğriligi",
+"Правильность правовых заключений",
+"Correct legal opinions"
+]
+],
+"h": [
+[
+"Qonunga zid hujjatni vizalamaslik",
+"Не визировать документы, противоречащие закону",
+"To refuse to sign off unlawful documents"
+],
+[
+"Xavfsiz mehnat şaroiti va bepul şaxsiy himoya vositalari bilan taʼminlaniş",
+"Обеспечение безопасными условиями труда и бесплатными средствами индивидуальной защиты",
+"To be provided with safe working conditions and free personal protective equipment"
+],
+[
+"Işni yaxşilaş böyiça takliflar kiritiş",
+"Вносить предложения по улучшению работы",
+"To make proposals for improving the work"
+]
+],
+"a": [],
+"nf": 1
+}
 ];
+var LAVSRC={"Q362": {"n": ["“Çiqindilar töğrisida”gi Qonun", "Закон «Об отходах»", "Law “On Waste”"], "no": "362-II", "d": "05.04.2002", "u": "https://lex.uz/docs/-42423"}, "R3197": {"n": ["Qattiq maişiy çiqindi poligonlarini loyihalaştiriş va ulardan foydalaniş böyiça yöriqnoma", "Инструкция по проектированию и эксплуатации полигонов твёрдых бытовых отходов", "Instruction on the design and operation of solid household waste landfills"], "no": "reg. № 3197", "d": "19.11.2019", "u": "https://lex.uz/acts/-4600882"}, "MM": {"n": ["“Mehnatni muhofaza qiliş töğrisida”gi Qonun", "Закон «Об охране труда»", "Law “On Labour Protection”"], "no": "O'RQ-410", "d": "22.09.2016", "u": "https://lex.uz/docs/-3031427"}, "MK": {"n": ["Mehnat kodeksi", "Трудовой кодекс", "Labour Code"], "no": "O'RQ-798", "d": "28.10.2022", "u": "https://lex.uz/docs/-6257288"}, "EN": {"n": ["“Ekologik nazorat töğrisida”gi Qonun", "Закон «Об экологическом контроле»", "Law “On Environmental Control”"], "no": "O'RQ-363", "d": "27.12.2013", "u": "https://lex.uz/docs/-2304953"}, "YX": {"n": ["“Yonğin xavfsizligi töğrisida”gi Qonun", "Закон «О пожарной безопасности»", "Law “On Fire Safety”"], "no": "O'RQ-226", "d": "30.09.2009", "u": "https://lex.uz/docs/-1521661"}};
+var LAVCOM=[{"k": "MK", "m": ["21, 22, 312, 341, 361-moddalar", "ст. 21, 22, 312, 341, 361", "Arts. 21, 22, 312, 341, 361"]}, {"k": "MM", "m": ["18, 22, 24-moddalar", "ст. 18, 22, 24", "Arts. 18, 22, 24"]}];
+
+var LAVUI={h:["Huquqlari","Права","Rights"],a:["Rasmiy asosi","Правовая основа","Legal basis"],c:["Barça lavozimlar uçun umumiy asos","Общая основа для всех должностей","Common basis for all positions"],nf:["Bu lavozim uçun alohida normativ hujjat topilmadi. Lavozim umumiy mehnat qonunçiligi va direksiyaning içki yöriqnomasi asosida işlaydi.","Отдельный нормативный документ для этой должности не найден. Должность работает на основе общего трудового законодательства и внутренней инструкции Дирекции.","No separate legal document was found for this position. It works under general labour law and the Directorate's internal instruction."]};
+function lavMore(p,X,E,ul){
+ function doc(o){var s=LAVSRC[o.k];if(!s)return '';return '<div class="lva"><b>'+E(X(s.n))+'</b><span>'+E(s.no)+', '+E(s.d)+' · '+E(X(o.m))+'</span><a href="'+E(s.u)+'" target="_blank" rel="noopener">lex.uz ↗</a></div>'}
+ var h='';
+ if(p.h&&p.h.length)h+='<div class="sec lvx"><h4>✋ '+E(X(LAVUI.h))+'</h4>'+ul(p.h)+'</div>';
+ h+='<div class="sec lvx"><h4>📜 '+E(X(LAVUI.a))+'</h4>'+((p.a||[]).map(doc).join(''))+(p.nf?'<div class="lva nf">'+E(X(LAVUI.nf))+'</div>':'')+'<div class="lvc">'+E(X(LAVUI.c))+':</div>'+LAVCOM.map(doc).join('')+'</div>';
+ return h}

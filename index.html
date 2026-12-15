@@ -147,6 +147,7 @@ h3.t2:before{content:"";width:6px;height:20px;border-radius:4px;background:linea
 .dg{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
 .dg .pn h4{display:flex;align-items:center;gap:12px;margin-bottom:10px}
 .dg .pn h4 span{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--pl);font-size:20px}
+.lva{display:grid;gap:3px;padding:10px 12px;border-radius:12px;background:var(--pl);margin-top:8px;font-size:13.5px}.lva b{color:var(--tx);font-weight:650}.lva span{color:var(--mut)}.lva a{color:var(--p);font-weight:600;text-decoration:none;justify-self:start}.lva.nf{background:transparent;border:1px dashed var(--mut);color:var(--mut)}.lvc{margin-top:12px;font-size:12.5px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
 ul.ck{list-style:none;display:grid;gap:7px}ul.ck li{position:relative;padding-left:24px;font-size:14px;color:var(--mut)}
 ul.ck li:before{content:"";position:absolute;left:2px;top:6px;width:12px;height:12px;border-radius:4px;background:linear-gradient(135deg,var(--p),var(--p2));box-shadow:0 0 0 3px var(--pl)}
 .tk{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
@@ -561,7 +562,7 @@ function openLav(i){var p=LAV[i];if(!p)return;var G={boss:'lg_boss',tex:'lg_tex'
  function ul(a){return '<ul class="ck">'+a.map(function(x){return '<li>'+E(X(x))+'</li>'}).join('')+'</ul>'}
  $('tmb').innerHTML='<button class="x" id="tx" aria-label="'+E(t('a_close'))+'">✕</button><div class="in"><div class="lvh"><span class="av">'+p.ic+'</span><div><span class="chip">'+t(G[p.g])+'</span><h3 style="margin-top:8px">'+E(X(p.t))+'</h3></div></div>'
   +'<p style="color:var(--mut);margin-top:12px">'+E(X(p.s))+'</p><div class="meta" style="margin-top:10px"><b style="color:var(--tx)">'+t('lv_b')+':</b> '+E(X(p.b))+'</div>'
-  +'<div class="sec"><h4>📋 '+t('lv_v')+'</h4>'+ul(p.v)+'</div><div class="sec"><h4>🎓 '+t('lv_t')+'</h4>'+ul(p.tal)+'</div><div class="sec"><h4>⚖️ '+t('lv_m')+'</h4>'+ul(p.mas)+'</div><div class="note">'+t('lv_note')+'</div></div>';
+  +'<div class="sec"><h4>📋 '+t('lv_v')+'</h4>'+ul(p.v)+'</div><div class="sec"><h4>🎓 '+t('lv_t')+'</h4>'+ul(p.tal)+'</div><div class="sec"><h4>⚖️ '+t('lv_m')+'</h4>'+ul(p.mas)+'</div>'+lavMore(p,X,E,ul)+'<div class="note">'+t('lv_note')+'</div></div>';
  openT()}
 function openT(){$('tm').classList.add('on');$('tm').scrollTop=0;lock(1);$('tx').onclick=closeT}
 function closeT(){$('tm').classList.remove('on');if(!$('md').classList.contains('on'))lock(0)}
