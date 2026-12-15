@@ -1,3 +1,15 @@
+7.4-versiya (16.12.2026)
+- Tuzatildi: chop etishdagi «DXSH kesimida» va «Solishtirish» varaqlari DXSHni endi kunlik daftar
+  QATORIDA tanlangan DXSHdan oladi (daftar ekranidagi bilan bir xil). Avval faqat texnikalar
+  ro'yxatiga qarardi, shuning uchun harfsiz «682» kabi raqam boshqa tumandagi DXSHga (Fiorenzo)
+  qo'shilib ketardi.
+- Yangi: Oylik svodda «🔎 DXSH tekshiruvi» tugmasi. Tanlangan davr va tuman(lar) bo'yicha har bir
+  tumanda qaysi DXSH borligini ko'rsatadi. Qatorni bossangiz mashinalar va sanalar ochiladi.
+  Shu yerda: DXSHni boshqasiga o'tkazish (xohlasangiz texnikalar ro'yxatida ham), daftar qatorini
+  boshqa tumanga ko'chirish yoki o'chirish mumkin. Har biri tasdiq so'raydi, Ctrl+Z bilan qaytadi.
+- «Faqat shubhalilar» belgisi: DXSH boshqa tumanga biriktirilgan yoki aniqlanmagan (qizil),
+  GPS yo'q faqat daftar yoki tumanda faqat 1 ta mashina (sariq).
+
 7.3-versiya (16.12.2026)
 - Oylik svod, «Barcha tumanlar» tanlanganda: chop etishga kiradigan tumanlarni belgilash (Hammasi / Hech biri).
   Belgilanmagan tumanlar jami, tumanlar jadvali va DXSH kesimiga kirmaydi; sarlavhada qaysi tumanlar ekani yoziladi.

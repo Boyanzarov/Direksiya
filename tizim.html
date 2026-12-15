@@ -4,7 +4,7 @@
 window.setInterval=function(fn,ms){var a=[].slice.call(arguments,2);
 if(typeof fn!=='function'||!(ms>=300&&ms<=3000))return oi.apply(window,arguments);
 var skip=0;return oi(function(){if(document.hidden&&skip<20){skip++;return;}
-if(performance.now()-last<1000&&skip<5){skip++;return;}skip=0;return fn.apply(this,a);},ms);};})();</script><script id="pgSkipLp-early">try{if(sessionStorage.getItem("pgEntered")==="1"){var s=document.createElement("style");s.id="pgSkipLp";s.textContent="#lockOverlay{display:none!important}";document.head.appendChild(s);}}catch(e){}</script><style id="pm-pre-css">html.pm-pre #p-gps>*:not(.pm-soff),html.pm-pre #p-tashrif>*:not(.pm-soff),html.pm-pre #dayList{display:none!important}html.pm-pre body::before{content:"⏳ Yuklanmoqda…";position:fixed;inset:0;z-index:50000;display:flex;align-items:center;justify-content:center;background:#eef6f1;color:#1d6b4a;font:600 18px system-ui,sans-serif}</style><script id="pm-pre-js">try{if(localStorage.getItem("pgWasStaff")==="1")document.documentElement.classList.add("pm-pre");setTimeout(function(){document.documentElement.classList.remove("pm-pre");},20000);}catch(e){}</script><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#071226"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Poligon"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-icon" href="/icons/icon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/icons/icon-96.png"><link rel="shortcut icon" href="/icons/icon-96.png"><script id="shadow-open">(function(){try{var as=Element.prototype.attachShadow;Element.prototype.attachShadow=function(o){o=Object.assign({},o||{});o.mode="open";return as.call(this,o);};}catch(e){}})();</script><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!--PGHEAD--><link rel="preconnect" href="https://www.gstatic.com" crossorigin><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js"><script>(function(){var B="2026-12-16.330";window.__PG_BUILD=B;
+if(performance.now()-last<1000&&skip<5){skip++;return;}skip=0;return fn.apply(this,a);},ms);};})();</script><script id="pgSkipLp-early">try{if(sessionStorage.getItem("pgEntered")==="1"){var s=document.createElement("style");s.id="pgSkipLp";s.textContent="#lockOverlay{display:none!important}";document.head.appendChild(s);}}catch(e){}</script><style id="pm-pre-css">html.pm-pre #p-gps>*:not(.pm-soff),html.pm-pre #p-tashrif>*:not(.pm-soff),html.pm-pre #dayList{display:none!important}html.pm-pre body::before{content:"⏳ Yuklanmoqda…";position:fixed;inset:0;z-index:50000;display:flex;align-items:center;justify-content:center;background:#eef6f1;color:#1d6b4a;font:600 18px system-ui,sans-serif}</style><script id="pm-pre-js">try{if(localStorage.getItem("pgWasStaff")==="1")document.documentElement.classList.add("pm-pre");setTimeout(function(){document.documentElement.classList.remove("pm-pre");},20000);}catch(e){}</script><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#071226"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Poligon"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><link rel="apple-touch-icon" href="/icons/icon-192.png"><link rel="icon" type="image/png" sizes="96x96" href="/icons/icon-96.png"><link rel="shortcut icon" href="/icons/icon-96.png"><script id="shadow-open">(function(){try{var as=Element.prototype.attachShadow;Element.prototype.attachShadow=function(o){o=Object.assign({},o||{});o.mode="open";return as.call(this,o);};}catch(e){}})();</script><meta http-equiv="Cache-Control" content="no-cache, must-revalidate"><!--PGHEAD--><link rel="preconnect" href="https://www.gstatic.com" crossorigin><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js"><link rel="modulepreload" href="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js"><script>(function(){var B="2026-12-16.340";window.__PG_BUILD=B;
 try{if(localStorage.getItem("pg_build")!==B){(function(){try{if("serviceWorker" in navigator){navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister();});}).catch(function(){});}
 if(window.caches&&caches.keys){caches.keys().then(function(ks){ks.forEach(function(k){caches.delete(k);});}).catch(function(){});}}catch(e){}
 })();}}catch(e){}
@@ -20354,6 +20354,19 @@ function distTable(R,all){
   return h+'</table>';
 }
 
+
+/* v7.4: DXSH — avval daftar QATORIDA tanlangan DXSH (kunlik daftar ekranidagi bilan bir xil),
+   bo'lmasa texnikalar ro'yxatidan. Avval chop etish faqat ro'yxatga qarardi (Fiorenzo xatosi). */
+var JX={k:-1,v:{}};
+function jIdx(date,dist){var rv=window.__dbRev||0;if(JX.k!==rv){JX.k=rv;JX.v={};}var kk=date+'|'+dist;if(JX.v[kk])return JX.v[kk];
+  var M={};(((DB.journal[date]||{})[dist])||[]).forEach(function(r){if(!r)return;var c='';try{c=ckey(r.plate);}catch(e){}if(!c)return;(M[c]=M[c]||[]).push(r);});return JX.v[kk]=M;}
+function jRowsFor(date,dist,plate){var c='';try{c=ckey(plate);}catch(e){}if(!c)return [];var A=jIdx(date,dist)[c]||[],l='';try{l=plateLetters(plate);}catch(e){}
+  if(!l)return A;return A.filter(function(r){var x='';try{x=plateLetters(r.plate);}catch(e){}return !x||x===l;});}
+function mchjById(id){return (DB.mchj||[]).find(function(m){return m.id===id;})||null;}
+function rowDx(date,dist,plate){var cnt={},best='',bn=0;jRowsFor(date,dist,plate).forEach(function(r){if(r.dxshId){cnt[r.dxshId]=(cnt[r.dxshId]||0)+1;if(cnt[r.dxshId]>bn){bn=cnt[r.dxshId];best=r.dxshId;}}});
+  var m=best?mchjById(best):null;if(m)return {m:m,src:'row'};
+  try{m=mchjForPlate(plate,dist);}catch(e){m=null;}return {m:m,src:m?'list':''};}
+window.__pgRowDx=rowDx;
 /* DXSH kesimi: har bir solishtirish qatori (mashina+tuman) o'z DXSHsiga qo'shiladi */
 var DXC={k:'',v:null};
 function dxCompute(from,to,dist){
@@ -20363,10 +20376,11 @@ function dxCompute(from,to,dist){
     var jd=DB.journal[date],hasJ=!!jd&&Object.keys(jd).some(function(k){return (jd[k]||[]).length;});
     if(!hasJ&&!(DB.gps[date]||[]).length)return;
     compareDataForDate(date,dist,true).forEach(function(r){
-      var inf=null;try{inf=mchjInfo(r.plate,null,r.dist);}catch(e){}
-      var nm=inf&&inf.name?inf.name:'';
-      var D=G[r.dist]||(G[r.dist]={});var x=D[nm]||(D[nm]={name:nm,pl:{},pG:{},pJ:{},g:0,gM3:0,j:0,jM3:0,miss:0,missM3:0,extra:0});
-      x.pl[normPlate(r.plate)]=1;if(r.gCnt)x.pG[normPlate(r.plate)]=1;if(r.jCnt)x.pJ[normPlate(r.plate)]=1;x.g+=r.gCnt;x.gM3+=r.gCnt*m3of(r.plate);x.j+=r.jCnt;x.jM3+=r.jM3;
+      var rd=rowDx(date,r.dist,r.plate),mm=rd.m,nm=mm&&mm.name?mm.name:'';
+      var D=G[r.dist]||(G[r.dist]={});var x=D[nm]||(D[nm]={name:nm,ids:{},tum:{},pl:{},pG:{},pJ:{},det:{},g:0,gM3:0,j:0,jM3:0,miss:0,missM3:0,extra:0});
+      var pk=normPlate(r.plate);if(mm){x.ids[mm.id]=1;if(mm.tumanId)x.tum[mm.tumanId]=1;}
+      x.pl[pk]=1;if(r.gCnt)x.pG[pk]=1;if(r.jCnt)x.pJ[pk]=1;x.g+=r.gCnt;x.gM3+=r.gCnt*m3of(r.plate);x.j+=r.jCnt;x.jM3+=r.jM3;
+      var dt=x.det[pk]||(x.det[pk]={plate:r.plate,src:{},dates:{},g:0,j:0});dt.src[rd.src||'none']=1;dt.g+=r.gCnt;dt.j+=r.jCnt;dt.dates[date]={g:r.gCnt,j:r.jCnt,jM3:r.jM3};
       if(r.status==='bad'){x.miss+=r.gCnt-r.jCnt;x.missM3+=(r.gCnt-r.jCnt)*m3of(r.plate);}else if(r.status==='warn')x.extra+=r.jCnt-r.gCnt;
     });
   });
@@ -20479,8 +20493,8 @@ function printDx(){
 function solData(date,dist){
   var m3of=svodM3Index(),rows=compareDataForDate(date,dist,true),T={g:0,gM3:0,j:0,jM3:0,u:0,uM3:0,n:0,nb:0},DX={},bad=[],sur=[];
   rows.forEach(function(r){
-    var m3=m3of(r.plate),inf=null;try{inf=mchjInfo(r.plate,null,r.dist);}catch(e){}
-    var nm=inf&&inf.name?inf.name:'',u=r.status==='bad'?Math.max(0,r.gCnt-r.jCnt):0;
+    var m3=m3of(r.plate),rd=rowDx(date,r.dist,r.plate);
+    var nm=rd.m&&rd.m.name?rd.m.name:'',u=r.status==='bad'?Math.max(0,r.gCnt-r.jCnt):0;
     var x=DX[nm]||(DX[nm]={name:nm,n:0,nb:0,g:0,gM3:0,j:0,jM3:0,u:0,uM3:0});
     x.n++;x.g+=r.gCnt;x.gM3+=r.gCnt*m3;x.j+=r.jCnt;x.jM3+=r.jM3;x.u+=u;x.uM3+=u*m3;if(u)x.nb++;
     T.n++;T.g+=r.gCnt;T.gM3+=r.gCnt*m3;T.j+=r.jCnt;T.jM3+=r.jM3;T.u+=u;T.uM3+=u*m3;if(u)T.nb++;
@@ -20562,6 +20576,95 @@ window.printSvodDaftar=function(){printView('daftar');};window.printSvodGps=func
 window.printOylikSvod=printOne;window.printSvodDistAll=printDistAll;window.printSvodAll=printEach;window.printSvodDx=printDx;
 window.__pgSvp={sol:printSol,solPage:solPage,one:printOne,distAll:printDistAll,each:printEach,dx:printDx,dx2:dxCompute};
 
+/* ---- v7.4: 🔎 DXSH tekshiruvi — qaysi tumanga qaysi DXSH qo'shilgan, mashina va sanalari bilan.
+   Noto'g'ri qo'shilganini shu yerning o'zida boshqa DXSHga o'tkazish, boshqa tumanga ko'chirish
+   yoki daftar qatorini o'chirish mumkin (har biri tasdiqlanadi, Ctrl+Z bilan qaytadi). ---- */
+var DK={open:{},only:false};
+function dkDists(){var c=curDist();return c==='all'?selIds():[c];}
+function dkFlags(dist,x){var f=[];
+  if(!x.name){f.push(['DXSH aniqlanmagan','b']);return f;}
+  var tm=Object.keys(x.tum);if(tm.length&&tm.indexOf(dist)<0)f.push(['DXSH boshqa tumanga biriktirilgan: '+tm.map(dn).join(', '),'b']);
+  if(!x.g&&x.j)f.push(['GPS yo\'q, faqat daftar','w']);
+  if(Object.keys(x.pl).length===1)f.push(['Faqat 1 ta mashina','w']);
+  return f;}
+function dkData(){var r=range(),G=dxCompute(r.from,r.to,curDist()==='all'?'all':curDist()),out=[];
+  dkDists().forEach(function(id){var D=G[id];if(!D)return;Object.keys(D).forEach(function(k){var x=D[k],fl=dkFlags(id,x);out.push({dist:id,x:x,fl:fl,bad:fl.some(function(f){return f[1]==='b';}),sus:fl.length>0});});});
+  out.sort(function(a,b){return dn(a.dist).localeCompare(dn(b.dist))||(b.bad-a.bad)||(b.sus-a.sus)||a.x.name.localeCompare(b.x.name);});
+  return {r:r,list:out};}
+function dkOpts(dist,cur){var A=(DB.mchj||[]).slice().sort(function(a,b){return ((b.tumanId===dist)-(a.tumanId===dist))||String(a.name).localeCompare(String(b.name));});
+  return '<option value="">— DXSH tanlang —</option>'+A.map(function(m){return '<option value="'+E(m.id)+'"'+(m.id===cur?' selected':'')+'>'+E(m.name)+(m.tumanId?' ('+E(dn(m.tumanId))+')':'')+'</option>';}).join('');}
+function dkDistOpts(dist){return '<option value="">— tuman —</option>'+actDists().filter(function(d){return d.id!==dist;}).map(function(d){return '<option value="'+E(d.id)+'">'+E(d.name)+'</option>';}).join('');}
+function dkBody(){var D=dkData(),L0=D.list,sh=DK.only?L0.filter(function(o){return o.sus;}):L0,nS=L0.filter(function(o){return o.sus;}).length,nB=L0.filter(function(o){return o.bad;}).length;
+  var h='<div class="dk-top"><b>'+E(period(D.r.from,D.r.to))+'</b> · '+E(dkDists().length===1?dn(dkDists()[0]):dkDists().length+' ta tuman')+
+    '<label class="dk-chk"><input type="checkbox" id="dkOnly"'+(DK.only?' checked':'')+'> Faqat shubhalilar ('+nS+')</label></div>'+
+    '<div class="dk-hint">Qatorni bosing — shu DXSH ostidagi mashinalar va sanalar ochiladi. <span class="dk-b">Qizil</span> — aniq xato bo\'lishi mumkin (DXSH boshqa tumanga biriktirilgan yoki aniqlanmagan), <span class="dk-w">sariq</span> — tekshirib ko\'ring. Hozir: '+nB+' ta qizil, '+(nS-nB)+' ta sariq.</div>';
+  if(!sh.length)return h+'<div class="dk-empty">'+(DK.only?'Shubhali DXSH topilmadi ✅':'Bu davrda ma\'lumot yo\'q')+'</div>';
+  h+='<table class="dk-t"><thead><tr><th>Tuman</th><th>DXSH</th><th>Mashina</th><th>GPS reys</th><th>Daftar reys</th><th>Belgi</th></tr></thead><tbody>';
+  sh.forEach(function(o){var x=o.x,key=o.dist+'|'+x.name,op=!!DK.open[key];
+    h+='<tr class="dk-r'+(o.bad?' dk-rb':o.sus?' dk-rw':'')+'" data-dk="'+E(key)+'"><td>'+E(dn(o.dist))+'</td><td><b>'+(op?'▾ ':'▸ ')+(x.name?E(x.name):'<i>DXSH aniqlanmagan</i>')+'</b></td><td class="n">'+Object.keys(x.pl).length+'</td><td class="n">'+N(x.g)+'</td><td class="n">'+N(x.j)+'</td><td>'+
+      o.fl.map(function(f){return '<span class="dk-'+f[1]+'">'+E(f[0])+'</span>';}).join(' ')+'</td></tr>';
+    if(op)h+='<tr class="dk-x"><td colspan="6">'+dkPlates(o.dist,x)+'</td></tr>';});
+  return h+'</tbody></table>';}
+function dkPlates(dist,x){var h='';
+  Object.keys(x.det).sort().forEach(function(pk){var d=x.det[pk],ds=Object.keys(d.dates).sort(),cur=Object.keys(x.ids)[0]||'';
+    var src=d.src.row?'daftar qatorida tanlangan':(d.src.list?'texnikalar ro\'yxatidan':'aniqlanmagan');
+    h+='<div class="dk-p"><div class="dk-ph"><b>🚛 '+E(d.plate)+'</b> <span class="dk-s">GPS '+N(d.g)+' reys · daftar '+N(d.j)+' reys · DXSH manbasi: '+E(src)+'</span></div>'+
+      '<div class="dk-act">DXSHni o\'zgartirish: <select data-dxsel="'+E(dist+'|'+x.name+'|'+pk)+'">'+dkOpts(dist,cur)+'</select> <button type="button" class="btn sm" data-dxset="'+E(dist+'|'+x.name+'|'+pk)+'">✔ O\'tkazish</button></div>'+
+      '<table class="dk-d"><tr><th>Sana</th><th>GPS reys</th><th>Daftar reys</th><th>Daftar m³</th><th></th></tr>'+
+      ds.map(function(dt){var v=d.dates[dt],ref=E(dist+'|'+x.name+'|'+pk+'|'+dt);return '<tr><td>'+E(fd(dt))+'</td><td class="n">'+N(v.g)+'</td><td class="n">'+N(v.j)+'</td><td class="n">'+N(v.jM3)+'</td><td>'+
+        (v.j?'<select data-mvsel="'+ref+'">'+dkDistOpts(dist)+'</select> <button type="button" class="btn ghost sm" data-mv="'+ref+'">↪ Ko\'chirish</button> <button type="button" class="btn ghost sm dk-del" data-del="'+ref+'">🗑 O\'chirish</button>':'<span class="dk-s">faqat GPS</span>')+'</td></tr>';}).join('')+'</table></div>';});
+  return h;}
+function dkFind(dist,name,pk){var r=range(),G=dxCompute(r.from,r.to,curDist()==='all'?'all':curDist()),x=G[dist]&&G[dist][name];return x&&x.det[pk]?{x:x,d:x.det[pk]}:null;}
+function dkAfter(msg){try{dirty();}catch(e){}try{renderOylikSvod();}catch(e){}dkRender();try{toast('topMsg',msg,'ok');}catch(e){}}
+function dkSet(ref){var a=ref.split('|'),dist=a[0],name=a[1],pk=a.slice(2).join('|'),F=dkFind(dist,name,pk);if(!F)return;
+  var s=document.querySelector('#pgDxk select[data-dxsel="'+window.CSS.escape(ref)+'"]'),id=s&&s.value;if(!id){alert('Avval yangi DXSHni tanlang.');return;}
+  var to=mchjById(id),dates=Object.keys(F.d.dates),rows=[];dates.forEach(function(dt){jRowsFor(dt,dist,F.d.plate).forEach(function(r){rows.push(r);});});
+  var lm=null;try{lm=__pgListDxsh(F.d.plate,dist,false);}catch(e){}
+  if(!confirm('«'+F.d.plate+'» — '+dn(dist)+'\n'+(rows.length?rows.length+' ta daftar qatori':'Daftarda qatori yo\'q (faqat GPS)')+' «'+(name||'DXSH aniqlanmagan')+'» dan «'+to.name+'» ga o\'tkaziladi.\n\nDavom etaymi?'))return;
+  var relink=!rows.length||!lm||lm.id===id?true:confirm('Texnikalar ro\'yxatida bu mashina «'+lm.name+'» DXSHida turibdi.\n\nOK — ro\'yxatda ham «'+to.name+'» ga o\'tkazaman (keyingi safar o\'zi shu chiqadi)\nBekor — faqat shu daftar qatorlari uchun');
+  try{snap('DXSH tekshiruvi: '+F.d.plate+' → '+to.name);}catch(e){}
+  rows.forEach(function(r){r.dxshId=id;if(relink||(lm&&lm.id===id))delete r.dxU;else r.dxU=1;});
+  if(relink&&!(lm&&lm.id===id))try{window.__pgRelinkDxsh(F.d.plate,id);}catch(e){}
+  dkAfter('✅ '+F.d.plate+' — 🏢 '+to.name+(rows.length?' ('+rows.length+' ta qator)':''));}
+function dkRows(ref){var a=ref.split('|'),dist=a[0],name=a[1],dt=a[a.length-1],pk=a.slice(2,-1).join('|'),F=dkFind(dist,name,pk);if(!F)return null;
+  return {dist:dist,dt:dt,plate:F.d.plate,rows:jRowsFor(dt,dist,F.d.plate)};}
+function dkDel(ref){var o=dkRows(ref);if(!o||!o.rows.length)return;
+  if(!confirm('«'+o.plate+'» — '+dn(o.dist)+', '+fd(o.dt)+'\nKunlik daftardan '+o.rows.length+' ta qatnov qatori o\'chiriladi.\n\nO\'chiraymi? (Ctrl+Z bilan qaytarish mumkin)'))return;
+  try{snap('DXSH tekshiruvi: '+o.plate+' '+o.dt+' o\'chirildi');}catch(e){}
+  var J=DB.journal[o.dt]||{};J[o.dist]=(J[o.dist]||[]).filter(function(r){return o.rows.indexOf(r)<0;});
+  dkAfter('🗑 '+o.plate+' — '+fd(o.dt)+': '+o.rows.length+' ta qator o\'chirildi');}
+function dkMove(ref){var o=dkRows(ref);if(!o||!o.rows.length)return;
+  var s=document.querySelector('#pgDxk select[data-mvsel="'+window.CSS.escape(ref)+'"]'),nd=s&&s.value;if(!nd){alert('Avval qaysi tumanga ko\'chirishni tanlang.');return;}
+  if(!confirm('«'+o.plate+'» — '+fd(o.dt)+'\n'+o.rows.length+' ta daftar qatori ko\'chiriladi:\n'+dn(o.dist)+' → '+dn(nd)+'.\n\nDavom etaymi?'))return;
+  try{snap('DXSH tekshiruvi: '+o.plate+' '+o.dt+' → '+dn(nd));}catch(e){}
+  var J=DB.journal[o.dt]||(DB.journal[o.dt]={});J[o.dist]=(J[o.dist]||[]).filter(function(r){return o.rows.indexOf(r)<0;});(J[nd]=J[nd]||[]).push.apply(J[nd],o.rows);
+  dkAfter('↪ '+o.plate+' — '+fd(o.dt)+': '+dn(nd)+' ga ko\'chirildi');}
+var DKCSS='#pgDxk{position:fixed;inset:0;background:rgba(10,20,30,.55);z-index:99990;display:flex;align-items:flex-start;justify-content:center;padding:3vh 2vw;overflow:auto}'+
+ '#pgDxk .dk-box{background:var(--card,#fff);color:var(--ink,#16202a);border-radius:14px;max-width:1100px;width:100%;padding:16px 18px;box-shadow:0 20px 60px rgba(0,0,0,.35)}'+
+ '#pgDxk .dk-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}#pgDxk .dk-h h3{margin:0;font-size:18px}'+
+ '#pgDxk .dk-top{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin:4px 0}#pgDxk .dk-chk{display:inline-flex;gap:6px;align-items:center;cursor:pointer;font-weight:600}'+
+ '#pgDxk .dk-hint,#pgDxk .dk-s{font-size:12.5px;opacity:.8}#pgDxk .dk-hint{margin:4px 0 10px}#pgDxk .dk-empty{padding:20px;text-align:center}'+
+ '#pgDxk table{border-collapse:collapse;width:100%;font-size:13.5px}#pgDxk th,#pgDxk td{border:1px solid rgba(127,127,127,.3);padding:5px 7px;text-align:left;vertical-align:top}#pgDxk th{background:rgba(127,127,127,.12)}'+
+ '#pgDxk td.n{text-align:right;white-space:nowrap}#pgDxk .dk-r{cursor:pointer}#pgDxk .dk-r:hover{background:rgba(80,140,220,.1)}#pgDxk .dk-rb{background:rgba(220,50,50,.08)}#pgDxk .dk-rw{background:rgba(230,170,20,.08)}'+
+ '#pgDxk .dk-b,#pgDxk .dk-w{display:inline-block;border-radius:8px;padding:1px 7px;margin:1px 0;font-size:12px;font-weight:600}#pgDxk .dk-b{background:#fde2e2;color:#a31616}#pgDxk .dk-w{background:#fff1cc;color:#7a5600}'+
+ '#pgDxk .dk-x>td{background:rgba(127,127,127,.06);padding:8px}#pgDxk .dk-p{border:1px solid rgba(127,127,127,.3);border-radius:10px;padding:8px;margin:6px 0;background:var(--card,#fff)}'+
+ '#pgDxk .dk-act{margin:6px 0;display:flex;flex-wrap:wrap;gap:6px;align-items:center}#pgDxk select{max-width:280px;padding:3px 6px}#pgDxk .dk-d{font-size:12.5px;margin-top:4px}#pgDxk .dk-del{color:#b42318}';
+function dkRender(){var b=$('pgDxkBody');if(b)b.innerHTML=L(dkBody());}
+function openDxk(){var m=$('pgDxk');if(m)m.remove();
+  if(!$('pgDxkCss')){var st=document.createElement('style');st.id='pgDxkCss';st.textContent=DKCSS;document.head.appendChild(st);}
+  m=document.createElement('div');m.id='pgDxk';m.className='no-print';
+  m.innerHTML='<div class="dk-box"><div class="dk-h"><h3>'+L('🔎 DXSH tekshiruvi — qaysi tumanga qaysi DXSH qo\'shilgan')+'</h3><button type="button" class="btn ghost sm" data-dkclose="1">'+L('✕ Yopish')+'</button></div><div id="pgDxkBody"></div></div>';
+  document.body.appendChild(m);dkRender();
+  m.addEventListener('click',function(e){var t=e.target;if(t===m||(t.closest&&t.closest('[data-dkclose]'))){m.remove();return;}
+    var b=t.closest&&t.closest('button');
+    if(b&&b.dataset.dxset){dkSet(b.dataset.dxset);return;}if(b&&b.dataset.del){dkDel(b.dataset.del);return;}if(b&&b.dataset.mv){dkMove(b.dataset.mv);return;}
+    if(t.closest&&t.closest('select,input,label'))return;
+    var r=t.closest&&t.closest('tr[data-dk]');if(r){var k=r.getAttribute('data-dk');DK.open[k]=!DK.open[k];dkRender();}});
+  m.addEventListener('change',function(e){if(e.target.id==='dkOnly'){DK.only=e.target.checked;dkRender();}});
+  document.addEventListener('keydown',function esc(e){if(e.key==='Escape'&&$('pgDxk')){$('pgDxk').remove();document.removeEventListener('keydown',esc);}});
+}
+window.openDxshCheck=openDxk;
+
 /* tugmalar */
 function btn(id,txt,fn,after){var b=$(id);if(!b){b=document.createElement('button');b.id=id;b.type='button';b.className='btn';b.textContent=txt;after.insertAdjacentElement('afterend',b);}b.onclick=fn;return b;}
 function hook(){
@@ -20572,7 +20675,8 @@ function hook(){
   var v2=btn('svodV2Btn','🖨 2) GPS bo\'yicha (real holat)',window.printSvodGps,v1);v2.className='btn gold';
   var a=btn('svodDistAllBtn','🖨 Barcha tumanlar (bitta varaq)',printDistAll,v2);
   var e=$('svodAllBtn');if(e){e.onclick=printEach;}else e=btn('svodAllBtn','🖨 Hamma tumanlar (har biri alohida A4)',printEach,a);
-  btn('svodDxBtn','🖨 DXSH kesimida',printDx,e);
+  var dx=btn('svodDxBtn','🖨 DXSH kesimida',printDx,e);
+  var ck=btn('svodDxkBtn','🔎 DXSH tekshiruvi',openDxk,dx);ck.title='Qaysi tumanga qaysi DXSH qo\'shilganini ko\'rish va noto\'g\'risini tuzatish';
   var sc=$('solChips');if(sc&&!$('solPrintBtn')){var sb=document.createElement('button');sb.id='solPrintBtn';sb.type='button';sb.className='btn gold';sb.style.marginTop='10px';sb.textContent='🖨 Chop etish / PDF (tanlangan kun va tuman)';sb.onclick=printSol;sc.insertAdjacentElement('afterend',sb);}
   ['svodFrom','svodTo'].forEach(function(id){var i=$(id);if(i&&!i.__svpB){i.__svpB=1;i.addEventListener('blur',function(){if(!i.value){var r=range();i.value=id==='svodFrom'?r.from:r.to;try{renderOylikSvod();}catch(_){}}});}});
 }
@@ -20593,7 +20697,7 @@ function picker(){
 window.addEventListener('change',function(e){if(e.target&&e.target.id==='svodDist')picker();},true);
 setInterval(function(){try{if($('p-oyliksvod')&&$('p-oyliksvod').classList.contains('active'))picker();}catch(e){}},1500);
 hook();document.addEventListener('DOMContentLoaded',hook);window.addEventListener('load',function(){hook();setTimeout(hook,1500);});
-var tries=0,iv=setInterval(function(){hook();if(++tries>20||$('svodDxBtn')&&$('solPrintBtn')&&$('svodAllBtn')&&$('svodAllBtn').onclick===printEach)clearInterval(iv);},1000);
+var tries=0,iv=setInterval(function(){hook();if(++tries>20||$('svodDxkBtn')&&$('solPrintBtn')&&$('svodAllBtn')&&$('svodAllBtn').onclick===printEach)clearInterval(iv);},1000);
 })();
 </script>
 <script id="pg-tot-js">
