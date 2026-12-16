@@ -1,3 +1,14 @@
+=== v8.7 (16.12.2026) ===
+1) Yangi dizayn: yangilik oçilganda rasm endi oynaning örtasida va ekranga sig'adi (kompyuter va telefon). Rasm, kiçik rasmlar va matn birdan körinadi, böş qora joy yöq.
+2) Eski dizayn: eng yangi 3 ta yangilik/eʼlon faqat yuqoridagi aylanuvçi bannerda edi, kartalarda çiqmasdi. Endi yangi dizayndagidek barçasi kartalarda ham çiqadi. Ikkala dizayn bitta manbadan (tizimdagi «Yangiliklar») öqiydi.
+Özgargan fayllar: index.html, eski.html.
+
+8.6-versiya (16.12.2026)
+- Solishtirish → Telegram → «Hamma tumanlar (alohida-alohida)»: shu sana uchun oldin yuborilgan tumanlar endi jimgina
+  o'tkazib yuborilmaydi. Hammasi oldin yuborilgan bo'lsa «Hammasi qayta yuborilsinmi?» deb so'raydi; bir qismi
+  yuborilgan bo'lsa — OK: hammasini qayta, Bekor: faqat hali yuborilmaganlarini yuboradi.
+- Tumanlar orasida 1,5 soniya kutiladi (Telegram ketma-ket tez xabarni to'xtatmasligi uchun).
+
 8.5-versiya (16.12.2026)
 - Kirill yozuvida mashina davlat raqami (60 023 XBA, 01 A 123 BC) endi lotinda qoladi: xabar matnida va rasmda.
 - Telegram bot (server) uchun yangi fayl: cloudflare-kv/worker_v10.50_raqam-lotin.js — «MASHINALAR» ro'yxati

@@ -413,7 +413,7 @@ function slider(){
 }
 function chips(){$('chips').style.display='none';$('chips').innerHTML='';return;var cs=['all','Yangilik',"E'lon",'Ish jarayoni','Tadbir'];$('chips').innerHTML=cs.map(function(c){return '<button data-c="'+E(c)+'" class="'+(c===CAT?'on':'')+'">'+(c==='all'?t('cat_all'):(CAT_ICO[c]||'')+' '+cat(c))+'</button>'}).join('')}
 function grid(){
-  var l=NEWS.filter(function(n){return CAT==='all'||n.cat===CAT});if(CAT==='all'&&NEWS.length>3)l=l.slice(3);
+  var l=NEWS.filter(function(n){return CAT==='all'||n.cat===CAT});/* v8.7: yangi dizayndagidek barça yangilik va eʼlonlar kartalarda ham çiqadi */
   if(!l.length){$('grid').innerHTML='<div class="empty" style="grid-column:1/-1">'+t(NEWS.length?'nocat':'empty')+'</div>';$('moreBtn').style.display='none';return}
   $('grid').innerHTML=l.slice(0,SHOWN).map(function(n,i){var p=pt(n),c=cnt(n),im=c?thumb(n):ytThumb(n);
    return '<article class="card" data-open="'+n.id+'" tabindex="0" role="button" aria-label="'+E(p.t)+'"><div class="ph">'+(c?'<img class="cv" src="'+thumb(n)+'" alt="" '+(i<3?'':'loading="lazy" ')+'decoding="async">':(im?'<img class="cv" src="'+im+'" alt="" '+(i<3?'':'loading="lazy" ')+'decoding="async">':'<em>'+(CAT_ICO[n.cat]||'📰')+'</em>'))+'<span class="c">'+cat(n.cat)+'</span>'+(n.pin?'<span class="pin">📌</span>':'')+((!c&&im)?'<div class="play"><b>▶</b></div>':'')+badge(n)+'</div><div class="bd"><time>'+fd(n.d)+'</time><h3>'+E(p.t)+'</h3><p>'+E(p.ex)+'</p>'+stat(n)+'<span class="more">'+t('det')+'</span></div></article>'}).join('');
