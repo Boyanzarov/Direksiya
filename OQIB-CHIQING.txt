@@ -1,3 +1,13 @@
+8.5-versiya (16.12.2026)
+- Kirill yozuvida mashina davlat raqami (60 023 XBA, 01 A 123 BC) endi lotinda qoladi: xabar matnida va rasmda.
+- Telegram bot (server) uchun yangi fayl: cloudflare-kv/worker_v10.50_raqam-lotin.js — «MASHINALAR» ro'yxati
+  va boshqa bot xabarlarida ham raqamlar lotinda qoladi. Bu faylni Cloudflare'dagi bot worker'iga o'zingiz joylaysiz.
+
+8.4-versiya (16.12.2026)
+- Telegram ogohlantirish xabari yangi ko'rinishda (kirill va lotin): OGOHLANTIRIŞ, tuman, sana,
+  «Tekşiruv natijasi», qalin «Bartaraf etiş muddati», va oxirida qalin «⚖ ... poligon boş mutaxassisiga
+  nisbatan ... bildirgi kiritiladi.» Rasm ichidagi qizil qutida ham xuddi shu so'zlar.
+
 8.3-versiya (16.12.2026)
 - Telefon: bosh sahifada menyu ochilganda pastki menyu yashirinadi, menyu pastga aylanadi,
   «Tizimga kiriş» menyu bandlari ostiga ko'tarildi.
