@@ -1,3 +1,11 @@
+8.3-versiya (16.12.2026)
+- Telefon: bosh sahifada menyu ochilganda pastki menyu yashirinadi, menyu pastga aylanadi,
+  «Tizimga kiriş» menyu bandlari ostiga ko'tarildi.
+- Eski dizayn: «Yangi dizayn» tugmasi va pastdagi telefon raqami Netlify belgisidan yuqoriga surildi.
+- DXSH tekshiruvi oynasi telefonga moslandi: ekranga sig'adi, sana jadvali yonga suriladi.
+- 360 va 390 kenglikdagi telefonlarda bosh sahifa, menyu, eski dizayn, kirish, daftar, GPS, solishtirish,
+  texnika, oylik svod va DXSH oynasidagi hamma tugma tekshirildi: ko'rinadi va bosiladi.
+
 8.2-versiya (16.12.2026)
 - Sayt yana Netlify'da: manzil hamma joyda https://direksiya.netlify.app.
 - Telefonda pastki menyu (bosh sahifada va tizimda) pastdan biroz yuqoriga surildi, Netlify belgisi
