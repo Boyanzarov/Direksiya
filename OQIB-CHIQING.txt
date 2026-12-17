@@ -1,3 +1,10 @@
+=== v8.10 (17.12.2026) ===
+1) «🚛 Bildirgi — maşina kesimida»: ro'yxat endi faqat yuqoridagi «Bildirgi uçun tumanlar» da belgilangan tumanlarning maşinalarini körsatadi
+   (masalan faqat Paxtaobod tanlansa — faqat Paxtaobod maşinalari). Tuman belgisini özgartirsangiz, ro'yxat özi yangilanadi.
+   Panel tepasida qaysi tumanlar olinayotgani yozib turiladi.
+2) Sanani özgartirganda ro'yxat to'g'ri yangilanadi: yozib bölguningizni kutib, bir marta hisoblaydi (har raqamda emas).
+3) Tezlik: faqat tanlangan tumanlar hisoblanadi, har tuman+davr bir marta hisoblanib eslab qolinadi; hisob paytida sahifa qotmaydi («⏳ Hisoblanmoqda…»).
+
 === v8.9 (17.12.2026) ===
 1) Kunlik daftar → «🏢 DXSH kesimida» blokida DXSH nomiga bosing (masalan And-Obod) — şu kuni uning maşinalari oçiladi:
    davlat raqami, daftar reysi, m³, GPS reysi va holati (✓ mos / qöşib +N / daftarda kam / yozilmagan / GPS yöq).
