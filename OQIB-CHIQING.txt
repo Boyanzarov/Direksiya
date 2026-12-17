@@ -1,3 +1,11 @@
+=== v8.8 (17.12.2026) ===
+1) Tizim → Soliştiriş → Telegram: yangi tugma «📅 Oylik bildirgi — DXSH kesimida».
+   Davr (oy), tumanlar va DXSHlarni özingiz tanlaysiz. Har bir DXSH şu tumandagi barça maşinalari bilan bitta qatorga jamlanadi.
+   Natija: GPS tasdiqlamagan, daftarga qöşib yozilgan reyslar (reys, m³, maşina soni) + ilovada maşina raqamlari va qöşib yozilgan kunlar.
+   «PDF yuklab oliş» yoki «Telegramga yuboriş» (QR imzo bilan, mavjud bildirgilar kabi).
+2) Kunlik daftar: jadval tepasida «🏢 DXSH kesimida» jami — tanlangan tuman va kun böyiça har bir DXSH: maşina, qatnov, m³. Qatnov yozilgan zahoti yangilanadi. «Hammasi» tanlansa tumanlar böyiça çiqadi.
+Özgargan fayllar: tizim.html, assets/tz/15-bildirgi.*.js, assets/tz/45-pg-tot-js.*.js.
+
 === v8.7 (16.12.2026) ===
 1) Yangi dizayn: yangilik oçilganda rasm endi oynaning örtasida va ekranga sig'adi (kompyuter va telefon). Rasm, kiçik rasmlar va matn birdan körinadi, böş qora joy yöq.
 2) Eski dizayn: eng yangi 3 ta yangilik/eʼlon faqat yuqoridagi aylanuvçi bannerda edi, kartalarda çiqmasdi. Endi yangi dizayndagidek barçasi kartalarda ham çiqadi. Ikkala dizayn bitta manbadan (tizimdagi «Yangiliklar») öqiydi.
