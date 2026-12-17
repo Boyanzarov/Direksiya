@@ -1,3 +1,20 @@
+=== v8.15 (17.12.2026) ===
+1) 🗄 Har kungi avtomatik zaxira. Dastur har kuni birinçi to'liq oçilganidan 1,5 daqiqa keyin butun bazaning siqilgan nusxasini oladi:
+   şu kompyuterda (oxirgi 7 kun) va Telegram'dagi şaxsiy çatingizda (bot orqali, ovozsiz; guruhlarga ketmaydi).
+   Kečqurun (18:00 dan keyin) şu kuni ma'lumot özgargan bölsa — yana bitta nusxa. Kuniga köpi bilan 2 ta. Bepul.
+   Tiklaş: «Sozlamalar» → «🗄 Zaxira nusxalar» → nusxani «Oçiş»:
+     – bitta kunni tiklaş (daftar va GPS / faqat daftar / faqat GPS), avval solişţirib körsatadi;
+     – yöqolganlarini qöşiş (heç narsa öçmaydi);
+     – butunlay şu nusxaga qaytariş (TIKLASH deb yozib tasdiqlanadi).
+   Har qanday tiklaşdan oldin hozirgi holatning ham nusxasi olinadi — tiklaşni ham orqaga qaytariş mumkin.
+   Telegram'dan yuklab olingan .json.gz faylni «📂 Fayldan tiklaş» bilan oçsa ham böladi.
+2) 🔐 Kirişda ikkinçi qadam: poçta va paroldan keyin Telegram botingizga 6 xonali kod keladi, uni yozmaguncha dastur oçilmaydi.
+   Xodimlar avvalgidek telefon raqami + Telegram kodi bilan kiradi (faqat GPS köradi).
+3) «Sozlamalar» → «🔐 Kiriş himoyasi»: kiriş holati, Firebase uçun ID raqamingiz va ID bilan tayyor himoya qoidalari (nusxalaş tugmasi).
+   Qoidalar qöyilgandan keyin daftarni faqat parol + Telegram kodi bilan kirgan egasi özgartira oladi; xodim heç qanday yöl bilan özgartira olmaydi.
+Bot (Worker v10.52), himoya qoidalari va qadamma-qadam yöriqnoma alohida: himoya-sozlash-v8-15.zip (saytga qöyilmaydi).
+Özgargan fayllar: tizim.html, assets/tz/10-s40.*.js, yangi assets/tz/49-pg-zaxira-js.*.js.
+
 === v8.13 (17.12.2026) ===
 1) Yangi: «Bitta maşina — boşqa raqam» ro'yxati («Maşinalar» bölimi tepasida). Daftarga boşqa raqam bilan yozilgan maşina
    (masalan daftarda «01 399 VWA», Wialonda «01 399 YMA») şu ro'yxat böyiça hamma joyda to'g'ri raqamga almaştiriladi:
