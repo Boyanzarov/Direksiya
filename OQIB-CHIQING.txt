@@ -1,3 +1,14 @@
+=== v8.9 (17.12.2026) ===
+1) Kunlik daftar → «🏢 DXSH kesimida» blokida DXSH nomiga bosing (masalan And-Obod) — şu kuni uning maşinalari oçiladi:
+   davlat raqami, daftar reysi, m³, GPS reysi va holati (✓ mos / qöşib +N / daftarda kam / yozilmagan / GPS yöq).
+   Daftarga yozilmagan, lekin GPS da körinib turgan şu DXSH maşinalari ham ro'yxatda «yozilmagan» bölib çiqadi.
+2) «📅 Oylik bildirgi — DXSH kesimida» ilovasiga yangi jadval: har bir maşina böyiça kunma-kun (A4 yotiq varaq,
+   1–31 kun ustunlari; har katakda yuqorida — daftar, pastda — GPS; kulrang katak — öşa kuni qöşib yozilgan).
+3) Yangi tugma «🚛 Bildirgi — maşina kesimida» (Soliştiriş → Telegram): davr tanlaysiz, raqam/DXSH/tuman böyiça qidirib,
+   bitta yoki bir neçta maşinani belgilaysiz. PDF: 1-varaq — rahbar uçun bildirgi (jadval, imzo, QR),
+   ilovada — maşinalar kunma-kun jadvali (2+ maşina bölsa) va HAR BIR MAŞINA uçun alohida varaq:
+   sana, GPS reys, daftar reys, qöşib yozilgan reys, m³, izoh. «PDF yuklab oliş» yoki «Telegramga yuboriş».
+
 === v8.8 (17.12.2026) ===
 1) Tizim → Soliştiriş → Telegram: yangi tugma «📅 Oylik bildirgi — DXSH kesimida».
    Davr (oy), tumanlar va DXSHlarni özingiz tanlaysiz. Har bir DXSH şu tumandagi barça maşinalari bilan bitta qatorga jamlanadi.
