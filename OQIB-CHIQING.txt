@@ -1,3 +1,15 @@
+=== v8.11 (17.12.2026) ===
+1) Bir xil raqamli, lekin harfi boşqa maşinalar (masalan 60 485 FBA va 60 485 UAA) endi hiçqayerda qöşilib ketmaydi.
+   Ilgari dastur ayrim joylarda maşinani faqat raqami (485) böyiça taniyotgan edi va ikkala maşinani bitta qilib çiqarardi.
+2) Tekşirilib tuzatilgan joylar: Kunlik daftar («🏢 DXSH kesimida» bloki, jami qatori, maşina çiplari, takror tekşiruvi),
+   GPS birlaştiriş (yaqin vaqtli ikki maşina reysi bitta reys bölib qolardi), GPS va Wialon yuklaş (takror tekşiruvi, reestrga yoziş),
+   Soliştiriş tafsilotlari, Aniq svertka, Geozona böyiça tuman to'g'rilaş, Maşinalar bölimi, Tahlil, Tashriflar va kiriş vaqti nazorati,
+   oylik svod m³, DXSH tekşiruvi, oylik DXSH bildirgisi, maşina bildirgisi, reestr importi (Excel va matn).
+3) Yangi maşina qöşilganda (masalan 60 485 UAA) endi boşqa harfli 60 485 FBA ma'lumoti ustiga yozilmaydi.
+4) Viloyat kodisiz yozilgan raqam (masalan «485 UAA») harfi mos maşinaga bog'lanadi; harfsiz «485» bölsa va bunday raqamli
+   bir neçta maşina bölsa, dastur taxmin qilmaydi.
+Özgargan fayllar: tizim.html, assets/tz/08-s34.*.js, 20-pg-final-js.*.js, 37-pm-staff2-js.*.js, 39-pm-recover.*.js, 45-pg-tot-js.*.js.
+
 === v8.10 (17.12.2026) ===
 1) «🚛 Bildirgi — maşina kesimida»: ro'yxat endi faqat yuqoridagi «Bildirgi uçun tumanlar» da belgilangan tumanlarning maşinalarini körsatadi
    (masalan faqat Paxtaobod tanlansa — faqat Paxtaobod maşinalari). Tuman belgisini özgartirsangiz, ro'yxat özi yangilanadi.
