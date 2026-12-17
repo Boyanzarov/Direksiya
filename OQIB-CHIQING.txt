@@ -1,3 +1,9 @@
+v8.15.1 (17.12.2026)
+- Telegram kodini kiritgandan keyin dastur endi o'zi ochiladi (F5 bosish shart emas).
+- Xodim yangi qurilmada kirsa: GPS darhol ko'rinadi. Tashriflar (taxminan 40 MB) orqada bo'lakma-bo'lak yuklanadi, ekranda "Tashriflar yuklanmoqda: 12/138" ko'rinadi. Internet uzilsa, keyingi ochilishda qolgan joyidan davom etadi.
+- Egasi yangi qurilmada kirsa, to'liq yuklash uchun kutish 60 soniyadan 5 daqiqagacha uzaytirildi.
+- O'zgargan fayllar: tizim.html, assets/tz/10-s40.69177ec190.js. Bot (worker) va Firebase qoidalari o'zgarmadi.
+
 === v8.15 (17.12.2026) ===
 1) 🗄 Har kungi avtomatik zaxira. Dastur har kuni birinçi to'liq oçilganidan 1,5 daqiqa keyin butun bazaning siqilgan nusxasini oladi:
    şu kompyuterda (oxirgi 7 kun) va Telegram'dagi şaxsiy çatingizda (bot orqali, ovozsiz; guruhlarga ketmaydi).
