@@ -1,3 +1,13 @@
+=== v8.13 (17.12.2026) ===
+1) Yangi: «Bitta maşina — boşqa raqam» ro'yxati («Maşinalar» bölimi tepasida). Daftarga boşqa raqam bilan yozilgan maşina
+   (masalan daftarda «01 399 VWA», Wialonda «01 399 YMA») şu ro'yxat böyiça hamma joyda to'g'ri raqamga almaştiriladi:
+   mavjud daftar, GPS va tashrif yozuvlarida, keyin yangi kiritilgan yoki qayta yuklangan daftarda ham (har 3 soniyada tekşiriladi).
+   DXSH ro'yxati va maşina ma'lumoti (m³, tuman) ham to'g'ri raqamga ulanadi. Eski raqam har bir qatorda «plate0» bölib saqlanadi.
+2) Ro'yxatga oldindan qöşilgan juftlik: 01 399 VWA → 01 399 YMA (Paxtaobod · And-Obod).
+3) Harfi boşqa maşinalar baribir alohida hisoblanadi (v8.11 qoidasi) — faqat ro'yxatdagi aniq raqamlar almaşadi.
+   Harfsiz qisqa yozuvlarga («399») tegilmaydi.
+Özgargan fayllar: tizim.html, yangi assets/tz/47-pg-alias-js.*.js.
+
 === v8.12 (17.12.2026) ===
 1) Dasturda «qo'shib yozilgan» degan so'z endi hiçqayerda işlatilmaydi: ekranda, PDF bildirgilarda (rahbar uçun bildirgi va ilovalar),
    Telegram xabarlarida va tugmalarda. Ularning örniga «GPS tasdiqlamagan» yoziladi
