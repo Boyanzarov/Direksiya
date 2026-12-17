@@ -1,3 +1,14 @@
+=== v8.12 (17.12.2026) ===
+1) Dasturda «qo'shib yozilgan» degan so'z endi hiçqayerda işlatilmaydi: ekranda, PDF bildirgilarda (rahbar uçun bildirgi va ilovalar),
+   Telegram xabarlarida va tugmalarda. Ularning örniga «GPS tasdiqlamagan» yoziladi
+   (masalan «GPS tasdiqlamagan reys», «GPS tasdiqlamagan m³», «Rahbar uçun bildirgi — GPS tasdiqlamagan reyslar»).
+2) Maşina holati: «GPS dan +N ortiq» (daftarda GPS dan köp) va «GPS yöq»; DXSH tekşiruvi, Svertka va oylik jadvallardagi
+   «Ortiqcha» ustunlari ham «GPS tasdiqlamagan» deb nomlandi.
+3) Hisob-kitoblar özgarmadi — faqat yozuvlar.
+   Wialon soliştirişidagi «dasturda ortiqcha» va takror yozuvlar haqidagi matnlar boşqa ma'noda bölgani uçun qoldirildi.
+Özgargan fayllar: tizim.html, assets/tz/08-s34.*.js, 15-bildirgi.*.js, 18-theme-glass-js.*.js, 20-pg-final-js.*.js,
+39-pm-recover.*.js, 44-pg-svp-js.*.js, 45-pg-tot-js.*.js.
+
 === v8.11 (17.12.2026) ===
 1) Bir xil raqamli, lekin harfi boşqa maşinalar (masalan 60 485 FBA va 60 485 UAA) endi hiçqayerda qöşilib ketmaydi.
    Ilgari dastur ayrim joylarda maşinani faqat raqami (485) böyiça taniyotgan edi va ikkala maşinani bitta qilib çiqarardi.
@@ -19,19 +30,19 @@
 
 === v8.9 (17.12.2026) ===
 1) Kunlik daftar → «🏢 DXSH kesimida» blokida DXSH nomiga bosing (masalan And-Obod) — şu kuni uning maşinalari oçiladi:
-   davlat raqami, daftar reysi, m³, GPS reysi va holati (✓ mos / qöşib +N / daftarda kam / yozilmagan / GPS yöq).
+   davlat raqami, daftar reysi, m³, GPS reysi va holati (✓ mos / GPS dan +N ortiq / daftarda kam / yozilmagan / GPS yöq).
    Daftarga yozilmagan, lekin GPS da körinib turgan şu DXSH maşinalari ham ro'yxatda «yozilmagan» bölib çiqadi.
 2) «📅 Oylik bildirgi — DXSH kesimida» ilovasiga yangi jadval: har bir maşina böyiça kunma-kun (A4 yotiq varaq,
-   1–31 kun ustunlari; har katakda yuqorida — daftar, pastda — GPS; kulrang katak — öşa kuni qöşib yozilgan).
+   1–31 kun ustunlari; har katakda yuqorida — daftar, pastda — GPS; kulrang katak — öşa kuni GPS tasdiqlamagan).
 3) Yangi tugma «🚛 Bildirgi — maşina kesimida» (Soliştiriş → Telegram): davr tanlaysiz, raqam/DXSH/tuman böyiça qidirib,
    bitta yoki bir neçta maşinani belgilaysiz. PDF: 1-varaq — rahbar uçun bildirgi (jadval, imzo, QR),
    ilovada — maşinalar kunma-kun jadvali (2+ maşina bölsa) va HAR BIR MAŞINA uçun alohida varaq:
-   sana, GPS reys, daftar reys, qöşib yozilgan reys, m³, izoh. «PDF yuklab oliş» yoki «Telegramga yuboriş».
+   sana, GPS reys, daftar reys, GPS tasdiqlamagan reys, m³, izoh. «PDF yuklab oliş» yoki «Telegramga yuboriş».
 
 === v8.8 (17.12.2026) ===
 1) Tizim → Soliştiriş → Telegram: yangi tugma «📅 Oylik bildirgi — DXSH kesimida».
    Davr (oy), tumanlar va DXSHlarni özingiz tanlaysiz. Har bir DXSH şu tumandagi barça maşinalari bilan bitta qatorga jamlanadi.
-   Natija: GPS tasdiqlamagan, daftarga qöşib yozilgan reyslar (reys, m³, maşina soni) + ilovada maşina raqamlari va qöşib yozilgan kunlar.
+   Natija: GPS tasdiqlamagan, daftarga GPS tasdiqlamagan reyslar (reys, m³, maşina soni) + ilovada maşina raqamlari va GPS tasdiqlamagan kunlar.
    «PDF yuklab oliş» yoki «Telegramga yuboriş» (QR imzo bilan, mavjud bildirgilar kabi).
 2) Kunlik daftar: jadval tepasida «🏢 DXSH kesimida» jami — tanlangan tuman va kun böyiça har bir DXSH: maşina, qatnov, m³. Qatnov yozilgan zahoti yangilanadi. «Hammasi» tanlansa tumanlar böyiça çiqadi.
 Özgargan fayllar: tizim.html, assets/tz/15-bildirgi.*.js, assets/tz/45-pg-tot-js.*.js.
