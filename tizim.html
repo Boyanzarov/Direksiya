@@ -1004,7 +1004,7 @@ ISUZU SAZ NPR 82 L (musorovoz)	60 576 FBA	7"></textarea>
         <input type="text" id="setRegion" style="width:220px" onchange="DB.meta.region=this.value;dirty();renderAll()"></div>
       <div class="row"><label style="width:180px">GPS birlashtirish oralig'i (daq):</label>
         <input type="number" id="setGpsGap" style="width:90px" min="0" onchange="DB.meta.gpsMergeGap=DB.meta.visitMergeGap=Math.max(0,+this.value||0);invalidateVisitCache();dirty();renderAll()"></div>
-      <div class="hint">GPS signal shovqini tufayli bitta haqiqiy tashrif bir necha marta qisqa kirish-chiqish sifatida qayd bo'lib qolsa (masalan poligon darvozasi oldida signal uzilib-ulanib tursa), shu son ichidagi (daqiqa) tanaffuslar BITTA qatnov deb hisoblanadi. Standart: 15 daqiqa. 0 qilsangiz — birlashtirish o'chadi, har bir xom yozuv alohida qatnov hisoblanadi.</div>
+      <div class="hint">GPS signali tufayli bitta haqiqiy tashrif bir necha marta qisqa kirish-chiqish sifatida qayd bo'lib qolsa (masalan poligon darvozasi oldida signal uzilib-ulanib tursa), shu son ichidagi (daqiqa) tanaffuslar BITTA qatnov deb hisoblanadi. Standart: 15 daqiqa. 0 qilsangiz — birlashtirish o'chadi, har bir xom yozuv alohida qatnov hisoblanadi.</div>
     </div>
     <div class="card">
       <h3>ℹ️ Eslatma</h3>
@@ -1186,7 +1186,7 @@ ISUZU SAZ NPR 82 L (musorovoz)	60 576 FBA	7"></textarea>
       <span class="hint" style="display:inline">— DXSH bo'yicha ham filtrlash mumkin</span>
     </div>
     <div class="row" style="margin-top:6px">
-      <label title="Bir xil mashina shu daqiqalar ICHIDA qayta kirsa — GPS shovqini/glюkasi deb hisoblanadi, «Посещений» ustunida 0 qo'yiladi (qayta hisoblanmaydi)."><b>♻️ Qayta kirish oralig'i (daqiqa):</b></label>
+      <label title="Bir xil mashina shu daqiqalar ICHIDA qayta kirsa — bitta tashrif deb hisoblanadi, «Посещений» ustunida 0 qo'yiladi (qayta hisoblanmaydi)."><b>♻️ Qayta kirish oralig'i (daqiqa):</b></label>
       <input type="number" id="vrGap" min="0" style="width:80px" onchange="DB.meta.gpsMergeGap=DB.meta.visitMergeGap=Math.max(0,+this.value||0);invalidateVisitCache();dirty();renderAll();renderVisitReport()">
       <span class="hint" style="display:inline">— shu vaqt ichida bir xil mashina qayta kirsa, «Посещений» avtomatik 0 bo'ladi</span>
     </div>
@@ -1856,7 +1856,7 @@ var ra=window.renderAll;if(typeof ra==='function')window.renderAll=function(){va
 try{renderMaydon();}catch(e){}
 })();
 </script>
-<script src="/assets/tz/11-s43.f2d3471b51.js" data-pg-src></script>
+<script src="/assets/tz/11-s43.d9589315b4.js" data-pg-src></script>
 <style id="mobile-dashboard">
 /* ---- Saqlash paneli: kompyuterda yuqori o'ng burchakda ---- */
 #fbBar{top:6px !important;right:8px !important;left:auto !important;bottom:auto !important;padding:6px 10px !important;font-size:12px !important}
@@ -2295,5 +2295,5 @@ html[data-theme="dark"] .pgt-chip{background:rgba(255,255,255,.06);border-color:
 <script id="pg-alias-js" src="/assets/tz/47-pg-alias-js.6491bebc97.js" data-pg-src></script>
 <script id="pg-gpsrep-js" src="/assets/tz/48-pg-gpsrep-js.9593e631f6.js" data-pg-src></script>
 <script id="pg-zaxira-js" src="/assets/tz/49-pg-zaxira-js.acda4f6348.js" data-pg-src></script>
-<script id="pg-tasdiq-js" src="/assets/tz/50-pg-tasdiq-js.e895874410.js" data-pg-src></script><script id="pg-javob-js" src="/assets/tz/51-pg-javob-js.17a47470fa.js" data-pg-src></script><script id="pg-qayta-js" src="/assets/tz/52-pg-qayta-js.c9ca188018.js" data-pg-src></script>
+<script id="pg-tasdiq-js" src="/assets/tz/50-pg-tasdiq-js.546e5b9042.js" data-pg-src></script><script id="pg-javob-js" src="/assets/tz/51-pg-javob-js.82d24f18d4.js" data-pg-src></script><script id="pg-qayta-js" src="/assets/tz/52-pg-qayta-js.75da532583.js" data-pg-src></script>
 </body></html>

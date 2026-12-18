@@ -1,3 +1,31 @@
+v8.18.4 (18.12.2026)
+- Maʼlumotnomalar izohidan «15 daqiqa ichidagi qayta kirishlar (GPS shovqini) alohida qatnov hisoblanmadi» gapi
+  olib tashlandi (kirill va lotin). Izohda faqat «Qavs ichida — mashina poligonda bo'lgan vaqt» qoldi.
+- «Shovqin» so'zi dasturda ko'rinadigan boshqa joylardan ham olib tashlandi (Sozlamalar izohi, Tashriflar hisobotidagi
+  maslahat, qayta kirishlar jadvali izohi). Hisob o'zgarmadi.
+
+v8.18.3 (18.12.2026)
+- Maʼlumotnomalarda qayta kirish qo'shilgan qatnov yonidagi «*» belgisi va uning izohi olib tashlandi.
+  Qayta kirishlar avvalgidek bitta qatnov hisoblanadi, poligonda bo'lgan vaqt ham avvalgidek yoziladi.
+
+v8.18.2 (18.12.2026)
+- Maʼlumotnomalarda (GPS tasdiqlamagan va yozilmagan qatnovlar) har bir GPS qatnovi yonida mashina poligonda
+  qancha vaqt bo'lgani yoziladi: «1) 08:00 – 08:20 (20 daq)». Zamonaviy kartochkada ham «⏱ 20 daq».
+- Qayta kirishlar hisobga olinmaydi: sozlamadagi oraliq (standart 15 daqiqa) ichida qayta kirish bitta qatnov
+  hisoblanadi (Tashriflar hisoboti bilan bir xil qoida). Shunday qatnov «*» bilan belgilanadi, vaqti birinchi
+  kirishdan oxirgi chiqishgacha. Izohda tushuntirish bor. «Birlashtirilmaydigan» deb belgilangan tumanlar
+  (sozlamada, standart: Jalaquduq) bundan mustasno.
+
+v8.18.1 (18.12.2026)
+- Rasmiy hujjatlar (GPS tasdiqlamagan va yozilmagan qatnovlar maʼlumotnomasi, rahbar bildirgisi, oylik hisobot,
+  qayta kirishlar jadvali) endi tiniqroq: yozuvlar biroz kattaroq va to'q qora (kulrang emas), rasm 3 barobar
+  aniqlikda (telefon xotirasi chegarasida avtomatik).
+- Telegram rasmni siqib yuboradi, shuning uchun maʼlumotnoma endi ikki xil ketadi: chatda ko'rinadigan rasm va
+  «📎 Aniq nusxa (fayl)» — PNG, ochib kattalashtirsa harflar xira bo'lmaydi, chop etish uchun ham shu.
+  Solishtirish → Telegram bo'limida tanlanadi: «Rasm + aniq fayl (tavsiya)», «Faqat aniq fayl», «Faqat rasm».
+- Ko'rib chiqish oynalarida rasm ustiga bosilsa — haqiqiy kattalikda ochiladi, yana bosilsa — sahifaga sig'adi.
+- PDF sifati oshirildi.
+
 v8.18 (18.12.2026)
 - «Tashriflar hisoboti»: «Jami kirishlar / Hisobga olingan / Qayta kirishlar» bloki ostida yangi tugma
   «📅 Qayta kirishlar: kunlar kesimida (oylik)». Tanlangan oy bo'yicha (sahifadagi tuman, DXSH va davlat raqami
