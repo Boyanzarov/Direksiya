@@ -1,3 +1,19 @@
+v8.16 (18.12.2026)
+- Yangi: «Telegram» bo'limida «🟠 Xodimlarga: GPS tasdiqlamagan qatnovlar» bloki. Daftarga ortiqcha yozilgan, GPS ko'rmagan qatnovlar
+  (daftarda GPS'dagidan ko'p) bo'yicha xodimlarga zamonaviy rasm + xabar yuboriladi.
+  Har bir mashinada: DAFTAR / GPS / ORTIQCHA kataklari, GPS ko'rgan qatnovlar «KIRDI 07:10 · CHIQDI 07:30» bilan,
+  ortiqchasi «NOANIQ — GPS'da ko'rinmagan». Pastda: kirgan bo'lsa tasdiqlang / kirmagan bo'lsa o'chiring, javobgarlar
+  (poligon bosh mutaxassisi va poligon qorovuli), intizomiy jazo va muddat; muddatda javob berilmasa rahbar nomiga bildirgi.
+- «Rasm» tanlovi: tuman bo'yicha bitta rasm (DXSH guruhlari bilan) yoki har bir DXSH uchun alohida rasm.
+- Tugmalar: «👁 Ko'rib chiqish» (yubormasdan rasm va matnni ko'rsatadi), «📨 Tanlangan tuman», «📨 Hamma tumanlar».
+  Hisobot sanasi va Xabar yozuvi (kirill/lotin) mavjud Telegram sozlamalaridan olinadi. Andijon shahar o'tkazib yuboriladi.
+  Oldin yuborilgani qayta yuborishdan oldin so'raladi.
+- Xabarda muhim joylar qalin: tuman, DXSH, sana, mashina va qatnov soni, «tasdiqlang», «daftardan o'chiring», javobgarlar,
+  intizomiy jazo, butun «⏳ Javob muddati …» qatori va bildirgi. Kirill va lotin yozuvida ham (rasm ham, matn ham) tekshirildi.
+- «Javob muddati» sozlamasi: bugun/ertaga + soat (standart: bugun 18:00).
+- Mavjud «yozilmagan qatnov» xabarlari va bildirgilar o'zgarmadi.
+- O'zgargan fayllar: tizim.html, yangi assets/tz/50-pg-tasdiq-js.a8847d88bd.js. Bot (worker) va Firebase qoidalari o'zgarmadi.
+
 v8.15.2 (17.12.2026)
 - Firebase qoidalari egasini tanimasa (masalan, qoidalarda ID o'rnida «EGASI_UID» qolgan bo'lsa), dastur endi aniq yozadi:
   "Firebase himoya qoidalari sizni egasi deb tanimadi…", ID raqamingizni ko'rsatadi va eski qoidalarni qaytarishni aytadi.
