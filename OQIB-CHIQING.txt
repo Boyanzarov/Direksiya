@@ -1,3 +1,13 @@
+v8.18 (18.12.2026)
+- «Tashriflar hisoboti»: «Jami kirishlar / Hisobga olingan / Qayta kirishlar» bloki ostida yangi tugma
+  «📅 Qayta kirishlar: kunlar kesimida (oylik)». Tanlangan oy bo'yicha (sahifadagi tuman, DXSH va davlat raqami
+  filtrlari saqlanadi) har bir mashina — oyning har bir kunida necha marta qayta kirgani (qizil katak),
+  mashina jami: jami kirish / qabul / qayta. Pastda kun jami. Yuqorida umumiy jami va «DXSH bo'yicha jami».
+  Hisob «Tashriflar hisoboti» bilan bir xil (qayta kirish oralig'i sozlamasi bo'yicha).
+  «barcha mashinalar» belgisi qayta kirmagan mashinalarni ham ko'rsatadi.
+- Yuklab olish: Excel (3 varaq: kunlar jadvali, DXSH bo'yicha, har bir qayta kirish batafsil — sana, vaqt),
+  PDF (A4 yotiq) va chop etish.
+
 v8.17 (18.12.2026)
 - Rasmiy hujjat ko'rinishi (maʼlumotnoma): «GPS tasdiqlamagan qatnovlar» va «Yozilmagan qatnovlar» rasmlari endi rasmiy
   blanka ko'rinishida: direksiya gerbi va nomi, sana va №, «[Tuman] chiqindi poligoni bosh mutaxassisiga»,
