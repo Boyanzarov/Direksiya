@@ -1,3 +1,33 @@
+v8.17 (18.12.2026)
+- Rasmiy hujjat ko'rinishi (maʼlumotnoma): «GPS tasdiqlamagan qatnovlar» va «Yozilmagan qatnovlar» rasmlari endi rasmiy
+  blanka ko'rinishida: direksiya gerbi va nomi, sana va №, «[Tuman] chiqindi poligoni bosh mutaxassisiga»,
+  «Poligonlar bo'yicha texnik R.Boynazarovdan», MAʼLUMOTNOMA, jadval (DXSH bo'yicha guruhlar, JAMI) va bandlar.
+  Imzo qatori yo'q. Javobgar — poligon bosh mutaxassisi (qorovul olib tashlandi, Telegram matnidan ham).
+  Kirill va lotin yozuvida. «Rasm» tanlovi: tuman bo'yicha bitta yoki har bir DXSH uchun alohida
+  (yozilmagan qatnovlar uchun ham ishlaydi). Eski zamonaviy kartochka «Rasm ko'rinishi» tanlovida qoldi.
+- Yangi «📋 Javob holati»: yuborilgan har bir maʼlumotnomadagi noaniq qatnovga holat belgilanadi —
+  «Asosli tasdiqlandi» (sababi bilan, masalan «o'sha kuni GPS ishlamagan, mashina kirgan»), «Daftardan o'chirildi»
+  yoki «Javob berilmadi». Daftardan haqiqatan o'chirilgan yozuvlar avtomatik «o'chirildi» bo'ladi.
+  Maʼlumotnoma raqamini ham yozish mumkin. Holat: bajarildi / qisman / bajarilmadi.
+- Muddat eslatmasi: javob muddati o'tgach dastur ochiq bo'lsa bot chatiga bitta xabar boradi —
+  tumanlar bo'yicha «Bajardi / Qisman bajardi / Bajarmadi (eʼtiborsiz qoldirdi)», sonlari bilan. Har maʼlumotnoma uchun bir marta.
+- «📝 Rahbar uchun bildirgi»: «Andijon viloyat hududiy boshqarmasi boshlig'i A.Artikovga», javob berilmagan qatnovlar
+  jadvali bilan («topshiriq bajarilmadi / to'liq bajarilmadi, maʼlumot taqdim etilmadi»). PNG, PDF yoki chop etish.
+  Telegramga yuborilmaydi.
+- «📊 Oylik hisobot»: tanlangan tuman va oy bo'yicha DXSH va mashina kesimida: daftar, GPS, tasdiqlanmagan,
+  asosli tasdiqlangan, o'chirilgan, javob berilmagan, javob ulushi; DXSH va tuman jami. PNG, PDF, chop etish.
+- Javoblar DB.meta.tqDocs / DB.meta.tqAns da saqlanadi (bulutga ham), 120 kundan eskisi o'chiriladi.
+- Bot (worker) va Firebase qoidalari o'zgarmadi (eslatma mavjud /notify orqali ketadi).
+- O'zgargan fayllar: tizim.html, assets/tz/11-s43.f2d3471b51.js, assets/tz/50-pg-tasdiq-js.e895874410.js, yangi assets/tz/51-pg-javob-js.17a47470fa.js.
+
+v8.16.1 (18.12.2026)
+- «👁 Ko'rib chiqish» oynasi tuzatildi: to'q fon, orqadagi sahifa ko'rinmaydi va tugmalar ustiga chiqmaydi.
+  Xabar matni har bir rasm ostida Telegram xabari kabi oq kartada, qalin joylari bilan ko'rsatiladi.
+- Ko'rib chiqishdagi matn endi «Xabar yozuvi» tanlovida (kirill/lotin) chiqadi, Telegramga ham aynan shu matn ketadi.
+  (Telegramga yuborilgan matn oldin ham tanlangan yozuvda edi, faqat ko'rib chiqishda lotinda ko'rinardi.)
+- Esc yoki «✕ Yopish» bilan yopiladi.
+- O'zgargan fayllar: tizim.html, assets/tz/50-pg-tasdiq-js.c2daae42a7.js.
+
 v8.16 (18.12.2026)
 - Yangi: «Telegram» bo'limida «🟠 Xodimlarga: GPS tasdiqlamagan qatnovlar» bloki. Daftarga ortiqcha yozilgan, GPS ko'rmagan qatnovlar
   (daftarda GPS'dagidan ko'p) bo'yicha xodimlarga zamonaviy rasm + xabar yuboriladi.
