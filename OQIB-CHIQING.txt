@@ -1,3 +1,10 @@
+v8.18.5 (18.12.2026)
+- Hujjatlar telefonda ham aniq o'qiladi: fayl o'zi tiniq edi, lekin telefonda butun sahifa ko'ringanda yupqa va kichik
+  harflar xira tuyulardi. Endi barcha rasmiy hujjatlarda (GPS tasdiqlamagan va yozilmagan qatnovlar maʼlumotnomasi,
+  rahbar bildirgisi, oylik hisobot, qayta kirishlar jadvali): yozuvlar taxminan 1.3 barobar katta, faqat qora rang,
+  harf chiziqlari biroz qalinroq, sahifa chetlari torroq. Rasm va «aniq nusxa (fayl)» ikkalasiga ham tegishli.
+  Hisob va matn o'zgarmadi.
+
 v8.18.4 (18.12.2026)
 - Maʼlumotnomalar izohidan «15 daqiqa ichidagi qayta kirishlar (GPS shovqini) alohida qatnov hisoblanmadi» gapi
   olib tashlandi (kirill va lotin). Izohda faqat «Qavs ichida — mashina poligonda bo'lgan vaqt» qoldi.
