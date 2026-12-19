@@ -1,3 +1,18 @@
+v8.18.9 (19.12.2026)
+- Javob natijasi maʼlumotnomasida «GPS monitoring tizimida tasdiqlanmagan qatnovlar bo'yicha taqdim etilgan javob
+  natijalari to'g'risida» sarlavhasi qizil rangda (kirill va lotin, rasm va fayl).
+
+v8.18.8 (19.12.2026)
+- Yangi zamonaviy kartochka (Solishtirish → Telegram → «Rasm: Zamonaviy kartochka»): telefon uchun, yirik yozuv.
+  Tepada qizil «⚠️ DIQQAT! JAVOB TALAB QILINADI», tuman/DXSH, qatnov va mashina soni; sariq qatorda javob muddati;
+  har mashina alohida karta (davlat raqami, «+N ORTIQCHA», Daftar/GPS, har qatnov alohida: yashil «GPS ko'rgan»,
+  qizil «NOANIQ»); pastda nima qilish kerak va bildirgi haqida ogohlantirish. Yozilmagan qatnovlar uchun ham shu
+  uslubda kartochka («+N YOZILMAGAN»). Telegramga rasm + aniq fayl bo'lib ketadi. Sonlar va hisob o'zgarmadi.
+- Javob natijasi: «Asosli tasdiqlandi» qatnovi uchun sabab yozilmagan bo'lsa — «Texnika poligonga haqiqatan kirgani
+  tasdiqlandi». JAMI qatorida 0 bo'lgan bandlar yozilmaydi (faqat bor bo'lganlari).
+- «Javob holati»dagi qo'lda yoziladigan «Maʼlumotnoma №» maydoni olib tashlandi: raqam yuborilgan maʼlumotnomadan
+  avtomatik olinadi va javob natijasida «N-son maʼlumotnoma» deb chiqadi. (v8.18.7 dan oldin yuborilganlarda raqam yo'q.)
+
 v8.18.7 (19.12.2026)
 - Hujjat raqami avtomatik: «№ ____» o'rniga tartib raqami qo'yiladi. Bitta umumiy ro'yxat — barcha tumanlar va
   hujjat turlari (GPS tasdiqlamagan va yozilmagan qatnovlar maʼlumotnomasi, xodimlarga javob natijasi, rahbar
