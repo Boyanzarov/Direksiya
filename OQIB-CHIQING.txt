@@ -1,3 +1,20 @@
+v8.18.7 (19.12.2026)
+- Hujjat raqami avtomatik: «№ ____» o'rniga tartib raqami qo'yiladi. Bitta umumiy ro'yxat — barcha tumanlar va
+  hujjat turlari (GPS tasdiqlamagan va yozilmagan qatnovlar maʼlumotnomasi, xodimlarga javob natijasi, rahbar
+  bildirgisi), har yil 1 dan boshlanadi. DXSH bo'yicha alohida rasmlarda: 16/1, 16/2. Raqam yuborilganda beriladi
+  («Ko'rib chiqish» keyingi raqamni ko'rsatadi, sarflamaydi); javob natijasi va bildirgi birinchi ochilganda raqam
+  oladi va keyin o'sha raqam qoladi. Solishtirish → Telegram: «Keyingi hujjat №» maydonidan o'zgartirish mumkin.
+  «Javob holati»dagi «Maʼlumotnoma №» avtomatik to'ladi (qo'lda o'zgartirsa bo'ladi).
+- Kirill yozuvidagi hujjatlar endi qalinroq va to'qroq chiqadi. Javob natijasida «Natija» ustuni kengaytirildi.
+
+v8.18.6 (19.12.2026)
+- Yangi: «📨 Xodimlarga javob natijasi» (Solishtirish → Telegram → «📋 Javob holati» oynasida, «Rahbar uchun bildirgi»
+  yonida). Poligon bosh mutaxassisiga rasmiy maʼlumotnoma: yuborilgan maʼlumotnoma (sanasi, №) bo'yicha taqdim etilgan
+  javoblarga asosan har bir qatnov — «Asosli tasdiqlandi» / «Daftardan o'chirildi» / «Javob berilmadi» va siz yozgan
+  sabab, aynan «Javob holati»da belgilanganidek. Oxirida natija: tasdiqlandi, o'chirildi, javob berilmagan bo'lsa —
+  bildirgi kiritilishi, hammasiga javob bo'lsa — topshiriq to'liq bajarildi.
+  PNG / PDF / chop etish va «📨 Xodimlarga yuborish (Telegram)» (rasm + aniq fayl, «Xabar yozuvi» bo'yicha kirill yoki lotin).
+
 v8.18.5 (18.12.2026)
 - Hujjatlar telefonda ham aniq o'qiladi: fayl o'zi tiniq edi, lekin telefonda butun sahifa ko'ringanda yupqa va kichik
   harflar xira tuyulardi. Endi barcha rasmiy hujjatlarda (GPS tasdiqlamagan va yozilmagan qatnovlar maʼlumotnomasi,
