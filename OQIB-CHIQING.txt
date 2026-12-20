@@ -1,3 +1,23 @@
+v8.20.3 (20.12.2026) — bot worker v10.56 bilan birga o'rnating
+- Tuman guruhlari: «📤 Guruhga hali tushmagan qatnovlarni yuborish» (bugun / kecha). Guruh ulanishidan oldin shu
+  tuman poligoniga kirgan va guruhga hali tushmagan qatnovlar o'z DXSH mavzulariga yuboriladi. Avval nechta qatnov
+  (DXSH bo'yicha) yuborilishini ko'rsatib so'raydi. Maxsus mashinalar va olib tashlangan qatnovlar yuborilmaydi.
+- Takror yo'q: bitta qatnov bitta guruhga ikki marta tushmaydi — tugma qayta bosilsa «Yangi qatnov yo'q» deydi.
+  «Tanlangan kun yakunini yuborish» va tuman yakuni ham raqamlar o'zgarmagan bo'lsa qayta yuborilmaydi.
+  Sinov xabari bir guruhga kuniga bir marta; «Oxirgi qatnov namunasi» bir qatnovni bir marta.
+
+v8.20.2 (20.12.2026) — bot worker v10.55 bilan birga o'rnating
+- Tuman guruhlari: har DXSH qatori yonida «✕» — xato qo'shilgan DXSH ni ro'yxatdan olib tashlash (Telegramdagi
+  mavzu o'chmaydi; shu DXSH mashinasi baribir shu poligonga kirsa — geozona bo'yicha o'z mavzusiga tushaveradi).
+- 🧪 Sinov: «Sinov xabari» — General va har DXSH mavzusiga «🧪 SINOV» xabari; «Oxirgi qatnov namunasi» — har DXSH
+  mavzusiga shu DXSH ning shu tuman poligoniga oxirgi kirgan haqiqiy qatnovi (Wialon). Hech qayerda hisobga olinmaydi.
+- «🔒 Maxsus texnikalar»: belgi katakchalari to'g'ri ko'rinadi (avval ikkita doira chiqardi).
+
+v8.20.1 (20.12.2026) — faqat sayt (worker o'zgarmadi)
+- «🔒 Maxsus texnikalar»: boshqa tuman, DXSH yoki mashina tanlansa, oldingi qatnovlar ro'yxati yopiladi;
+  olib tashlangan qatnovlar ro'yxatida faqat tanlangan DXSH (yoki mashina) ko'rinadi. Uzun izohlar «ℹ️ Qanday
+  ishlaydi?» ostiga yig'ildi — karta ixchamroq.
+
 v8.20 (20.12.2026) — bot worker v10.54 bilan birga o'rnating
 - Wialon → Telegram xabarnomalari → «🔒 Maxsus texnikalar» → «✂️ Qatnovni tanlab olib tashlash»: tuman, DXSH,
   mashina va sanani tanlab «📋 Qatnovlar» → keraklilarini belgilang (masalan 3 tadan 2 tasi) → «💾 Saqlash».
