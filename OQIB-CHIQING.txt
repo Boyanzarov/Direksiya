@@ -1,3 +1,15 @@
+v8.19.1 (20.12.2026) — bot worker v10.53.1 bilan birga o'rnating
+- Tuman guruhida bir xil mavzu qayta-qayta ochilishi tuzatildi: tuman qayta tanlansa yoki «Yetishmaganlarini ochish»
+  bosilsa, shu DXSH ning mavzusi bo'lsa (kirill/lotin, katta-kichik harf, belgi, emoji farq qilmaydi) yangisi
+  ochilmaydi. Bir xil nomli bir nechta mavzu bo'lsa — eng yangisi (raqami kattasi) olinadi. Server ham tekshiradi.
+- Har DXSH yonida «mavzu № N ↗» havolasi: bot qaysi mavzuga yozishini ko'rasiz, qolgan nusxalarni o'chirsa bo'ladi.
+- Tuman tanlovi yo'qolmaydi: «tuman tanlanmagan» ni tanlasangiz avval so'raydi; dastur serverdagi bog'lanishni
+  o'zi tiklaydi (bo'lim ochilganda guruhlar o'zi yangilanadi).
+- Hammasi GEOZONA bo'yicha: tuman ro'yxatiga shu tuman poligoniga oxirgi 14 kunda kirgan boshqa tuman DXSHlari ham
+  qo'shiladi (masalan Andijon shahar DXSHsi Paxtaobod poligoniga tashlasa). DXSH ni qo'lda ham qo'shish mumkin.
+- «🔒 Maxsus texnikalar»: DXSH tanlanganda «Bu DXSH da mashina yo'q» chiqib, tanlov o'chib ketishi tuzatildi
+  (kirill nomli DXSHlarda). Ro'yxat ham geozona bo'yicha.
+
 v8.19 (20.12.2026) — bot worker v10.53 bilan birga o'rnating
 - Tuman guruhlari (Solishtirish → Telegram → «👥 Tuman guruhlari»): har tumanga bitta Telegram guruh, ichida har bir
   DXSH uchun alohida mavzu. Guruhda egasi /ulash yozadi (General da va oldin ochilgan har bir mavzu ichida bir marta).
