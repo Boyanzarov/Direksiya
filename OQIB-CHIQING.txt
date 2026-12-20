@@ -1,3 +1,20 @@
+v8.19 (20.12.2026) — bot worker v10.53 bilan birga o'rnating
+- Tuman guruhlari (Solishtirish → Telegram → «👥 Tuman guruhlari»): har tumanga bitta Telegram guruh, ichida har bir
+  DXSH uchun alohida mavzu. Guruhda egasi /ulash yozadi (General da va oldin ochilgan har bir mavzu ichida bir marta).
+  Mavjud mavzular DXSH nomiga o'zi bog'lanadi (katta-kichik harf, belgilar, kirill, MCHJ farq qilmaydi), kerak bo'lsa
+  ro'yxatdan qo'lda tanlanadi; yo'q DXSH ga mavzu o'zi ochiladi.
+- Shu tumanga ketadigan maʼlumotnomalar (GPS tasdiqlamagan, yozilmagan qatnovlar — rasmiy/zamonaviy/ro'yxat) va
+  javob natijasi har DXSH uchun alohida bo'lib, o'z mavzusiga tushadi. General ga hujjat tushmaydi (faqat «hammasi
+  yozilgan» xabari). «Menga ham nusxa» belgilansa — shaxsiy chatga ham.
+- Serverda (worker v10.53): har mashinaning jonli kirdi-chiqdisi o'z DXSH mavzusiga; kun oxirida har DXSH mavzusiga
+  o'sha DXSH ning kunlik jami, General ga — faqat tumanning kunlik jami. Eski guruhlar (POLIGON, tuman guruhlari,
+  texnika guruhi) avvalgidek.
+- GPS tasdiqlamagan maʼlumotnoma javob muddati tugaganda (dastur yopiq bo'lsa ham) faqat sizning shaxsiy chatingizga
+  «Poligon bosh mutaxassisi javob berdimi?» ✅/❌ eslatmasi keladi.
+- 🔒 Maxsus texnikalar (Wialon → Telegram xabarnomalari): tuman → DXSH → mashinalarni belgilang, sabab va qaysi
+  sanagacha. Belgilangan mashinalar hech qaysi guruhga va guruhdagi kunlik yakunga tushmaydi — faqat shaxsiy chatingizga
+  «🔒 Maxsus» va kun oxirida «🔒 Maxsus yakun». Dasturdagi hisobotlar o'zgarmaydi. «↩ Qaytarish» bilan bekor qilinadi.
+
 v8.18.10 (20.12.2026)
 - Yozilmagan qatnovlar uchun «Daftarga yozilmagan qatnovlar ro'yxati» (jadval) ko'rinishi qaytarildi.
   Solishtirish → Telegram → «Yuborish turi» yonida yangi tanlov «Yozilmagan qatnovlar rasmi»:
