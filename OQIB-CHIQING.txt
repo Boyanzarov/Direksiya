@@ -1,3 +1,12 @@
+v8.21 (21.12.2026) — bot worker v10.57 bilan birga o'rnating
+- Barcha avtomatik kunlik yakunlar 00:20 da (kechagi kun uchun): POLIGON umumiy guruhi, eski tuman guruhlari,
+  texnika guruhi, «🔒 Maxsus yakun» va tuman guruhlaridagi DXSH mavzulari. Qo'lda yuboriladigan tugmalar o'zgarmadi.
+- Tuman guruhining General mavzusiga endi hech narsa tushmaydi: har DXSH mavzusiga faqat o'sha DXSH ning yakuni.
+  «Hammasi yozilgan» xabari ham guruhga emas, faqat sizga.
+- «🔒 Maxsus texnikalar» → «📊 Olib tashlanganlar hisoboti»: kun yoki oy, tuman va DXSH bo'yicha jadval (sana,
+  tuman, DXSH, mashina, kirdi → chiqdi, sabab), «⬇ Excel», har qatorda «↩» qaytarish. Olib tashlangan qatnovlar
+  serverda 400 kun saqlanadi (v10.57 dan oldingilari 5 kun).
+
 v8.20.3 (20.12.2026) — bot worker v10.56 bilan birga o'rnating
 - Tuman guruhlari: «📤 Guruhga hali tushmagan qatnovlarni yuborish» (bugun / kecha). Guruh ulanishidan oldin shu
   tuman poligoniga kirgan va guruhga hali tushmagan qatnovlar o'z DXSH mavzulariga yuboriladi. Avval nechta qatnov
