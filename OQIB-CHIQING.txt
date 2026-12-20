@@ -1,3 +1,12 @@
+v8.20 (20.12.2026) — bot worker v10.54 bilan birga o'rnating
+- Wialon → Telegram xabarnomalari → «🔒 Maxsus texnikalar» → «✂️ Qatnovni tanlab olib tashlash»: tuman, DXSH,
+  mashina va sanani tanlab «📋 Qatnovlar» → keraklilarini belgilang (masalan 3 tadan 2 tasi) → «💾 Saqlash».
+  Bot 5 daqiqa ichida ularni guruhlardagi xabarlardan olib tashlaydi (xabar tahrirlanadi; faqat shu qatnov bo'lsa —
+  o'chiriladi), guruhdagi kunlik yakunlarga (POLIGON guruhi, tuman guruhi, DXSH mavzusi, General) qo'shmaydi va sizga
+  «🔒 Maxsus» bo'lib yuboradi. «↩ Qaytarish» — yakunga yana qo'shiladi, guruhga qayta yuborilmaydi.
+  Telegram 48 soatdan eski xabarni o'chirishga ruxsat bermaydi — unda xabar matni almashtiriladi.
+  Dasturdagi hisobotlar o'zgarmaydi.
+
 v8.19.1 (20.12.2026) — bot worker v10.53.1 bilan birga o'rnating
 - Tuman guruhida bir xil mavzu qayta-qayta ochilishi tuzatildi: tuman qayta tanlansa yoki «Yetishmaganlarini ochish»
   bosilsa, shu DXSH ning mavzusi bo'lsa (kirill/lotin, katta-kichik harf, belgi, emoji farq qilmaydi) yangisi
