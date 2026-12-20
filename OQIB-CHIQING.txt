@@ -1,3 +1,10 @@
+v8.18.10 (20.12.2026)
+- Yozilmagan qatnovlar uchun «Daftarga yozilmagan qatnovlar ro'yxati» (jadval) ko'rinishi qaytarildi.
+  Solishtirish → Telegram → «Yuborish turi» yonida yangi tanlov «Yozilmagan qatnovlar rasmi»:
+  📋 Ro'yxat (jadval) / 📄 Rasmiy maʼlumotnoma / 🟥 Zamonaviy kartochka. Tanlanmagan bo'lsa — avvalgidek
+  «Rasm» tanlovi bo'yicha. Ro'yxat ham rasm + aniq fayl bo'lib ketadi; jadval sarlavhasi endi oq yozuvda (avval
+  to'q yashil ustida to'q yozuv chiqardi).
+
 v8.18.9 (19.12.2026)
 - Javob natijasi maʼlumotnomasida «GPS monitoring tizimida tasdiqlanmagan qatnovlar bo'yicha taqdim etilgan javob
   natijalari to'g'risida» sarlavhasi qizil rangda (kirill va lotin, rasm va fayl).
