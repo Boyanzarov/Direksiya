@@ -1,3 +1,21 @@
+v8.21.2 (21.12.2026) — bot worker v10.58 bilan birga o'rnating
+- Tuzatish: 20.12 kunlik yakuni eski tuman guruhlariga tushmagan edi. Sabab: 00:20 da barcha yakunlar (POLIGON,
+  texnika, DXSH mavzulari, tuman guruhlari) bir vaqtda yuborilib, Cloudflare bepul tarifining bitta ishga tushishdagi
+  so'rovlar chegarasi to'lgan; tuman yakunlari xatosiz «jim» qolib ketgan va qayta urinilmagan.
+- Endi barcha avtomatik kunlik yakunlar 00:30 da: server avval Wialon'dan kechagi kunni yangilab oladi, keyin
+  yuboradi. Har guruhga alohida belgi qo'yiladi — tushmay qolgani keyingi tekshiruvda (00:45, 01:00 …) qayta
+  yuboriladi, ikki marta tushmaydi. Tuman guruhlari bir tekshiruvda 4 tadan, DXSH mavzulari 8 tadan.
+- «👥 Tuman guruhlari» → «📨 Kechagi yakun — tushmay qolgan tuman guruhlariga»: faqat yakun tushmagan eski tuman
+  guruhlariga yuboradi (POLIGON guruhiga va yuborilganlarga qayta yubormaydi).
+
+v8.21.1 (21.12.2026) — faqat sayt (worker o'zgarmadi, v10.57 qoladi)
+- Tuzatish: dasturdan yuboriladigan hujjatlar — GPS tasdiqlamagan qatnovlar maʼlumotnomasi, daftarga yozilmagan
+  qatnovlar ro'yxati va javob natijasi — endi tuman guruhiga (DXSH mavzulariga) EMAS, avvalgidek bot chatiga ketadi.
+  Sabab: v8.19 da tuman guruhi ulangan tumanning hujjatlari ham guruhga yo'naltirilgan edi.
+  Tuman guruhiga faqat server yuboradi: har mashinaning jonli kirdi-chiqdisi va 00:20 dagi DXSH yakuni.
+- «👥 Tuman guruhlari» va «🟠 Xodimlarga: GPS tasdiqlamagan qatnovlar» bo'limlari yig'iladi: standart yopiq,
+  sarlavhasini bosganda ochiladi.
+
 v8.21 (21.12.2026) — bot worker v10.57 bilan birga o'rnating
 - Barcha avtomatik kunlik yakunlar 00:20 da (kechagi kun uchun): POLIGON umumiy guruhi, eski tuman guruhlari,
   texnika guruhi, «🔒 Maxsus yakun» va tuman guruhlaridagi DXSH mavzulari. Qo'lda yuboriladigan tugmalar o'zgarmadi.
