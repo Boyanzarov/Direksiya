@@ -1,3 +1,23 @@
+v8.23.3 (21.12.2026) — faqat sayt (worker v10.60.3 o'zgarmaydi)
+- «🗺 Tozamakon» endi chap menyu yonida ochiladi: menyu ko'rinib turadi, boshqa bo'limni bossangiz Tozamakon yopiladi.
+- Barcha yozuvlar o'qiladigan bo'ldi (saytning mavzusi ranglarni o'zgartirmaydi): «Bajarilish» kartasi, sarlavha, sana, tuman tanlash,
+  tugmalar, MFY oynasi sarlavhasi, Telegram va ⚙ oynalari (oq fon).
+- Raqamli kartalar tugma bo'ldi: «Borilgan», «Borilmagan», «Rejadagi MFY» — ro'yxatni shu bo'yicha ko'rsatadi;
+  «Rejadagi texnika», «Ishga chiqqan», «Ishga chiqmagan» — «Texnikalar» varag'ini shu bo'yicha ochadi.
+- MFY jadvalida «Grafik kunlari» ustuni: Du Se Ch Pa Ju Sh Ya — yashil — grafikdagi kunlar, to'q — tanlangan kun.
+- «⚠ Rejadagi kirmadi, boshqasi kirdi» — aniqroq yozuv; «Kim kirdi»da avval rejadagi mashina, keyin «boshqa: …» (qisqa).
+  «Borilgan» kartasida: shundan nechtasida rejadagi mashina kirmagan.
+- Ko'chalar: MFY ichidagi BARCHA yo'llar (nomsizlari ham) bo'yicha umumiy ko'rsatkich — «X km dan Y km o'tilgan (Z%)»,
+  xaritada o'tilgan yo'llar to'q sariq. Toza Makon ko'chasi nomi OpenStreetMap'da bo'lmasa «nomi xaritada yo'q» deb yoziladi.
+  OpenStreetMap serveri band bo'lsa zaxira yo'li kengaytirildi (qishloq MFY lari uchun ham).
+- Hudud me'yorida daqiqa to'g'ri ko'rsatiladi (3600 daq emas, 60 daq).
+
+v8.23.2 (21.12.2026) — sayt + worker v10.60.3
+- «🗺 Tozamakon»: Toza Makon kirish va ishga chiqqanlik hisobotlarini faqat o'tgan kunlar uchun beradi, shuning uchun
+  bo'lim kechagi kun bilan ochiladi, bugungi sanani tanlab bo'lmaydi.
+- Telegram: kirishlar ham, ishga chiqqanlik ham 0 bo'lsa (maʼlumot tayyor emas) yuborilmaydi, ekranda ogohlantirish chiqadi.
+- Ish grafigi kiritilmagan tumanda «Toza Makon'da bu kun uchun ish grafigi yo'q» yoziladi.
+
 v8.23.1 (21.12.2026) — sayt + worker v10.60.1 (ikkalasini ham yangilang)
 - MFY xaritasi: sun'iy yo'ldosh surati ustida ko'cha va joy nomlari, hudud nomlari xaritada yozilgan.
 - «Texnikalar: reja va kirishlar»: grafikdagi HAR BIR mashina — ✅ kirdi / ❌ kirmadi (ishga chiqqan-chiqmagani bilan),
