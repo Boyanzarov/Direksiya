@@ -1,3 +1,20 @@
+v8.24 (21.12.2026) — sayt + worker v10.61 (ikkalasini ham yangilang)
+- «🗺 Tozamakon» uch bo'limga bo'lindi: 📊 Kunlik · 📅 Davr hisoboti · 👥 Abonentlar; ❓ Qo'llanma tugmasi.
+- Qidiruv: butun viloyat bo'yicha, filtrlarga qaramay; harf xatosi, o'/ö, sh/ş, h/x, kirill/lotin farqi hisobga olinadi;
+  natijadagi «Ochish» — shu MFY oynasi. Varaq almashtirilsa karta filtri tozalanadi (Texnikalar «1 ta» bo'lib qolmaydi).
+- Tuman ichida yangi varaqlar: 🏘 Barcha MFY (tumandagi hamma MFY, grafik kunlari, mashinalari, shu kungi holati,
+  abonent va qarzdorlik %), 🏢 DXSH mashinalari (har mashina qaysi kuni nechta MFY ga biriktirilgan, shu kuni qayerga kirdi),
+  🔥 Xavf (7 kun) — eng ko'p borilmagan MFY lar, xaritada qizil/sariq/yashil. «Jami MFY» kartasi.
+- Texnikalar: «Poligon (daftar / GPS)» ustuni — MFY larga kirgan, lekin poligonga yozuvi yo'q mashina ⚠.
+- MFY oynasi: «🕓 Oxirgi marta qachon kirdi», «📅 Davr hisoboti», grafik kunlari, abonentlar soni;
+  ko'chalar aqlliroq topiladi (A.NAVOIY SHOX KUCHA = Navoiy ko'chasi va h.k.), har ko'chaga «🕓 Oxirgi».
+- 📅 Davr hisoboti: tuman/shahar → MFY → ko'cha, istalgan oraliq; kunma-kun katakchalar, jami %, Excel, PDF,
+  «🕓 Oxirgi marta qachon kirdi», «📣 Guruhga yuborish» (tuman mavzusiga, Excel bilan).
+- 👥 Abonentlar: Toza Makon Excel faylidan (faqat shu kompyuterda saqlanadi; JSHSHIR, pasport, telefon, tug'ilgan sana olinmaydi).
+- Telegramdagi «🗺 Xarita» havolasi — mashinaning o'sha kungi yo'li va kirgan MFY lari tartib bilan.
+- ⚙: «Tozamakon guruhi» (barcha xabarlar shu guruhga, har tuman o'z mavzusida), «📂 Mavzularni ochish», ertalabki
+  «Mashinalar yo'li», 2 kun ketma-ket borilmaganlar ogohlantirishi, dushanba DXSH reytingi, vaqt — «Andijon vaqti».
+
 v8.23.3 (21.12.2026) — faqat sayt (worker v10.60.3 o'zgarmaydi)
 - «🗺 Tozamakon» endi chap menyu yonida ochiladi: menyu ko'rinib turadi, boshqa bo'limni bossangiz Tozamakon yopiladi.
 - Barcha yozuvlar o'qiladigan bo'ldi (saytning mavzusi ranglarni o'zgartirmaydi): «Bajarilish» kartasi, sarlavha, sana, tuman tanlash,
