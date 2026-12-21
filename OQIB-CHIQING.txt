@@ -1,3 +1,27 @@
+v8.22.1 (21.12.2026) — faqat sayt (worker v10.59 o'zgarmaydi)
+- «📕 Daftar topshirilmagan» bildirgisi va tekshiruv ro'yxatiga endi «🔒 Maxsus» (yashirilgan) mashinalar va
+  «✂️ Qatnovni tanlab olib tashlash» bilan olib tashlangan qatnovlar kirmaydi. Qatnov va texnika soni tuman
+  guruhlaridagi xabarlar bilan bir xil chiqadi. Faqat yashirilgan mashinalar kirgan tuman ro'yxatga chiqmaydi.
+  Ro'yxat ostida nechta qatnov hisobga olinmagani yoziladi. Ro'yxatlar «🔎 Tekshirish» bosilganda serverdan olinadi;
+  olib bo'lmasa — ogohlantirish chiqadi.
+
+v8.22 (21.12.2026) — faqat sayt (worker v10.59 o'zgarmaydi)
+- Yangi: Solishtirish → Telegram → «📕 Daftar topshirilmagan — rahbar uchun bildirgi» (yig'iladigan bo'lim).
+  Sanani tanlab «🔎 Tekshirish»: Wialon (GPS) da qatnov bor, lekin kunlik hisob daftari umuman kiritilmagan
+  tumanlar o'zi chiqadi (Andijon shahar kiritilmaydi). Har tuman uchun «📝 Bildirgi» yoki «Hammasi bitta bildirgida».
+  Rasmiy blanka (A.Artikovga), tartib raqami avtomatik, mashina / DXSH / qatnov soni / kirish–chiqish vaqtlari,
+  PNG / PDF / chop etish va «📨 Bot chatiga yuborish» (guruhga emas). Yozuv — Telegram «Xabar yozuvi» bo'yicha.
+
+v8.21.2 (21.12.2026) — bot worker v10.58 bilan birga o'rnating
+- Tuzatish: 20.12 kunlik yakuni eski tuman guruhlariga tushmagan edi. Sabab: 00:20 da barcha yakunlar (POLIGON,
+  texnika, DXSH mavzulari, tuman guruhlari) bir vaqtda yuborilib, Cloudflare bepul tarifining bitta ishga tushishdagi
+  so'rovlar chegarasi to'lgan; tuman yakunlari xatosiz «jim» qolib ketgan va qayta urinilmagan.
+- Endi barcha avtomatik kunlik yakunlar 00:30 da: server avval Wialon'dan kechagi kunni yangilab oladi, keyin
+  yuboradi. Har guruhga alohida belgi qo'yiladi — tushmay qolgani keyingi tekshiruvda (00:45, 01:00 …) qayta
+  yuboriladi, ikki marta tushmaydi. Tuman guruhlari bir tekshiruvda 4 tadan, DXSH mavzulari 8 tadan.
+- «👥 Tuman guruhlari» → «📨 Kechagi yakun — tushmay qolgan tuman guruhlariga»: faqat yakun tushmagan eski tuman
+  guruhlariga yuboradi (POLIGON guruhiga va yuborilganlarga qayta yubormaydi).
+
 v8.21.1 (21.12.2026) — faqat sayt (worker o'zgarmadi, v10.57 qoladi)
 - Tuzatish: dasturdan yuboriladigan hujjatlar — GPS tasdiqlamagan qatnovlar maʼlumotnomasi, daftarga yozilmagan
   qatnovlar ro'yxati va javob natijasi — endi tuman guruhiga (DXSH mavzulariga) EMAS, avvalgidek bot chatiga ketadi.
