@@ -1,3 +1,22 @@
+v8.22.6 (21.12.2026) — faqat sayt (worker v10.59 o'zgarmaydi)
+- «📕 Daftar topshirilmagan» bildirgisi tiniq chiqadi:
+  • PNG va PDF — 3 barobar aniqlikda (A4 da ~450 nuqta/dyuym), PDF siqilishsiz sifatda.
+  • «🖨 Chop etish» — rasm emas, haqiqiy matn: har qanday kattalikda tiniq; chop etish oynasida
+    «PDF sifatida saqlash» tanlansa, matnli (vektor) PDF chiqadi.
+  • Telegram: «aniq nusxa» fayl ham 3 barobar aniqlikda.
+  Boshqa hujjatlar (GPS tasdiqlamagan, yozilmagan ro'yxat, javob natijasi) avvalgidek.
+
+v8.22.5 (21.12.2026) — faqat sayt (worker v10.59 o'zgarmaydi)
+- «📕 Daftar topshirilmagan» bildirgisi, Xonobod shahar: asosiy matnda «...poligon qorovuli tomonidan belgilangan
+  tartibda guruhga va masʼul xodimlarga taqdim etilmagan». Boshqa hech narsa o'zgarmadi.
+
+v8.22.4 (21.12.2026) — faqat sayt (worker v10.59 o'zgarmaydi)
+- «📕 Daftar topshirilmagan» bildirgisi: Xonobod shahar uchun alohida matn — poligonda xizmat shartnomasi asosida
+  poligon qorovuli ishlaydi (rasmiy bosh mutaxassis emas). Oxirgi xatboshi: «...poligon qorovuli kunlik beriladigan
+  maʼlumotlarni to'liq taqdim etmayotganligi sababli shartnoma talablarini to'liq bajarmayotganligi uchun ushbu xizmat
+  shartnomasi bo'yicha poligon qorovuliga nisbatan tegishli chora ko'rib berishingizni so'rayman». Qolgan tumanlar
+  matni o'zgarmadi. «Hammasi bitta bildirgida»da Xonobod shahar uchun alohida xatboshi qo'shiladi.
+
 v8.22.3 (21.12.2026) — faqat sayt (worker v10.59 o'zgarmaydi)
 - «📕 Daftar topshirilmagan» bildirgisi (faqat shu hujjat): logotip olib tashlandi — varaq sana/raqam va kimga
   qismidan boshlanadi; kimga qismining to'rt qatori bir xil o'lchamda va hammasi qalin; imzo chizig'i ostidagi
