@@ -1,3 +1,16 @@
+v8.22.3 (21.12.2026) — faqat sayt (worker v10.59 o'zgarmaydi)
+- «📕 Daftar topshirilmagan» bildirgisi (faqat shu hujjat): logotip olib tashlandi — varaq sana/raqam va kimga
+  qismidan boshlanadi; kimga qismining to'rt qatori bir xil o'lchamda va hammasi qalin; imzo chizig'i ostidagi
+  «(imzo)» yozuvi olib tashlandi, chiziq qoldi.
+
+v8.22.2 (21.12.2026) — faqat sayt (worker v10.59 o'zgarmaydi)
+- «📕 Daftar topshirilmagan» bildirgisi (faqat shu hujjat, boshqa bildirgilar o'zgarmadi):
+  • Varaq boshida endi faqat logotip; tashkilot nomi va chiziqlar takrorlanmaydi.
+  • Kimga: «Chiqindi poligonlarini boshqarish direksiyasi» davlat muassasasi Andijon viloyat hududiy boshqarmasi
+    boshlig'i A.Artikovga (Lotin/Kirill «Xabar yozuvi» bo'yicha).
+  • «Wialon» Kirill yozuvida ham lotincha qoladi (avval «Виалон» bo'lib chiqardi).
+  • Oxirida imzo joyi: «Poligonlar bo'yicha texnik ______ (imzo) R.Boynazarov» — qo'lda imzolanadi.
+
 v8.22.1 (21.12.2026) — faqat sayt (worker v10.59 o'zgarmaydi)
 - «📕 Daftar topshirilmagan» bildirgisi va tekshiruv ro'yxatiga endi «🔒 Maxsus» (yashirilgan) mashinalar va
   «✂️ Qatnovni tanlab olib tashlash» bilan olib tashlangan qatnovlar kirmaydi. Qatnov va texnika soni tuman
