@@ -1,3 +1,31 @@
+v8.23.1 (21.12.2026) — sayt + worker v10.60.1 (ikkalasini ham yangilang)
+- MFY xaritasi: sun'iy yo'ldosh surati ustida ko'cha va joy nomlari, hudud nomlari xaritada yozilgan.
+- «Texnikalar: reja va kirishlar»: grafikdagi HAR BIR mashina — ✅ kirdi / ❌ kirmadi (ishga chiqqan-chiqmagani bilan),
+  rejada yo'q, lekin kirgan mashina ham (⚠); har mashina yo'li o'z rangida, «ko'rsat» belgisi bilan yoqib-o'chiriladi;
+  kirish (yashil) va chiqish (qizil) nuqtalari.
+- Ko'chalar: GPS nuqtalari siyrak bo'lsa ham to'g'ri hisoblaydi (nuqtalar orasidagi yo'l ham hisobga olinadi);
+  OpenStreetMap serveri band bo'lsa, zaxira serverlardan oladi.
+- ⚙ Sozlamalar oynasi: «🔌 Ulanishni tekshirish» (Toza Makon logini ishlayaptimi, qaysi tuman qaysi Telegram guruhiga
+  ulangan), har kungi avtomatik yuborish (vaqt, tuman guruhlariga, sizga — bot chatiga viloyat yakuni).
+- 📣 Telegram oynasi: tuman guruhlariga va/yoki sizga (bot chatiga). Xato bo'lsa aniq sababi yoziladi.
+
+v8.23 (21.12.2026) — sayt + worker v10.60 (ikkalasini ham yangilang)
+- Yangi bo'lim «🗺 Tozamakon» (chap menyuda «Asosiy» ro'yxatida; telefonda bosh sahifa plitkasi):
+  Toza Makon ish grafigi (reja) va GPS kirishlari bo'yicha kunlik nazorat — barcha 16 tuman/shahar.
+  • Istalgan kun (2025-yil 10-yanvardan), ◀ ▶ bilan kunma-kun.
+  • Viloyat xulosasi: tumanlar va DXSH lar kesimida reja, borildi, borilmadi, %, texnika ishga chiqdi/chiqmadi
+    (eng past natija tepada). Tumanni bosing — ichiga.
+  • Tuman ichi: DXSH kartochkalari; «Mahallalar» jadvali (rejadagi mashina raqami va rusumi, holati, kim kirdi,
+    kirish→chiqish, turgan vaqti); «Texnikalar» (ishga chiqdimi, nechta MFY ga bordi, qaysilariga bormadi);
+    «Rejadan tashqari» (grafikda yo'q kuni kirilgan MFY lar). Filtrlar: Hammasi / ❌ Borilmaganlar / ✅ Borilganlar, qidiruv.
+  • MFY ni bosing: xarita (MFY chegarasi, hududlar — kirilgan yashil / kirilmagan qizil, mashina GPS yo'li),
+    hududlar ro'yxati, kirishlar, ko'chalar (sinov: OpenStreetMap chiziqlari bilan — o'tilgan/o'tilmagan va %),
+    PDF grafikni ko'rish va yuklab olish.
+  • 📊 Excel (Xulosa, Mahallalar, Texnikalar), 🖨 PDF / chop etish — rahbar uchun maʼlumotnoma (matnli, tiniq),
+    📣 Telegram — tuman guruhining «🗺 Tozamakon» mavzusiga (faqat egasi), ⚙ — har kuni avtomatik yuborish (standart o'chiq).
+- Maʼlumot faqat bot orqali olinadi (Toza Makon logini Cloudflare'da: TOZA_USER, TOZA_PASS). Toza Makon'da hech narsa o'zgartirilmaydi.
+- Boshqa bo'limlar o'zgarmadi.
+
 v8.22.6 (21.12.2026) — faqat sayt (worker v10.59 o'zgarmaydi)
 - «📕 Daftar topshirilmagan» bildirgisi tiniq chiqadi:
   • PNG va PDF — 3 barobar aniqlikda (A4 da ~450 nuqta/dyuym), PDF siqilishsiz sifatda.
