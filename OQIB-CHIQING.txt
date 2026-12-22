@@ -1,3 +1,52 @@
+v8.27 (22.12.2026) — sayt + bot v10.64 (ikkalasini ham yangilang)
+- ⚡ Tezroq: Tozamakon bo'limi (≈200 KB) faqat ochilganda yuklanadi; 5 marta takrorlangan logotip (≈170 KB) — bitta fayl;
+  dastur har yangi ochilganda 2-marta yuklanardi (v8.23–v8.26, versiya belgisi mos emasdi) — tuzatildi; sahifani to'xtatib turgan
+  ortiqcha shrift ulanishi olib tashlandi. Sekin 4G da: birinchi ochilish 9,7 s → 7,3 s, qayta ochilish 3,3 s → 1,4 s.
+- 🏠 Bosh sahifada «Tozamakon — kechagi holat»: viloyat foizi (yashil/sariq/qizil), eng past 3 tuman, muammoli mashinalar.
+- 🔎 Umumiy qidiruv qatori: MFY, tuman, mashina raqami, hisob raqami yoki Toza Makon ID, dastur bo'limi.
+- 📱 Telefonda pastki menyu: o'rtadagi 4 bo'limni o'zingiz tanlaysiz (Tozamakon ham), «✏️ Pastki menyuni sozlash».
+- 🌙 Qorong'i rejim Tozamakon oynalarida ham.
+- 💰 Abonentlar → MFY/ko'cha → eng katta qarzdorlar va «📥 Qarzdorlar (Excel)»; «📤 Botga yuklash» endi ID va qarzdorlarni ham yuboradi
+  (bir marta qayta yuklang).
+- 📄 Davr hisoboti → «Oy yakuni (viloyat PDF)» — rahbariyat uchun maʼlumotnoma.
+- ⚙ → 3: kecha kirilmagan MFY ogohlantirishi va dushanba haftalik xulosasi qayerga borishini tanlash.
+
+v8.26 (22.12.2026) — sayt + bot v10.63 (ikkalasini ham yangilang)
+- 🔕 ⚙ → «Faqat so'rov bo'yicha» (standart yoqilgan): bot o'zi hech narsa yubormaydi — hisobot faqat tugma bosilganda
+  (dasturda yoki Telegram botda /tozamakon menyusi). Cloudflare bepul limiti tejaladi.
+- 📅 Davr/oylik hisobot: har MFY — «Grafik bo'yicha kirishi kerak edi» va «Aslida kirdi» (mashinalar), «❌ Qolib ketgan MFY lar»
+  (eng yomoni birinchi, kirilmagan sanalar bilan); Excel, PDF, Telegram matnida ham.
+- 🛣 MFY → «Barcha ko'chalar» — har ko'chadan davrda necha kun o'tilgan, umuman o'tilmaganlar.
+- 🏠 Uy kuzatuvi: ⚙ → 5, abonent qatoridagi «👁 Kuzatish» (ko'cha chizig'i bilan), botda /kuzat — har kuni ertalab botdan xabar.
+- 👤 Abonent kartasi botda endi rasm ko'rinishida (⚙ → 4 da o'chirish mumkin).
+- 🚛 Texnika holati uch xil: ✅ chiqdi va rejadagi MFY lariga kirildi · 🟡 chiqdi, lekin MFY qolib ketdi · 🔴 chiqmadi
+  (Texnikalar jadvali, Excel; botdagi tuman va viloyat yakunida ham).
+- 🏘 «Tuman guruhlari — DXSH mavzulari» paneli: sana tanlab, o'sha kunning kunlik yakunini DXSH mavzulariga yuborish
+  (takrorsiz; Wialon fayli serverda 10 kun saqlanadi — kechadan 8 kun oldingacha).
+- 🔔 «Wialon → Telegram»: «Eski tuman guruhlariga yuborish» almashtirgichi («Kun almashganda yakun» yonida) —
+  o'chirilsa eski tuman guruhlariga hech narsa bormaydi; DXSH mavzulari va asosiy POLIGON guruhi o'zgarmaydi.
+- ⏳ Tozamakon kechagi yakuni endi Toza Makon maʼlumoti to'lgandan keyin keladi (odatda tunda 02:00–05:00, kechi bilan 10:00).
+
+v8.25 (22.12.2026) — sayt + bot v10.62 (ikkalasini ham yangilang)
+- 🔎 Guruhda so'rov: Tozamakon guruhidagi tuman mavzusiga MFY yoki ko'cha nomi, abonent hisob raqami yozilsa — bot oxirgi kirishni
+  (sana, vaqt, mashina) va oxirgi 30 kun natijasini aytadi. Guruhda hisob raqami → faqat tuman, MFY, ko'cha.
+- 👤 Abonentning to'liq kartasi — bot bilan shaxsiy chatda, faqat egasi va ⚙ da Telegram ID si yozilgan xodimlarga: F.I.Sh, manzil,
+  uy, jon boshi, qarzdorlik/haqdorlik, oxirgi to'lov, MFY ga oxirgi kirish. /id — xodim o'z ID sini biladi.
+- 👥 Abonentlar → «📤 Botga yuklash» (pasport, JSHSHIR, telefon yuborilmaydi). ⚙ → «4. 🔎 Guruhda so'rov».
+
+v8.24.2 (21.12.2026) — faqat sayt (bot v10.61 o'zgarmaydi)
+- Davr hisoboti (MFY tanlanganda): «🗺 Davr xaritasi» — MFY chegarasi, shu davrda kirgan mashinalar (rejadagi / rejada yo'q,
+  necha kun); «🛰 Barcha yo'llarni chizish» — har kirishning GPS yo'li (oxirgi 60 tasi), har mashina o'z rangida, belgi bilan yoqib-o'chiriladi.
+- Har kun qatorida «🗺 Xarita» — o'sha kunning MFY oynasi (xarita, hududlar, har mashina yo'li, ko'chalar).
+- Kartalar aniqroq: «MFY ga kirildi %» (har qanday mashina), «Rejadagi mashinaning o'zi kirdi» (kun va %),
+  «Faqat boshqa mashina kirdi» (rejadagi kelmagan). Holat ustunida ham shunday; Excel, PDF va Telegram matnida ham.
+- «Kim kirdi»: har mashina o'z vaqtlari bilan bir qatorda (rejadagisi yashil), ko'p vaqt «+N ta» ostida. Telefonda kartochka ko'rinishi.
+
+v8.24.1 (21.12.2026) — faqat sayt (bot v10.61 o'zgarmaydi)
+- MFY oynasi: «Texnikalar: reja va kirishlar» endi xaritaning tagida, butun kenglikda — barcha ustunlar (Turdi, km, Yo'li) ko'rinadi.
+  Kirish-chiqish vaqtlari ixcham: dastlabki 4 tasi, qolgani «+N ta» bosilsa ochiladi. Telefonda har mashina — alohida kartochka.
+  «Hududlar» undan keyin.
+
 v8.24 (21.12.2026) — sayt + worker v10.61 (ikkalasini ham yangilang)
 - «🗺 Tozamakon» uch bo'limga bo'lindi: 📊 Kunlik · 📅 Davr hisoboti · 👥 Abonentlar; ❓ Qo'llanma tugmasi.
 - Qidiruv: butun viloyat bo'yicha, filtrlarga qaramay; harf xatosi, o'/ö, sh/ş, h/x, kirill/lotin farqi hisobga olinadi;
