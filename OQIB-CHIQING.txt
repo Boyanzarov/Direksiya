@@ -1,3 +1,8 @@
+v8.34 (22.12.2026) — sayt + bot v10.71 (ikkalasini ham yangilang)
+- ❔ Toza Makon GPS izini bermasa (hozir Toza Makon saytining o'zida ham «Маршрут топилмади», TOKEN_USER_NOT_FOUND),
+  ko'chalar va hududlar «❌ o'tilmagan» emas, «❔ tekshirilmadi» deb chiqadi; tepada: «✅ MFY ga kirilgan (N marta) — ko'chalar hali tekshirilmadi» va sababi.
+- 🔧 MFY oynasida «Tekshiruv» tugmasi: kirishlar, izi olinganlar, nuqtalar, 1-nuqta koordinatasi, MFY ichidagi nuqtalar, eng yaqin ko'chagacha masofa.
+
 v8.33 (22.12.2026) — sayt + bot v10.70 (ikkalasini ham yangilang)
 - 🛣 Ko'cha xulosasi halol: ✅ kirdi · ❌ kirmadi · 🟡 ko'cha xaritada nomi bilan yo'q, MFY ga kirilgan · ⚪ GPS izi olinmadi (aniqlab bo'lmadi).
   «O'tmadi» faqat GPS izi haqiqatan olingan bo'lsa yoziladi; aks holda «aniqlab bo'lmadi, MFY ga kirgan: ...».
