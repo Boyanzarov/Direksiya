@@ -1,3 +1,15 @@
+v8.31 (22.12.2026) — sayt + bot v10.68 (ikkalasini ham yangilang)
+- 🛣 «Ko'chalarni botga yuklash» (👥 Abonentlar): bot (Cloudflare) OpenStreetMap xaritasiga ulana olmaydi, shuning uchun
+  ko'cha chiziqlarini dastur oladi (MFY chegaralari va ko'cha nomlari — Toza Makon'dan, chiziqlar — OpenStreetMap'dan) va botga
+  saqlaydi. Tuman yoki hammasi; bir tuman 1–3 daqiqa; oyda bir marta yangilash yetarli.
+- 🤖 Botda tugmalar: /tozamakon → «🛣 Ko'chalar» → tuman/shahar → MFY (alifbo, sahifalab) → ko'chalar tugmalari → ko'cha.
+  Xarita yuklanmagan MFY da bot kutib qolmaydi: darhol MFY bo'yicha javob va ko'chalar nomlari.
+
+v8.30 (22.12.2026) — sayt + bot v10.67 (ikkalasini ham yangilang)
+- 🛣 Ko'chalar: grafik va haqiqat yonma-yon — «Grafik bo'yicha: …» va «Aslida o'tgan: …» (har mashina vaqti bilan).
+  ✅ grafikdagi mashina · 🔁 rejadan tashqari mashina · ➕ grafikda bu kun yo'q; «Grafikdagi mashina o'tmadi, boshqa mashina o'tdi».
+  Botda (MFY ko'chalari, bitta ko'cha, guruh, abonent kartasi) va dasturdagi MFY ko'chalar jadvalida.
+
 v8.29 (22.12.2026) — sayt + bot v10.66 (ikkalasini ham yangilang: avval bot, keyin sayt)
 - 📤 Botga yuklash tuzatildi («Failed to fetch»): hamma hisob endi dasturning o'zida, botga tayyor matn bo'laklab boradi —
   bot har so'rovda 1–3 ms ishlaydi (Cloudflare bepul tarifi chegarasi 10 ms; avval katta tumanda 70–140 ms bo'lib uzilardi).
