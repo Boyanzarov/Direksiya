@@ -1,3 +1,15 @@
+v8.29 (22.12.2026) — sayt + bot v10.66 (ikkalasini ham yangilang: avval bot, keyin sayt)
+- 📤 Botga yuklash tuzatildi («Failed to fetch»): hamma hisob endi dasturning o'zida, botga tayyor matn bo'laklab boradi —
+  bot har so'rovda 1–3 ms ishlaydi (Cloudflare bepul tarifi chegarasi 10 ms; avval katta tumanda 70–140 ms bo'lib uzilardi).
+  Bo'laklar ketma-ket, har biri 3 martagacha qayta yuboriladi, o'tmasa kichikroq bo'linadi; xato bo'lsa aniq o'zbekcha sabab.
+  Bot eski bo'lsa — «Botingiz eski: yangi botni joylang» deb aytadi. Yangi ro'yxat to'liq yetib kelgandagina eskisini almashtiradi.
+- Tuman nomlari moslashtirildi: «Jalolkuduk» = Jalaquduq tumani, «Xonobod tumani» = Xonobod shahri (o'xshash nomlar ham topiladi).
+- 🛣 MFY oynasidagi ko'chalar jadvalida «Oxirgi o'tgan» ustuni o'zi to'ladi: bugun o'tgan bo'lsa — vaqti va mashinasi,
+  o'tmagan bo'lsa — oxirgi o'tgan kuni, vaqti, mashinasi (bot bilan bir xil hisob).
+- 🤖 Bot: MFY nomi yozilsa — shu MFY ning HAMMA ko'chalari ✅ kirdi / ❌ kirmadi (vaqt, mashina, oxirgi o'tgan kun);
+  «Yuksalish MFY Shevchenko ko'chasi» — faqat shu ko'cha; guruhdagi tuman mavzusida qisqa javob; abonent kartasida
+  «Ko'chasidan oxirgi o'tgan». Abonent kartasi standart — matn (rasm chizish bepul tarifda uzilishi mumkin).
+
 v8.28 (22.12.2026) — sayt + bot v10.65 (ikkalasini ham yangilang)
 - 👥 Abonentlar: har tuman/shahar Excel'i alohida saqlanadi va qo'shilib boradi; bir tumanning yangi fayli faqat o'sha tumanni
   almashtiradi. Tepadan tuman/shaharni tanlab, faqat o'shani ko'rish; «barcha tumanlar» — har tuman bir qatorda (abonent, qarzdor, %,
