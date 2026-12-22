@@ -1,3 +1,10 @@
+v8.33 (22.12.2026) — sayt + bot v10.70 (ikkalasini ham yangilang)
+- 🛣 Ko'cha xulosasi halol: ✅ kirdi · ❌ kirmadi · 🟡 ko'cha xaritada nomi bilan yo'q, MFY ga kirilgan · ⚪ GPS izi olinmadi (aniqlab bo'lmadi).
+  «O'tmadi» faqat GPS izi haqiqatan olingan bo'lsa yoziladi; aks holda «aniqlab bo'lmadi, MFY ga kirgan: ...».
+- 🛰 Har xabarda «GPS izi» qatori: nechta kirishning izi olindi, nechta nuqta, xato bo'lsa sababi.
+- GPS izi 5 soat siljib kelsa bot o'zi tekshirib to'g'rilaydi; siyrak iz (1,5 km gacha oraliq) to'ldiriladi; qoida 25% (yoki 8 nuqta).
+- Xabar qisqardi: ko'chalar ro'yxati bir marta (tugmalarda), pastda qisqa izoh.
+
 v8.32 (22.12.2026) — sayt + bot v10.69 (ikkalasini ham yangilang)
 - 🛣 Botda ko'chalar har biri alohida qator va alohida tugma (✅ kirdi / ❌ qolib ketdi), chiziq yuklanmagan bo'lsa ham.
 - 🔎 Ko'cha nomi bilan qidirish lotin/kirill farqisiz: «Şevçenko Kuça», «Шевченко кўчаси», «shevchenko» — tuman, MFY va ko'cha topiladi,
