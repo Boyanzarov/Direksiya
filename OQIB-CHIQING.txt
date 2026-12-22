@@ -1,3 +1,9 @@
+v8.32 (22.12.2026) — sayt + bot v10.69 (ikkalasini ham yangilang)
+- 🛣 Botda ko'chalar har biri alohida qator va alohida tugma (✅ kirdi / ❌ qolib ketdi), chiziq yuklanmagan bo'lsa ham.
+- 🔎 Ko'cha nomi bilan qidirish lotin/kirill farqisiz: «Şevçenko Kuça», «Шевченко кўчаси», «shevchenko» — tuman, MFY va ko'cha topiladi,
+  bir nechta MFY da bo'lsa tanlash tugmalari. Buning uchun «🛣 Ko'chalarni botga yuklash» ni qayta bosing (nomlar ro'yxati ham boradi).
+- Guruhda MFY qidirish xatosi tuzatildi (v10.66–v10.68 da har qanday so'zga «bir nechta MFY» chiqishi mumkin edi).
+
 v8.31 (22.12.2026) — sayt + bot v10.68 (ikkalasini ham yangilang)
 - 🛣 «Ko'chalarni botga yuklash» (👥 Abonentlar): bot (Cloudflare) OpenStreetMap xaritasiga ulana olmaydi, shuning uchun
   ko'cha chiziqlarini dastur oladi (MFY chegaralari va ko'cha nomlari — Toza Makon'dan, chiziqlar — OpenStreetMap'dan) va botga
