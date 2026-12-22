@@ -1,3 +1,15 @@
+v8.28 (22.12.2026) — sayt + bot v10.65 (ikkalasini ham yangilang)
+- 👥 Abonentlar: har tuman/shahar Excel'i alohida saqlanadi va qo'shilib boradi; bir tumanning yangi fayli faqat o'sha tumanni
+  almashtiradi. Tepadan tuman/shaharni tanlab, faqat o'shani ko'rish; «barcha tumanlar» — har tuman bir qatorda (abonent, qarzdor, %,
+  qarz, fayl, sana) va 🗑 bilan faqat shu tumanni o'chirish. Hisob raqami yoki ID (6+ raqam) — barcha tumanlardan qidiriladi.
+  Eski (bitta faylli) ro'yxat o'zi tuman bo'yicha ajratiladi.
+- 📤 Botga yuklash: tanlangan tuman yoki hammasi; katta tuman 8000 tadan qismlab yuboriladi; botdagi boshqa tumanlar o'chmaydi.
+- 🧪 Bot: /abtest — Toza Makon abonentlar ro'yxatini bot logini bilan olish mumkinmi (faqat egasi; qiymatlarsiz).
+- 💚 Haqdorlik: summa bilan (dastur, bot kartasi, qarzdorlar); Excel'da ikki qatorli sarlavha, manfiy qiymat, «3 000,50» ham o'qiladi.
+- 📅 Borilmagan MFY ostida grafik bo'yicha keyingi kirish kuni (dastur va bot).
+- 🗺 Bot: viloyat yakuni sodda (har tuman bitta qator); chala/eski hisoblangan raqamlar endi ishlatilmaydi; «🔄 Qayta hisoblash».
+- 📣 Bot: «Kechagi yakun → guruhga (hamma tuman)» tugmasi.
+
 v8.27 (22.12.2026) — sayt + bot v10.64 (ikkalasini ham yangilang)
 - ⚡ Tezroq: Tozamakon bo'limi (≈200 KB) faqat ochilganda yuklanadi; 5 marta takrorlangan logotip (≈170 KB) — bitta fayl;
   dastur har yangi ochilganda 2-marta yuklanardi (v8.23–v8.26, versiya belgisi mos emasdi) — tuzatildi; sahifani to'xtatib turgan
