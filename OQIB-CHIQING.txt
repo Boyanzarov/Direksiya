@@ -1,3 +1,7 @@
+v8.38 (30.12.2026) — faqat sayt (bot v11.03 bilan)
+- 📲 «Telegram» bo'limi bo'sh ochilardi (faqat «← Bosh sahifa / Telegram» chiqardi) — tuzatildi, sozlamalar endi ko'rinadi.
+- 📲 Chap menyudagi «Telegram» tugmasi o'rnidan sakrab yurardi — endi doim «Wialon» dan keyin turadi.
+
 v8.37 (30.12.2026) — sayt + bot v11.03 (ikkalasini ham yangilang)
 - 📲 Chap menyuda yangi «📲 Telegram» bo'limi (Wialon'dan keyin). Wialon bo'limidagi «Telegram xabarnomalari» paneli
   hamma sozlamalari bilan shu yerga ko'chdi. Tepada: asosiy xabarnomalarni bir bosishda yoqish/o'chirish
