@@ -1,3 +1,9 @@
+v8.39 (30.12.2026) — sayt + bot v11.04 (ikkalasini ham yangilang)
+- 📲 «Telegram» → «Kimga boradi»: bot yozadigan hamma joy — POLIGON-KIRDI-CHIQDI, TEXNIKALAR, har tuman guruhi va uning
+  DXSH mavzulari (Bio Tex Eko, And-Obod…) — har biri alohida yoqish/o'chirish bilan. O'chirilgan joyga bot hech narsa yubormaydi.
+  Bot v11.04 birinchi ishga tushganda hamma guruhlar o'chiq bo'lib boshlanadi — keraklisini bittalab yoqasiz.
+- Tugmalar ketma-ket tez bosilganda ba'zilari saqlanmay qolardi — tuzatildi.
+
 v8.38 (30.12.2026) — faqat sayt (bot v11.03 bilan)
 - 📲 «Telegram» bo'limi bo'sh ochilardi (faqat «← Bosh sahifa / Telegram» chiqardi) — tuzatildi, sozlamalar endi ko'rinadi.
 - 📲 Chap menyudagi «Telegram» tugmasi o'rnidan sakrab yurardi — endi doim «Wialon» dan keyin turadi.
