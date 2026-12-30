@@ -1,3 +1,16 @@
+v8.37 (30.12.2026) — sayt + bot v11.03 (ikkalasini ham yangilang)
+- 📲 Chap menyuda yangi «📲 Telegram» bo'limi (Wialon'dan keyin). Wialon bo'limidagi «Telegram xabarnomalari» paneli
+  hamma sozlamalari bilan shu yerga ko'chdi. Tepada: asosiy xabarnomalarni bir bosishda yoqish/o'chirish
+  (kirdi-chiqdi, kun yakuni, tuman guruhlari, texnikalar, shaxsiy chatim) va har oluvchini (xodim, guruh) alohida
+  yoqish/o'chirish, ism berish, qo'shish, olib tashlash. Xodimga ko'rinmaydi.
+- Telefonda bosh sahifada «📲 Telegram» plitkasi.
+
+v8.35 (22.12.2026) — faqat sayt (bot v10.72 bilan)
+- 🛣 «Ko'chalarni botga yuklash»: «Unexpected token '<' … is not valid JSON» xatosi tuzatildi. OpenStreetMap xarita serveri band bo'lsa
+  JSON o'rniga xato sahifa qaytaradi — endi uning sababi aniq yoziladi; 4 ta xarita serveri navbat bilan; band bo'lsa «… soniyadan keyin
+  o'zi qayta urinadi»; tuman kichik bo'laklarga bo'linib so'raladi (katta bo'lsa yana 4 ga), olingan bo'laklar kompyuterda 7 kun saqlanadi —
+  qayta bosilsa faqat qolgani olinadi. «Botda bor tumanlarni o'tkazib yuborish» belgisi.
+
 v8.34 (22.12.2026) — sayt + bot v10.71 (ikkalasini ham yangilang)
 - ❔ Toza Makon GPS izini bermasa (hozir Toza Makon saytining o'zida ham «Маршрут топилмади», TOKEN_USER_NOT_FOUND),
   ko'chalar va hududlar «❌ o'tilmagan» emas, «❔ tekshirilmadi» deb chiqadi; tepada: «✅ MFY ga kirilgan (N marta) — ko'chalar hali tekshirilmadi» va sababi.
