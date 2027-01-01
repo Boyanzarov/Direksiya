@@ -1,3 +1,10 @@
+v8.40 (02.01.2027) — faqat sayt (bot o'zgarmaydi, v11.04 qoladi)
+- 🏠 Bosh sahifa yangilandi: oq fonli kirish sahifasi — logo, tashkilot nomi, «2027 — Sifatli taʼlim va ilğor ilm-fan yili»,
+  «TIZIMGA KIRIŞ» tugmasi (avvalgi «Kiriş» bilan bir xil joyga — /tizim), pastda til tanlaş (O'zbekça, Ўзбекча, Русский, English).
+- Eski ommaviy qismlar olib taşlandi: yangiliklar, vazifalar, lavozimlar, biz haqimizda, aloqa şakli, eski dizayn (eski.html)
+  va ularning matnlari (site-data.js). Bu fayllarga kelgan manzillar bosh sahifaga ötadi.
+- Tizimga kiriş va içki tizim özgarmadi.
+
 v8.39 (30.12.2026) — sayt + bot v11.04 (ikkalasini ham yangilang)
 - 📲 «Telegram» → «Kimga boradi»: bot yozadigan hamma joy — POLIGON-KIRDI-CHIQDI, TEXNIKALAR, har tuman guruhi va uning
   DXSH mavzulari (Bio Tex Eko, And-Obod…) — har biri alohida yoqish/o'chirish bilan. O'chirilgan joyga bot hech narsa yubormaydi.
